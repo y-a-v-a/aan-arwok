@@ -6201,6 +6201,22 @@ window.KAWARA_GLYPHS = {
   "Z": {
    "left": "Z",
    "right": "Z"
+  },
+  "emdash": {
+   "left": "hyphen",
+   "right": "hyphen"
+  },
+  "endash": {
+   "left": "hyphen",
+   "right": "hyphen"
+  },
+  "figuredash": {
+   "left": "hyphen",
+   "right": "hyphen"
+  },
+  "hyphen": {
+   "left": "hyphen",
+   "right": "hyphen"
   }
  },
  "metrics": {
