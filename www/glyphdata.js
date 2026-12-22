@@ -695,13 +695,13 @@ window.KAWARA_GLYPHS = {
        true
       ],
       [
-       186,
+       171,
        103,
        "LINE",
        false
       ],
       [
-       186,
+       171,
        596,
        "LINE",
        false
@@ -2127,25 +2127,25 @@ window.KAWARA_GLYPHS = {
       ],
       [
        61,
-       708,
+       700,
        "LINE",
        false
       ],
       [
        275,
-       708,
+       700,
        "LINE",
        false
       ],
       [
        366,
-       708,
+       700,
        "OFFCURVE",
        false
       ],
       [
        527,
-       681,
+       673,
        "OFFCURVE",
        false
       ],
@@ -2192,13 +2192,13 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       160,
+       165,
        242,
        "LINE",
        false
       ],
       [
-       160,
+       165,
        0,
        "LINE",
        false
@@ -2234,25 +2234,25 @@ window.KAWARA_GLYPHS = {
       ],
       [
        411,
-       604,
+       596,
        "OFFCURVE",
        false
       ],
       [
        335,
-       604,
+       596,
        "OFFCURVE",
        false
       ],
       [
        290,
-       604,
+       596,
        "CURVE",
        false
       ],
       [
-       163,
-       604,
+       165,
+       596,
        "LINE",
        false
       ],
