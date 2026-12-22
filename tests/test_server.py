@@ -132,8 +132,8 @@ class Server(unittest.TestCase):
     # ---------- saves (rebuild the OTF in the copy) ----------
     def test_kerning_save_writes_the_source_and_rebuilds(self):
         _, kern = kawara_kerning.read_kerning(self.glyphs_file)
-        kern["A"]["V"] = kern["A"].get("V", 0) - 7
-        kern.setdefault("Z", {})["Z"] = 13
+        kern["@MMK_L_A"]["@MMK_R_V"] -= 7
+        kern["Z"] = {"Z": 13}
         n = sum(len(rs) for rs in kern.values())
         stamp = self.otf.stat().st_mtime if self.otf.exists() else 0
 
@@ -157,6 +157,12 @@ class Server(unittest.TestCase):
         self.assertEqual(served["glyphs"]["I"]["paths"], paths)
         self.assertTrue(self.otf.exists())
         self.assertTrue((self.tmp.path / "www" / "OnKawara-Regular.otf").exists())
+
+        # accent parts are building blocks: drawn into Á, not shipped themselves
+        from fontTools.ttLib import TTFont
+        with TTFont(self.otf) as font:
+            self.assertIn("Aacute", font.getGlyphOrder())
+            self.assertNotIn("_acute", font.getGlyphOrder())
 
 
 if __name__ == "__main__":

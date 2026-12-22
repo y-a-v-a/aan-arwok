@@ -63,6 +63,9 @@ class ReadGlyphs(unittest.TestCase):
         self.assertEqual(g["components"], [{"name": "I", "transform": [1, 0, 0, 1, 0, 10]}])
         self.assertEqual(g["width"], 247)
 
+    def test_first_of_several_codepoints(self):
+        self.assertEqual(kg._parse_block("A", 'unicode = "0041,0061";')["unicode"], "0041")
+
     def test_glyph_without_outline_or_unicode(self):
         g = self.glyphs["I.alt"]
         self.assertEqual((g["paths"], g["unicode"], g["width"]), ([], None, 300))

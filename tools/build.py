@@ -32,7 +32,8 @@ def load_ufos():
     master = font.masters[0]
     for attr in ("ascender", "capHeight", "descender", "xHeight"):
         setattr(master, attr, int(getattr(master, attr)))
-    return glyphsLib.to_ufos(font)
+    # honour `export = 0` (the accent parts, which exist only as components)
+    return glyphsLib.to_ufos(font, write_skipexportglyphs=True)
 
 
 def build(ttf_path=None):

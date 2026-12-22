@@ -78,6 +78,43 @@ class SerializeKerning(unittest.TestCase):
         return tmp.path
 
 
+class KerningGroups(unittest.TestCase):
+    GLYPHS = ('glyphname = A;\nleftKerningGroup = A;\nrightKerningGroup = A;\nunicode = "0041,0061";\n'
+              'glyphname = Aacute;\nleftKerningGroup = A;\nrightKerningGroup = A;\n'
+              'glyphname = V;\nleftKerningGroup = V;\nrightKerningGroup = V;\n'
+              'glyphname = period;\n')
+
+    def groups(self):
+        tmp = TempDir()
+        self.addCleanup(tmp.cleanup)
+        path = tmp.path / "groups.glyphs"
+        path.write_text(self.GLYPHS)
+        return kk.read_groups(path)
+
+    def test_reads_the_groups_of_each_glyph(self):
+        self.assertEqual(self.groups(), {
+            "A": {"left": "A", "right": "A"}, "Aacute": {"left": "A", "right": "A"},
+            "V": {"left": "V", "right": "V"}})
+
+    def test_group_members_share_a_value_and_exceptions_win(self):
+        kern = {"@MMK_L_A": {"@MMK_R_V": -70, "period": 0}, "Aacute": {"@MMK_R_V": -40}}
+        value = lambda l, r: kk.pair_value(kern, l, r, self.groups())
+        self.assertEqual(value("A", "V"), -70)
+        self.assertEqual(value("Aacute", "V"), -40)
+        self.assertEqual(value("Aacute", "period"), 0)
+        self.assertIsNone(value("V", "A"))
+
+    def test_group_keys_are_quoted_and_round_trip(self):
+        kern = {"@MMK_L_A": {"@MMK_R_V": -70, "period": 3}}
+        out = kk.serialize_kerning(MASTER, kern)
+        self.assertIn('"@MMK_L_A" = {\n"@MMK_R_V" = "-70";\nperiod = 3;\n', out)
+        tmp = TempDir()
+        self.addCleanup(tmp.cleanup)
+        path = fixture_file(tmp.path)
+        kk.write_kerning(kern, path)
+        self.assertEqual(kk.read_kerning(path)[1], kern)
+
+
 class WriteKerning(unittest.TestCase):
     def setUp(self):
         self.tmp = TempDir()
@@ -106,6 +143,11 @@ class UnknownGlyphs(unittest.TestCase):
 
     def test_known_table_has_no_unknowns(self):
         self.assertEqual(kk.unknown_glyphs({"A": {"V": -80}, "V": {"period": -100}}), [])
+
+    def test_groups_are_known_on_their_own_side_only(self):
+        self.assertEqual(kk.unknown_glyphs({"@MMK_L_A": {"@MMK_R_V": -80}}), [])
+        self.assertEqual(kk.unknown_glyphs({"@MMK_R_A": {"@MMK_L_V": 1, "@MMK_R_Zilch": 2}}),
+                         ["@MMK_L_V", "@MMK_R_A", "@MMK_R_Zilch"])
 
     def test_reports_unknown_left_and_right_names(self):
         # regression: apply used to report the left glyph for a bad right one
@@ -141,22 +183,32 @@ class ApplyJson(unittest.TestCase):
     def test_applies_a_wrapped_table_and_reports_the_diff(self):
         _, before = kk.read_kerning(self.copy)
         after = {l: dict(rs) for l, rs in before.items()}
-        after["A"]["V"] = before["A"].get("V", 0) - 1        # changed
-        del after["A"]["B"]                                  # removed
-        after.setdefault("Z", {})["period"] = -33            # added (or changed)
-        added = "period" not in before.get("Z", {})
+        after["@MMK_L_A"]["@MMK_R_V"] -= 1                   # changed
+        del after["@MMK_L_A"]["@MMK_R_B"]                    # removed
+        after["A"] = {"V": -33}                              # added
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
             kk.apply_json(self._json({"kerning": after}))
         self.assertEqual(kk.read_kerning(self.copy)[1], after)
         self.assertIn("-1 removed", out.getvalue())
-        self.assertIn("+1 new" if added else "~2 changed", out.getvalue())
+        self.assertIn("+1 new, ~1 changed", out.getvalue())
+
+
+class Accents(unittest.TestCase):
+    def test_accented_letters_share_width_and_kerning_with_their_base(self):
+        import unicodedata
+        groups, widths = kk.read_groups(), kk.glyph_widths()
+        for name, char in kk.ACCENTED.items():
+            base = unicodedata.normalize("NFD", char)[0]
+            with self.subTest(glyph=name):
+                self.assertEqual(groups[name], {"left": base, "right": base})
+                self.assertEqual(widths[name], widths[base])
 
 
 class Gaps(unittest.TestCase):
     def test_canon_covers_the_workbench_glyphs(self):
         self.assertEqual(set(kk.CANON),
-                         {g for g in kk.GLYPH_TO_CHAR if not g.islower() or len(g) > 1} - {"space"})
+                         set(kk.GLYPH_TO_CHAR) - {"space"} - set(kk.ACCENTED))
 
     def test_lists_never_kerned_glyphs_from_the_data(self):
         tmp = TempDir()

@@ -34,7 +34,7 @@ xHeight = 500;
 glyphs = (
 {
 glyphname = A;
-lastChange = "2019-07-06 21:00:17 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -43,33 +43,35 @@ paths = (
 {
 closed = 1;
 nodes = (
-"274 699 LINE",
-"404 699 LINE",
-"590 0 LINE",
-"479 0 LINE",
-"437 158 LINE",
-"215 158 LINE",
-"175 0 LINE",
-"60 0 LINE"
+"232 699 LINE",
+"362 699 LINE",
+"548 0 LINE",
+"437 0 LINE",
+"395 158 LINE",
+"173 158 LINE",
+"133 0 LINE",
+"18 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"409 276 LINE",
-"336 556 LINE",
-"253 276 LINE"
+"367 276 LINE",
+"294 556 LINE",
+"211 276 LINE"
 );
 }
 );
-width = 650;
+width = 580;
 }
 );
-unicode = 0041;
+leftKerningGroup = A;
+rightKerningGroup = A;
+unicode = "0041,0061";
 },
 {
 glyphname = B;
-lastChange = "2019-06-24 20:13:42 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -78,60 +80,62 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 701 LINE",
-"60 0 LINE",
-"329 0 LINE SMOOTH",
-"420 0 OFFCURVE",
-"489 76 OFFCURVE",
-"489 206 CURVE SMOOTH",
-"489 336 OFFCURVE",
-"404 379 OFFCURVE",
-"404 379 CURVE SMOOTH",
-"404 379 OFFCURVE",
-"465 437 OFFCURVE",
-"465 523 CURVE SMOOTH",
-"465 588 OFFCURVE",
-"422 701 OFFCURVE",
-"331 701 CURVE SMOOTH"
+"63 701 LINE",
+"63 0 LINE",
+"332 0 LINE SMOOTH",
+"423 0 OFFCURVE",
+"492 76 OFFCURVE",
+"492 206 CURVE SMOOTH",
+"492 336 OFFCURVE",
+"407 379 OFFCURVE",
+"407 379 CURVE SMOOTH",
+"407 379 OFFCURVE",
+"468 437 OFFCURVE",
+"468 523 CURVE SMOOTH",
+"468 588 OFFCURVE",
+"425 701 OFFCURVE",
+"334 701 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"342 317 OFFCURVE",
-"377 266 OFFCURVE",
-"377 203 CURVE SMOOTH",
-"377 140 OFFCURVE",
-"332 98 OFFCURVE",
-"302 98 CURVE SMOOTH",
-"162 98 LINE",
-"162 317 LINE",
-"299 317 LINE SMOOTH"
+"345 317 OFFCURVE",
+"380 266 OFFCURVE",
+"380 203 CURVE SMOOTH",
+"380 140 OFFCURVE",
+"335 98 OFFCURVE",
+"305 98 CURVE SMOOTH",
+"165 98 LINE",
+"165 317 LINE",
+"302 317 LINE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"333 602 OFFCURVE",
-"357 549 OFFCURVE",
-"357 504 CURVE SMOOTH",
-"357 461 OFFCURVE",
-"336 412 OFFCURVE",
-"293 412 CURVE SMOOTH",
-"162 412 LINE",
-"162 602 LINE",
-"293 602 LINE SMOOTH"
+"336 602 OFFCURVE",
+"360 549 OFFCURVE",
+"360 504 CURVE SMOOTH",
+"360 461 OFFCURVE",
+"339 412 OFFCURVE",
+"296 412 CURVE SMOOTH",
+"165 412 LINE",
+"165 602 LINE",
+"296 602 LINE SMOOTH"
 );
 }
 );
-width = 549;
+width = 535;
 }
 );
-unicode = 0042;
+leftKerningGroup = B;
+rightKerningGroup = B;
+unicode = "0042,0062";
 },
 {
 glyphname = C;
-lastChange = "2019-07-06 21:01:12 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -140,43 +144,45 @@ paths = (
 {
 closed = 1;
 nodes = (
-"471 501 LINE SMOOTH",
-"471 501 OFFCURVE",
-"442 601 OFFCURVE",
-"345 601 CURVE SMOOTH",
-"248 601 OFFCURVE",
-"167 511 OFFCURVE",
-"167 351 CURVE SMOOTH",
-"167 268 OFFCURVE",
-"195 107 OFFCURVE",
-"333 107 CURVE SMOOTH",
-"447 107 OFFCURVE",
-"466 196 OFFCURVE",
-"464 196 CURVE",
-"576 196 LINE",
-"576 196 OFFCURVE",
-"554 -3 OFFCURVE",
-"326 -3 CURVE SMOOTH",
-"98 -3 OFFCURVE",
-"60 243 OFFCURVE",
-"60 342 CURVE SMOOTH",
-"60 431 OFFCURVE",
-"82 703 OFFCURVE",
-"343 703 CURVE SMOOTH",
-"568 703 OFFCURVE",
-"576 501 OFFCURVE",
-"576 501 CURVE SMOOTH"
+"460 501 LINE SMOOTH",
+"460 501 OFFCURVE",
+"431 601 OFFCURVE",
+"334 601 CURVE SMOOTH",
+"237 601 OFFCURVE",
+"156 511 OFFCURVE",
+"156 351 CURVE SMOOTH",
+"156 268 OFFCURVE",
+"184 107 OFFCURVE",
+"322 107 CURVE SMOOTH",
+"436 107 OFFCURVE",
+"455 196 OFFCURVE",
+"453 196 CURVE",
+"565 196 LINE",
+"565 196 OFFCURVE",
+"543 -3 OFFCURVE",
+"315 -3 CURVE SMOOTH",
+"87 -3 OFFCURVE",
+"49 243 OFFCURVE",
+"49 342 CURVE SMOOTH",
+"49 431 OFFCURVE",
+"71 703 OFFCURVE",
+"332 703 CURVE SMOOTH",
+"557 703 OFFCURVE",
+"565 501 OFFCURVE",
+"565 501 CURVE SMOOTH"
 );
 }
 );
-width = 648;
+width = 610;
 }
 );
-unicode = 0043;
+leftKerningGroup = C;
+rightKerningGroup = C;
+unicode = "0043,0063";
 },
 {
 glyphname = D;
-lastChange = "2019-07-06 21:01:51 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -185,40 +191,42 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 699 LINE",
-"60 0 LINE",
-"346 0 LINE SMOOTH",
-"416 0 OFFCURVE",
-"606 30 OFFCURVE",
-"606 340 CURVE SMOOTH",
-"606 660 OFFCURVE",
-"396 699 OFFCURVE",
-"327 699 CURVE SMOOTH"
+"67 699 LINE",
+"67 0 LINE",
+"353 0 LINE SMOOTH",
+"423 0 OFFCURVE",
+"613 30 OFFCURVE",
+"613 340 CURVE SMOOTH",
+"613 660 OFFCURVE",
+"403 699 OFFCURVE",
+"334 699 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"402 596 OFFCURVE",
-"485 544 OFFCURVE",
-"485 338 CURVE SMOOTH",
-"485 140 OFFCURVE",
-"395 103 OFFCURVE",
-"344 103 CURVE SMOOTH",
-"179 103 LINE",
-"179 596 LINE",
-"344 596 LINE SMOOTH"
+"409 596 OFFCURVE",
+"492 544 OFFCURVE",
+"492 338 CURVE SMOOTH",
+"492 140 OFFCURVE",
+"402 103 OFFCURVE",
+"351 103 CURVE SMOOTH",
+"186 103 LINE",
+"186 596 LINE",
+"351 596 LINE SMOOTH"
 );
 }
 );
-width = 666;
+width = 658;
 }
 );
-unicode = 0044;
+leftKerningGroup = D;
+rightKerningGroup = D;
+unicode = "0044,0064";
 },
 {
 glyphname = E;
-lastChange = "2019-07-06 21:02:14 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -227,29 +235,31 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 0 LINE",
-"442 0 LINE",
-"442 104 LINE",
-"164 104 LINE",
-"164 314 LINE",
-"374 314 LINE",
-"374 418 LINE",
-"164 418 LINE",
-"164 597 LINE",
-"421 597 LINE",
-"421 701 LINE",
-"60 701 LINE"
+"71 0 LINE",
+"453 0 LINE",
+"453 104 LINE",
+"175 104 LINE",
+"175 314 LINE",
+"385 314 LINE",
+"385 418 LINE",
+"175 418 LINE",
+"175 597 LINE",
+"432 597 LINE",
+"432 701 LINE",
+"71 701 LINE"
 );
 }
 );
-width = 502;
+width = 503;
 }
 );
-unicode = 0045;
+leftKerningGroup = E;
+rightKerningGroup = E;
+unicode = "0045,0065";
 },
 {
 glyphname = F;
-lastChange = "2019-06-26 19:32:06 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -258,27 +268,29 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 0 LINE",
-"164 0 LINE",
-"164 314 LINE",
-"369 314 LINE",
-"369 418 LINE",
-"164 418 LINE",
-"164 596 LINE",
-"417 596 LINE",
-"417 700 LINE",
-"60 700 LINE"
+"65 0 LINE",
+"169 0 LINE",
+"169 314 LINE",
+"374 314 LINE",
+"374 418 LINE",
+"169 418 LINE",
+"169 596 LINE",
+"422 596 LINE",
+"422 700 LINE",
+"65 700 LINE"
 );
 }
 );
-width = 477;
+width = 457;
 }
 );
-unicode = 0046;
+leftKerningGroup = F;
+rightKerningGroup = F;
+unicode = "0046,0066";
 },
 {
 glyphname = G;
-lastChange = "2019-07-06 21:03:06 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -287,170 +299,180 @@ paths = (
 {
 closed = 1;
 nodes = (
-"612 545 OFFCURVE",
-"528 710 OFFCURVE",
-"356 710 CURVE SMOOTH",
-"184 710 OFFCURVE",
-"60 562 OFFCURVE",
-"60 352 CURVE SMOOTH",
-"60 170 OFFCURVE",
-"150 -10 OFFCURVE",
-"343 -10 CURVE SMOOTH",
-"535 -10 OFFCURVE",
-"625 97 OFFCURVE",
-"625 378 CURVE",
-"358 378 LINE",
-"358 270 LINE",
-"503 270 LINE",
-"503 270 OFFCURVE",
-"506 96 OFFCURVE",
-"343 96 CURVE SMOOTH",
-"194 96 OFFCURVE",
-"176 252 OFFCURVE",
-"176 352 CURVE SMOOTH",
-"176 487 OFFCURVE",
-"216 599 OFFCURVE",
-"356 599 CURVE SMOOTH",
-"461 599 OFFCURVE",
-"517 491 OFFCURVE",
-"517 491 CURVE",
-"612 545 LINE"
-);
-}
-);
-width = 685;
-}
-);
-unicode = 0047;
-},
-{
-glyphname = H;
-lastChange = "2019-06-26 19:13:11 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"60 0 LINE",
-"170 0 LINE",
-"170 298 LINE",
-"398 298 LINE",
-"398 408 LINE",
-"170 408 LINE",
-"170 700 LINE",
-"60 700 LINE"
-);
-},
-{
-closed = 1;
-nodes = (
-"398 0 LINE",
-"508 0 LINE",
-"508 700 LINE",
-"398 700 LINE"
-);
-}
-);
-width = 568;
-}
-);
-unicode = 0048;
-},
-{
-glyphname = I;
-lastChange = "2019-06-26 19:22:04 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"70 0 LINE",
-"177 0 LINE",
-"177 700 LINE",
-"70 700 LINE"
-);
-}
-);
-width = 247;
-}
-);
-unicode = 0049;
-},
-{
-glyphname = J;
-lastChange = "2019-06-26 19:43:16 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"395 700 LINE",
-"395 143 LINE SMOOTH",
-"395 68 OFFCURVE",
-"322 -5 OFFCURVE",
-"198 -5 CURVE SMOOTH",
-"126 -5 OFFCURVE",
-"60 24 OFFCURVE",
-"60 24 CURVE",
-"60 130 LINE",
-"60 130 OFFCURVE",
-"134 99 OFFCURVE",
-"197 99 CURVE SMOOTH",
-"257 99 OFFCURVE",
-"291 133 OFFCURVE",
-"291 164 CURVE SMOOTH",
-"291 700 LINE"
-);
-}
-);
-width = 455;
-}
-);
-unicode = 004A;
-},
-{
-glyphname = K;
-lastChange = "2019-06-26 19:53:52 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"50 0 LINE",
-"166 0 LINE",
-"166 166 LINE",
-"269 300 LINE",
-"475 0 LINE",
-"611 0 LINE",
-"345 393 LINE",
-"574 700 LINE",
-"442 700 LINE",
-"166 336 LINE",
-"166 700 LINE",
-"50 700 LINE"
+"597 545 OFFCURVE",
+"513 710 OFFCURVE",
+"341 710 CURVE SMOOTH",
+"169 710 OFFCURVE",
+"45 562 OFFCURVE",
+"45 352 CURVE SMOOTH",
+"45 170 OFFCURVE",
+"135 -10 OFFCURVE",
+"328 -10 CURVE SMOOTH",
+"520 -10 OFFCURVE",
+"610 97 OFFCURVE",
+"610 378 CURVE",
+"343 378 LINE",
+"343 270 LINE",
+"488 270 LINE",
+"488 270 OFFCURVE",
+"491 96 OFFCURVE",
+"328 96 CURVE SMOOTH",
+"179 96 OFFCURVE",
+"161 252 OFFCURVE",
+"161 352 CURVE SMOOTH",
+"161 487 OFFCURVE",
+"201 599 OFFCURVE",
+"341 599 CURVE SMOOTH",
+"446 599 OFFCURVE",
+"502 491 OFFCURVE",
+"502 491 CURVE",
+"597 545 LINE"
 );
 }
 );
 width = 661;
 }
 );
-unicode = 004B;
+leftKerningGroup = G;
+rightKerningGroup = G;
+unicode = "0047,0067";
+},
+{
+glyphname = H;
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"65 0 LINE",
+"175 0 LINE",
+"175 298 LINE",
+"403 298 LINE",
+"403 408 LINE",
+"175 408 LINE",
+"175 700 LINE",
+"65 700 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"403 0 LINE",
+"513 0 LINE",
+"513 700 LINE",
+"403 700 LINE"
+);
+}
+);
+width = 578;
+}
+);
+leftKerningGroup = H;
+rightKerningGroup = H;
+unicode = "0048,0068";
+},
+{
+glyphname = I;
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"75 0 LINE",
+"182 0 LINE",
+"182 700 LINE",
+"75 700 LINE"
+);
+}
+);
+width = 257;
+}
+);
+leftKerningGroup = I;
+rightKerningGroup = I;
+unicode = "0049,0069";
+},
+{
+glyphname = J;
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"370 700 LINE",
+"370 143 LINE SMOOTH",
+"370 68 OFFCURVE",
+"297 -5 OFFCURVE",
+"173 -5 CURVE SMOOTH",
+"101 -5 OFFCURVE",
+"35 24 OFFCURVE",
+"35 24 CURVE",
+"35 130 LINE",
+"35 130 OFFCURVE",
+"109 99 OFFCURVE",
+"172 99 CURVE SMOOTH",
+"232 99 OFFCURVE",
+"266 133 OFFCURVE",
+"266 164 CURVE SMOOTH",
+"266 700 LINE"
+);
+}
+);
+width = 432;
+}
+);
+leftKerningGroup = J;
+rightKerningGroup = J;
+unicode = "004A,006A";
+},
+{
+glyphname = K;
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"59 0 LINE",
+"175 0 LINE",
+"175 166 LINE",
+"278 300 LINE",
+"484 0 LINE",
+"620 0 LINE",
+"354 393 LINE",
+"583 700 LINE",
+"451 700 LINE",
+"175 336 LINE",
+"175 700 LINE",
+"59 700 LINE"
+);
+}
+);
+width = 635;
+}
+);
+leftKerningGroup = K;
+rightKerningGroup = K;
+unicode = "004B,006B";
 },
 {
 glyphname = L;
-lastChange = "2019-07-06 20:13:46 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -459,23 +481,25 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 0 LINE",
-"435 0 LINE",
-"435 104 LINE",
-"164 104 LINE",
-"164 700 LINE",
-"60 700 LINE"
+"65 0 LINE",
+"440 0 LINE",
+"440 104 LINE",
+"169 104 LINE",
+"169 700 LINE",
+"65 700 LINE"
 );
 }
 );
-width = 495;
+width = 479;
 }
 );
-unicode = 004C;
+leftKerningGroup = L;
+rightKerningGroup = L;
+unicode = "004C,006C";
 },
 {
 glyphname = M;
-lastChange = "2019-07-10 07:26:46 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -484,30 +508,32 @@ paths = (
 {
 closed = 1;
 nodes = (
-"164 0 LINE",
-"164 423 LINE",
-"314 0 LINE",
-"379 0 LINE",
-"522 423 LINE",
-"522 0 LINE",
-"626 0 LINE",
-"626 700 LINE",
-"507 700 LINE",
-"345 222 LINE",
-"177 700 LINE",
-"60 700 LINE",
-"60 0 LINE"
+"169 0 LINE",
+"169 423 LINE",
+"319 0 LINE",
+"384 0 LINE",
+"527 423 LINE",
+"527 0 LINE",
+"631 0 LINE",
+"631 700 LINE",
+"512 700 LINE",
+"350 222 LINE",
+"182 700 LINE",
+"65 700 LINE",
+"65 0 LINE"
 );
 }
 );
-width = 686;
+width = 696;
 }
 );
-unicode = 004D;
+leftKerningGroup = M;
+rightKerningGroup = M;
+unicode = "004D,006D";
 },
 {
 glyphname = N;
-lastChange = "2019-07-02 19:58:49 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -516,27 +542,29 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 0 LINE",
-"60 700 LINE",
-"179 700 LINE",
-"457 179 LINE",
-"457 700 LINE",
-"561 700 LINE",
-"561 0 LINE",
-"437 0 LINE",
-"164 491 LINE",
-"164 0 LINE"
+"65 0 LINE",
+"65 700 LINE",
+"184 700 LINE",
+"462 179 LINE",
+"462 700 LINE",
+"566 700 LINE",
+"566 0 LINE",
+"442 0 LINE",
+"169 491 LINE",
+"169 0 LINE"
 );
 }
 );
-width = 621;
+width = 626;
 }
 );
-unicode = 004E;
+leftKerningGroup = N;
+rightKerningGroup = N;
+unicode = "004E,006E";
 },
 {
 glyphname = O;
-lastChange = "2019-07-06 21:18:50 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -545,46 +573,48 @@ paths = (
 {
 closed = 1;
 nodes = (
-"213 707 OFFCURVE",
-"60 620 OFFCURVE",
-"60 351 CURVE SMOOTH",
-"60 85 OFFCURVE",
-"216 -5 OFFCURVE",
-"332 -5 CURVE SMOOTH",
-"453 -5 OFFCURVE",
-"606 58 OFFCURVE",
-"606 351 CURVE SMOOTH",
-"606 644 OFFCURVE",
-"435 707 OFFCURVE",
-"332 707 CURVE SMOOTH"
+"200 707 OFFCURVE",
+"47 620 OFFCURVE",
+"47 351 CURVE SMOOTH",
+"47 85 OFFCURVE",
+"203 -5 OFFCURVE",
+"319 -5 CURVE SMOOTH",
+"440 -5 OFFCURVE",
+"593 58 OFFCURVE",
+"593 351 CURVE SMOOTH",
+"593 644 OFFCURVE",
+"422 707 OFFCURVE",
+"319 707 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"403 601 OFFCURVE",
-"496 533 OFFCURVE",
-"496 353 CURVE SMOOTH",
-"496 168 OFFCURVE",
-"406 102 OFFCURVE",
-"332 102 CURVE SMOOTH",
-"260 102 OFFCURVE",
-"170 168 OFFCURVE",
-"170 353 CURVE SMOOTH",
-"170 533 OFFCURVE",
-"256 601 OFFCURVE",
-"332 601 CURVE SMOOTH"
+"390 601 OFFCURVE",
+"483 533 OFFCURVE",
+"483 353 CURVE SMOOTH",
+"483 168 OFFCURVE",
+"393 102 OFFCURVE",
+"319 102 CURVE SMOOTH",
+"247 102 OFFCURVE",
+"157 168 OFFCURVE",
+"157 353 CURVE SMOOTH",
+"157 533 OFFCURVE",
+"243 601 OFFCURVE",
+"319 601 CURVE SMOOTH"
 );
 }
 );
-width = 666;
+width = 641;
 }
 );
-unicode = 004F;
+leftKerningGroup = O;
+rightKerningGroup = O;
+unicode = "004F,006F";
 },
 {
 glyphname = P;
-lastChange = "2019-07-06 20:29:53 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -593,42 +623,44 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 0 LINE",
-"164 0 LINE",
-"164 285 LINE",
-"258 287 LINE",
-"278 287 OFFCURVE",
-"464 279 OFFCURVE",
-"464 483 CURVE",
-"464 698 OFFCURVE",
-"287 700 OFFCURVE",
-"241 700 CURVE SMOOTH",
-"60 700 LINE"
+"61 0 LINE",
+"165 0 LINE",
+"165 285 LINE",
+"259 287 LINE",
+"279 287 OFFCURVE",
+"465 279 OFFCURVE",
+"465 483 CURVE",
+"465 698 OFFCURVE",
+"288 700 OFFCURVE",
+"242 700 CURVE SMOOTH",
+"61 700 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"164 598 LINE",
-"247 598 LINE",
-"285 598 OFFCURVE",
-"371 604 OFFCURVE",
-"371 488 CURVE",
-"371 396 OFFCURVE",
-"281 387 OFFCURVE",
-"259 387 CURVE SMOOTH",
-"164 387 LINE"
+"165 598 LINE",
+"248 598 LINE",
+"286 598 OFFCURVE",
+"372 604 OFFCURVE",
+"372 488 CURVE",
+"372 396 OFFCURVE",
+"282 387 OFFCURVE",
+"260 387 CURVE SMOOTH",
+"165 387 LINE"
 );
 }
 );
-width = 524;
+width = 497;
 }
 );
-unicode = 0050;
+leftKerningGroup = P;
+rightKerningGroup = P;
+unicode = "0050,0070";
 },
 {
 glyphname = Q;
-lastChange = "2019-07-06 21:05:39 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -637,55 +669,57 @@ paths = (
 {
 closed = 1;
 nodes = (
-"213 707 OFFCURVE",
-"60 620 OFFCURVE",
-"60 351 CURVE SMOOTH",
-"60 85 OFFCURVE",
-"216 -5 OFFCURVE",
-"332 -5 CURVE SMOOTH",
-"453 -5 OFFCURVE",
-"606 58 OFFCURVE",
-"606 351 CURVE SMOOTH",
-"606 644 OFFCURVE",
-"435 707 OFFCURVE",
-"332 707 CURVE SMOOTH"
+"198 707 OFFCURVE",
+"45 620 OFFCURVE",
+"45 351 CURVE SMOOTH",
+"45 85 OFFCURVE",
+"201 -5 OFFCURVE",
+"317 -5 CURVE SMOOTH",
+"438 -5 OFFCURVE",
+"591 58 OFFCURVE",
+"591 351 CURVE SMOOTH",
+"591 644 OFFCURVE",
+"420 707 OFFCURVE",
+"317 707 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"403 601 OFFCURVE",
-"496 533 OFFCURVE",
-"496 353 CURVE SMOOTH",
-"496 168 OFFCURVE",
-"406 102 OFFCURVE",
-"332 102 CURVE SMOOTH",
-"260 102 OFFCURVE",
-"170 168 OFFCURVE",
-"170 353 CURVE SMOOTH",
-"170 533 OFFCURVE",
-"256 601 OFFCURVE",
-"332 601 CURVE SMOOTH"
+"388 601 OFFCURVE",
+"481 533 OFFCURVE",
+"481 353 CURVE SMOOTH",
+"481 168 OFFCURVE",
+"391 102 OFFCURVE",
+"317 102 CURVE SMOOTH",
+"245 102 OFFCURVE",
+"155 168 OFFCURVE",
+"155 353 CURVE SMOOTH",
+"155 533 OFFCURVE",
+"241 601 OFFCURVE",
+"317 601 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"478 -5 LINE",
-"594 -5 LINE",
-"437 228 LINE",
-"322 228 LINE"
+"463 -5 LINE",
+"579 -5 LINE",
+"422 228 LINE",
+"307 228 LINE"
 );
 }
 );
-width = 666;
+width = 646;
 }
 );
-unicode = 0051;
+leftKerningGroup = Q;
+rightKerningGroup = Q;
+unicode = "0051,0071";
 },
 {
 glyphname = R;
-lastChange = "2019-07-06 20:29:15 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -694,45 +728,47 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 0 LINE",
-"60 708 LINE",
-"274 708 LINE",
-"365 708 OFFCURVE",
-"526 681 OFFCURVE",
-"526 479 CURVE",
-"526 349 OFFCURVE",
-"469 326 OFFCURVE",
-"440 282 CURVE",
-"582 0 LINE",
-"465 0 LINE",
-"335 246 LINE",
-"159 242 LINE",
-"159 0 LINE"
+"61 0 LINE",
+"61 708 LINE",
+"275 708 LINE",
+"366 708 OFFCURVE",
+"527 681 OFFCURVE",
+"527 479 CURVE",
+"527 349 OFFCURVE",
+"470 326 OFFCURVE",
+"441 282 CURVE",
+"583 0 LINE",
+"466 0 LINE",
+"336 246 LINE",
+"160 242 LINE",
+"160 0 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"289 356 LINE",
-"297 356 OFFCURVE",
-"410 345 OFFCURVE",
-"410 475 CURVE",
-"410 604 OFFCURVE",
-"334 604 OFFCURVE",
-"289 604 CURVE",
-"162 604 LINE",
-"164 356 LINE"
+"290 356 LINE",
+"298 356 OFFCURVE",
+"411 345 OFFCURVE",
+"411 475 CURVE",
+"411 604 OFFCURVE",
+"335 604 OFFCURVE",
+"290 604 CURVE",
+"163 604 LINE",
+"165 356 LINE"
 );
 }
 );
-width = 642;
+width = 608;
 }
 );
-unicode = 0052;
+leftKerningGroup = R;
+rightKerningGroup = R;
+unicode = "0052,0072";
 },
 {
 glyphname = S;
-lastChange = "2019-07-06 21:06:37 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -741,49 +777,51 @@ paths = (
 {
 closed = 1;
 nodes = (
-"472 489 OFFCURVE",
-"486 706 OFFCURVE",
-"274 706 CURVE SMOOTH",
-"145 706 OFFCURVE",
-"73 621 OFFCURVE",
-"73 531 CURVE SMOOTH",
-"73 333 OFFCURVE",
-"354 296 OFFCURVE",
-"354 171 CURVE SMOOTH",
-"354 109 OFFCURVE",
-"307 95 OFFCURVE",
-"262 95 CURVE SMOOTH",
-"174 95 OFFCURVE",
-"172 184 OFFCURVE",
-"170 184 CURVE SMOOTH",
-"60 184 LINE SMOOTH",
-"60 184 OFFCURVE",
-"71 -6 OFFCURVE",
-"250 -6 CURVE SMOOTH",
-"430 -6 OFFCURVE",
-"467 116 OFFCURVE",
-"467 177 CURVE SMOOTH",
-"467 351 OFFCURVE",
-"185 390 OFFCURVE",
-"185 526 CURVE SMOOTH",
-"185 592 OFFCURVE",
-"241 611 OFFCURVE",
-"277 611 CURVE SMOOTH",
-"382 611 OFFCURVE",
-"370 489 OFFCURVE",
-"370 489 CURVE",
-"472 489 LINE"
+"453 489 OFFCURVE",
+"467 706 OFFCURVE",
+"255 706 CURVE SMOOTH",
+"126 706 OFFCURVE",
+"54 621 OFFCURVE",
+"54 531 CURVE SMOOTH",
+"54 333 OFFCURVE",
+"335 296 OFFCURVE",
+"335 171 CURVE SMOOTH",
+"335 109 OFFCURVE",
+"288 95 OFFCURVE",
+"243 95 CURVE SMOOTH",
+"155 95 OFFCURVE",
+"153 184 OFFCURVE",
+"151 184 CURVE SMOOTH",
+"41 184 LINE SMOOTH",
+"41 184 OFFCURVE",
+"52 -6 OFFCURVE",
+"231 -6 CURVE SMOOTH",
+"411 -6 OFFCURVE",
+"448 116 OFFCURVE",
+"448 177 CURVE SMOOTH",
+"448 351 OFFCURVE",
+"166 390 OFFCURVE",
+"166 526 CURVE SMOOTH",
+"166 592 OFFCURVE",
+"222 611 OFFCURVE",
+"258 611 CURVE SMOOTH",
+"363 611 OFFCURVE",
+"351 489 OFFCURVE",
+"351 489 CURVE",
+"453 489 LINE"
 );
 }
 );
-width = 532;
+width = 502;
 }
 );
-unicode = 0053;
+leftKerningGroup = S;
+rightKerningGroup = S;
+unicode = "0053,0073";
 },
 {
 glyphname = T;
-lastChange = "2019-07-10 07:23:53 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -792,25 +830,200 @@ paths = (
 {
 closed = 1;
 nodes = (
-"232 0 LINE",
-"232 596 LINE",
-"60 596 LINE",
-"60 700 LINE",
-"507 700 LINE",
-"507 596 LINE",
-"336 596 LINE",
-"336 0 LINE"
+"214 0 LINE",
+"214 596 LINE",
+"42 596 LINE",
+"42 700 LINE",
+"489 700 LINE",
+"489 596 LINE",
+"318 596 LINE",
+"318 0 LINE"
 );
 }
 );
-width = 567;
+width = 534;
 }
 );
-unicode = 0054;
+leftKerningGroup = T;
+rightKerningGroup = T;
+unicode = "0054,0074";
 },
 {
 glyphname = U;
-lastChange = "2019-07-06 21:07:50 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"70 699 LINE",
+"65 149 LINE SMOOTH",
+"65 28 OFFCURVE",
+"114 -1 OFFCURVE",
+"324 -1 CURVE SMOOTH",
+"564 -1 OFFCURVE",
+"600 22 OFFCURVE",
+"600 181 CURVE",
+"598 699 LINE",
+"489 699 LINE",
+"490 205 LINE SMOOTH",
+"490 129 OFFCURVE",
+"469 105 OFFCURVE",
+"330 105 CURVE SMOOTH",
+"195 105 OFFCURVE",
+"173 121 OFFCURVE",
+"174 205 CURVE SMOOTH",
+"180 699 LINE"
+);
+}
+);
+width = 663;
+}
+);
+leftKerningGroup = U;
+rightKerningGroup = U;
+unicode = "0055,0075";
+},
+{
+glyphname = V;
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"18 700 LINE",
+"282 0 LINE",
+"373 0 LINE",
+"658 700 LINE",
+"536 700 LINE",
+"331 178 LINE",
+"132 700 LINE"
+);
+}
+);
+width = 677;
+}
+);
+leftKerningGroup = V;
+rightKerningGroup = V;
+unicode = "0056,0076";
+},
+{
+glyphname = W;
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"27 700 LINE",
+"249 0 LINE",
+"340 0 LINE",
+"508 413 LINE",
+"392 417 LINE",
+"308 178 LINE",
+"139 700 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"392 417 LINE",
+"549 0 LINE",
+"640 0 LINE",
+"875 700 LINE",
+"762 700 LINE",
+"587 178 LINE",
+"506 418 LINE"
+);
+}
+);
+width = 904;
+}
+);
+leftKerningGroup = W;
+rightKerningGroup = W;
+unicode = "0057,0077";
+},
+{
+glyphname = X;
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"411 700 LINE",
+"40 0 LINE",
+"156 0 LINE",
+"532 699 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"156 700 LINE",
+"40 700 LINE",
+"411 0 LINE",
+"532 1 LINE"
+);
+}
+);
+width = 575;
+}
+);
+leftKerningGroup = X;
+rightKerningGroup = X;
+unicode = "0058,0078";
+},
+{
+glyphname = Y;
+lastChange = "2026-12-22 16:48:30 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"146 700 LINE",
+"22 700 LINE",
+"281 294 LINE",
+"280 294 LINE",
+"280 0 LINE",
+"392 0 LINE",
+"392 294 LINE",
+"392 294 LINE",
+"628 700 LINE",
+"504 700 LINE",
+"333 411 LINE"
+);
+}
+);
+width = 653;
+}
+);
+leftKerningGroup = Y;
+rightKerningGroup = Y;
+unicode = "0059,0079";
+},
+{
+glyphname = Z;
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -820,657 +1033,141 @@ paths = (
 closed = 1;
 nodes = (
 "65 699 LINE",
-"60 149 LINE SMOOTH",
-"60 28 OFFCURVE",
-"109 -1 OFFCURVE",
-"319 -1 CURVE SMOOTH",
-"559 -1 OFFCURVE",
-"595 22 OFFCURVE",
-"595 181 CURVE",
-"593 699 LINE",
-"484 699 LINE",
-"485 205 LINE SMOOTH",
-"485 129 OFFCURVE",
-"464 105 OFFCURVE",
-"325 105 CURVE SMOOTH",
-"190 105 OFFCURVE",
-"168 121 OFFCURVE",
-"169 205 CURVE SMOOTH",
-"175 699 LINE"
+"65 596 LINE",
+"360 596 LINE",
+"45 0 LINE",
+"479 0 LINE",
+"479 103 LINE",
+"219 103 LINE",
+"539 699 LINE"
 );
 }
 );
-width = 655;
+width = 574;
 }
 );
-unicode = 0055;
+leftKerningGroup = Z;
+rightKerningGroup = Z;
+unicode = "005A,007A";
 },
 {
-glyphname = V;
-lastChange = "2019-07-06 21:12:47 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"60 700 LINE",
-"324 0 LINE",
-"415 0 LINE",
-"700 700 LINE",
-"578 700 LINE",
-"373 178 LINE",
-"174 700 LINE"
-);
-}
-);
-width = 760;
-}
-);
-unicode = 0056;
-},
-{
-glyphname = W;
-lastChange = "2019-07-06 21:13:27 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"60 700 LINE",
-"282 0 LINE",
-"373 0 LINE",
-"541 413 LINE",
-"425 417 LINE",
-"341 178 LINE",
-"172 700 LINE"
-);
-},
-{
-closed = 1;
-nodes = (
-"425 417 LINE",
-"582 0 LINE",
-"673 0 LINE",
-"908 700 LINE",
-"795 700 LINE",
-"620 178 LINE",
-"539 418 LINE"
-);
-}
-);
-width = 968;
-}
-);
-unicode = 0057;
-},
-{
-glyphname = X;
-lastChange = "2019-07-06 20:37:01 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"431 700 LINE",
-"60 0 LINE",
-"176 0 LINE",
-"552 699 LINE"
-);
-},
-{
-closed = 1;
-nodes = (
-"176 700 LINE",
-"60 700 LINE",
-"431 0 LINE",
-"552 1 LINE"
-);
-}
-);
-width = 612;
-}
-);
-unicode = 0058;
-},
-{
-glyphname = Y;
-lastChange = "2019-07-06 21:25:45 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"184 700 LINE",
-"60 700 LINE",
-"319 294 LINE",
-"318 294 LINE",
-"318 0 LINE",
-"430 0 LINE",
-"430 294 LINE",
-"430 294 LINE",
-"666 700 LINE",
-"542 700 LINE",
-"371 411 LINE"
-);
-}
-);
-width = 726;
-}
-);
-unicode = 0059;
-},
-{
-glyphname = Z;
-lastChange = "2019-07-06 21:26:34 +0000";
-layers = (
-{
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-paths = (
-{
-closed = 1;
-nodes = (
-"80 699 LINE",
-"80 596 LINE",
-"375 596 LINE",
-"60 0 LINE",
-"494 0 LINE",
-"494 103 LINE",
-"234 103 LINE",
-"554 699 LINE"
-);
-}
-);
-width = 614;
-}
-);
-unicode = 005A;
-},
-{
-glyphname = a;
-lastChange = "2019-07-06 21:00:28 +0000";
+glyphname = Aacute;
+lastChange = "2026-12-22 17:00:00 +0000";
 layers = (
 {
 components = (
 {
 name = A;
-transform = "{1, 0, 0, 1, 0, 0}";
+},
+{
+name = _acute;
+transform = "{1, 0, 0, 1, 290, 0}";
 }
 );
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
 name = Regular;
-width = 650;
+width = 580;
 }
 );
-unicode = 0061;
+leftKerningGroup = A;
+rightKerningGroup = A;
+unicode = "00C1,00E1";
 },
 {
-glyphname = b;
-lastChange = "2019-07-06 21:00:48 +0000";
+glyphname = Adieresis;
+lastChange = "2026-12-22 17:00:00 +0000";
 layers = (
 {
 components = (
 {
-name = B;
-transform = "{1, 0, 0, 1, 0, 0}";
+name = A;
+},
+{
+name = _dieresis;
+transform = "{1, 0, 0, 1, 297, 0}";
 }
 );
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
 name = Regular;
-width = 549;
+width = 580;
 }
 );
-unicode = 0062;
+leftKerningGroup = A;
+rightKerningGroup = A;
+unicode = "00C4,00E4";
 },
 {
-glyphname = c;
-lastChange = "2019-07-06 21:01:29 +0000";
-layers = (
-{
-components = (
-{
-name = C;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 648;
-}
-);
-unicode = 0063;
-},
-{
-glyphname = d;
-lastChange = "2019-07-06 21:02:02 +0000";
-layers = (
-{
-components = (
-{
-name = D;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 666;
-}
-);
-unicode = 0064;
-},
-{
-glyphname = e;
-lastChange = "2019-06-26 18:40:40 +0000";
+glyphname = Eacute;
+lastChange = "2026-12-22 17:00:00 +0000";
 layers = (
 {
 components = (
 {
 name = E;
-transform = "{1, 0, 0, 1, 0, 0}";
+},
+{
+name = _acute;
+transform = "{1, 0, 0, 1, 246, 0}";
 }
 );
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
 name = Regular;
-width = 502;
+width = 503;
 }
 );
-unicode = 0065;
+leftKerningGroup = E;
+rightKerningGroup = E;
+unicode = "00C9,00E9";
 },
 {
-glyphname = f;
-lastChange = "2019-06-26 19:32:26 +0000";
-layers = (
-{
-components = (
-{
-name = F;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 477;
-}
-);
-unicode = 0066;
-},
-{
-glyphname = g;
-lastChange = "2019-07-06 21:03:18 +0000";
-layers = (
-{
-components = (
-{
-name = G;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 685;
-}
-);
-unicode = 0067;
-},
-{
-glyphname = h;
-lastChange = "2019-06-26 19:13:03 +0000";
-layers = (
-{
-components = (
-{
-name = H;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 568;
-}
-);
-unicode = 0068;
-},
-{
-glyphname = i;
-lastChange = "2019-06-26 19:21:58 +0000";
-layers = (
-{
-components = (
-{
-name = I;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 247;
-}
-);
-unicode = 0069;
-},
-{
-glyphname = j;
-lastChange = "2019-06-26 19:43:21 +0000";
-layers = (
-{
-components = (
-{
-name = J;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 455;
-}
-);
-unicode = 006A;
-},
-{
-glyphname = k;
-lastChange = "2019-06-26 19:50:45 +0000";
-layers = (
-{
-components = (
-{
-name = K;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 661;
-}
-);
-unicode = 006B;
-},
-{
-glyphname = l;
-lastChange = "2019-06-26 18:16:46 +0000";
-layers = (
-{
-components = (
-{
-name = L;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 495;
-}
-);
-unicode = 006C;
-},
-{
-glyphname = m;
-lastChange = "2019-06-26 19:45:57 +0000";
-layers = (
-{
-components = (
-{
-name = M;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 686;
-}
-);
-unicode = 006D;
-},
-{
-glyphname = n;
-lastChange = "2019-07-02 19:58:40 +0000";
-layers = (
-{
-components = (
-{
-name = N;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 621;
-}
-);
-unicode = 006E;
-},
-{
-glyphname = o;
-lastChange = "2019-07-10 07:23:00 +0000";
-layers = (
-{
-components = (
-{
-name = O;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 666;
-}
-);
-unicode = 006F;
-},
-{
-glyphname = p;
-lastChange = "2019-07-06 21:05:23 +0000";
-layers = (
-{
-components = (
-{
-name = P;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 524;
-}
-);
-unicode = 0070;
-},
-{
-glyphname = q;
-lastChange = "2019-07-06 21:05:51 +0000";
-layers = (
-{
-components = (
-{
-name = Q;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 666;
-}
-);
-unicode = 0071;
-},
-{
-glyphname = r;
-lastChange = "2019-07-06 20:29:23 +0000";
-layers = (
-{
-components = (
-{
-name = R;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 642;
-}
-);
-unicode = 0072;
-},
-{
-glyphname = s;
-lastChange = "2019-07-06 21:06:51 +0000";
-layers = (
-{
-components = (
-{
-name = S;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 532;
-}
-);
-unicode = 0073;
-},
-{
-glyphname = t;
-lastChange = "2019-07-10 07:23:44 +0000";
-layers = (
-{
-components = (
-{
-name = T;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 567;
-}
-);
-unicode = 0074;
-},
-{
-glyphname = u;
-lastChange = "2019-07-06 21:07:58 +0000";
+glyphname = Ucircumflex;
+lastChange = "2026-12-22 17:00:00 +0000";
 layers = (
 {
 components = (
 {
 name = U;
-transform = "{1, 0, 0, 1, 0, 0}";
+},
+{
+name = _circumflex;
+transform = "{1, 0, 0, 1, 332, 0}";
 }
 );
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
 name = Regular;
-width = 655;
+width = 663;
 }
 );
-unicode = 0075;
+leftKerningGroup = U;
+rightKerningGroup = U;
+unicode = "00DB,00FB";
 },
 {
-glyphname = v;
-lastChange = "2019-07-06 21:13:06 +0000";
+glyphname = Ubreve;
+lastChange = "2026-12-22 17:00:00 +0000";
 layers = (
 {
 components = (
 {
-name = V;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-rightMetricsKey = auto;
-name = Regular;
-width = 760;
-}
-);
-rightMetricsKey = auto;
-unicode = 0076;
+name = U;
 },
 {
-glyphname = w;
-lastChange = "2019-07-06 21:13:46 +0000";
-layers = (
-{
-components = (
-{
-name = W;
-transform = "{1, 0, 0, 1, 0, 0}";
+name = _breve;
+transform = "{1, 0, 0, 1, 332, 0}";
 }
 );
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
 name = Regular;
-width = 968;
+width = 663;
 }
 );
-unicode = 0077;
-},
-{
-glyphname = x;
-lastChange = "2019-07-06 20:37:32 +0000";
-layers = (
-{
-components = (
-{
-name = X;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 612;
-}
-);
-unicode = 0078;
-},
-{
-glyphname = y;
-lastChange = "2019-07-06 21:25:35 +0000";
-layers = (
-{
-components = (
-{
-name = Y;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 726;
-}
-);
-unicode = 0079;
-},
-{
-glyphname = z;
-lastChange = "2019-07-06 21:26:25 +0000";
-layers = (
-{
-components = (
-{
-name = Z;
-transform = "{1, 0, 0, 1, 0, 0}";
-}
-);
-layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
-name = Regular;
-width = 614;
-}
-);
-unicode = 007A;
+leftKerningGroup = U;
+rightKerningGroup = U;
+unicode = "016C,016D";
 },
 {
 glyphname = zero;
-lastChange = "2019-07-06 20:53:29 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1479,46 +1176,46 @@ paths = (
 {
 closed = 1;
 nodes = (
-"253 709 OFFCURVE",
-"60 681 OFFCURVE",
-"60 354 CURVE SMOOTH",
-"60 17 OFFCURVE",
-"229 -7 OFFCURVE",
-"311 -7 CURVE SMOOTH",
-"388 -7 OFFCURVE",
-"566 22 OFFCURVE",
-"566 354 CURVE SMOOTH",
-"566 686 OFFCURVE",
-"383 709 OFFCURVE",
-"320 709 CURVE SMOOTH"
+"250 709 OFFCURVE",
+"57 681 OFFCURVE",
+"57 354 CURVE SMOOTH",
+"57 17 OFFCURVE",
+"226 -7 OFFCURVE",
+"308 -7 CURVE SMOOTH",
+"385 -7 OFFCURVE",
+"563 22 OFFCURVE",
+"563 354 CURVE SMOOTH",
+"563 686 OFFCURVE",
+"380 709 OFFCURVE",
+"317 709 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"391.899 611 OFFCURVE",
-"461 541.899 OFFCURVE",
-"461 354 CURVE",
-"461 167.684 OFFCURVE",
-"404.519 91 OFFCURVE",
-"315 91 CURVE",
-"221.306 91 OFFCURVE",
-"166 172.836 OFFCURVE",
-"166 344 CURVE",
-"166 514.731 OFFCURVE",
-"215.776 611 OFFCURVE",
-"315 611 CURVE"
+"388.899 611 OFFCURVE",
+"458 541.899 OFFCURVE",
+"458 354 CURVE",
+"458 167.684 OFFCURVE",
+"401.519 91 OFFCURVE",
+"312 91 CURVE",
+"218.306 91 OFFCURVE",
+"163 172.836 OFFCURVE",
+"163 344 CURVE",
+"163 514.731 OFFCURVE",
+"212.776 611 OFFCURVE",
+"312 611 CURVE"
 );
 }
 );
-width = 626;
+width = 610;
 }
 );
 unicode = 0030;
 },
 {
 glyphname = one;
-lastChange = "2019-07-06 20:56:45 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1527,23 +1224,23 @@ paths = (
 {
 closed = 1;
 nodes = (
-"189 0 LINE",
-"189 596 LINE",
-"60 596 LINE",
-"60 700 LINE",
-"293 700 LINE",
-"293 0 LINE"
+"175 0 LINE",
+"175 596 LINE",
+"46 596 LINE",
+"46 700 LINE",
+"279 700 LINE",
+"279 0 LINE"
 );
 }
 );
-width = 353;
+width = 354;
 }
 );
 unicode = 0031;
 },
 {
 glyphname = two;
-lastChange = "2019-07-06 20:57:12 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1552,44 +1249,44 @@ paths = (
 {
 closed = 1;
 nodes = (
-"454 103 LINE",
-"245 104 LINE",
-"245 104 OFFCURVE",
-"385 349 OFFCURVE",
-"401 384 CURVE",
-"401 385 LINE",
-"421 418 OFFCURVE",
-"445 462 OFFCURVE",
-"445 522 CURVE",
-"445 584 OFFCURVE",
-"406 707 OFFCURVE",
-"269 707 CURVE",
-"123 707 OFFCURVE",
-"67 601 OFFCURVE",
-"64 513 CURVE",
-"162 513 LINE",
-"165 537 OFFCURVE",
-"180 608 OFFCURVE",
-"254 608 CURVE",
-"346 608 OFFCURVE",
-"352 531 OFFCURVE",
-"352 522 CURVE",
-"352 490 OFFCURVE",
-"337 459 OFFCURVE",
-"304 412 CURVE",
-"60 0 LINE",
-"454 0 LINE"
+"445 103 LINE",
+"236 104 LINE",
+"236 104 OFFCURVE",
+"376 349 OFFCURVE",
+"392 384 CURVE",
+"392 385 LINE",
+"412 418 OFFCURVE",
+"436 462 OFFCURVE",
+"436 522 CURVE",
+"436 584 OFFCURVE",
+"397 707 OFFCURVE",
+"260 707 CURVE",
+"114 707 OFFCURVE",
+"58 601 OFFCURVE",
+"55 513 CURVE",
+"153 513 LINE",
+"156 537 OFFCURVE",
+"171 608 OFFCURVE",
+"245 608 CURVE",
+"337 608 OFFCURVE",
+"343 531 OFFCURVE",
+"343 522 CURVE",
+"343 490 OFFCURVE",
+"328 459 OFFCURVE",
+"295 412 CURVE",
+"51 0 LINE",
+"445 0 LINE"
 );
 }
 );
-width = 514;
+width = 500;
 }
 );
 unicode = 0032;
 },
 {
 glyphname = three;
-lastChange = "2019-07-06 20:57:51 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 backgroundImage = {
@@ -1604,58 +1301,58 @@ paths = (
 {
 closed = 1;
 nodes = (
-"422 390 OFFCURVE",
-"470 427 OFFCURVE",
-"468 523 CURVE SMOOTH",
-"468 606 OFFCURVE",
-"404 705 OFFCURVE",
-"283 705 CURVE SMOOTH",
-"156 705 OFFCURVE",
-"78 623 OFFCURVE",
-"78 496 CURVE",
-"176 496 LINE",
-"176 552 OFFCURVE",
-"199 614 OFFCURVE",
-"278 614 CURVE SMOOTH",
-"355 614 OFFCURVE",
-"376 550 OFFCURVE",
-"376 516 CURVE SMOOTH",
-"376 461 OFFCURVE",
-"323 405 OFFCURVE",
-"260 405 CURVE SMOOTH",
-"218 405 LINE",
-"218 305 LINE",
-"268 305 LINE SMOOTH",
-"327 305 OFFCURVE",
-"388 278 OFFCURVE",
-"388 200 CURVE SMOOTH",
-"388 111 OFFCURVE",
-"317 93 OFFCURVE",
-"276 93 CURVE SMOOTH",
-"214 93 OFFCURVE",
-"176 127 OFFCURVE",
-"162 194 CURVE",
-"60 196 LINE",
-"66 125 OFFCURVE",
-"121 -5 OFFCURVE",
-"274 -5 CURVE SMOOTH",
-"424 -5 OFFCURVE",
-"485 95 OFFCURVE",
-"485 206 CURVE SMOOTH",
-"485 308 OFFCURVE",
-"422 353 OFFCURVE",
-"396 366 CURVE"
+"407 390 OFFCURVE",
+"455 427 OFFCURVE",
+"453 523 CURVE SMOOTH",
+"453 606 OFFCURVE",
+"389 705 OFFCURVE",
+"268 705 CURVE SMOOTH",
+"141 705 OFFCURVE",
+"63 623 OFFCURVE",
+"63 496 CURVE",
+"161 496 LINE",
+"161 552 OFFCURVE",
+"184 614 OFFCURVE",
+"263 614 CURVE SMOOTH",
+"340 614 OFFCURVE",
+"361 550 OFFCURVE",
+"361 516 CURVE SMOOTH",
+"361 461 OFFCURVE",
+"308 405 OFFCURVE",
+"245 405 CURVE SMOOTH",
+"203 405 LINE",
+"203 305 LINE",
+"253 305 LINE SMOOTH",
+"312 305 OFFCURVE",
+"373 278 OFFCURVE",
+"373 200 CURVE SMOOTH",
+"373 111 OFFCURVE",
+"302 93 OFFCURVE",
+"261 93 CURVE SMOOTH",
+"199 93 OFFCURVE",
+"161 127 OFFCURVE",
+"147 194 CURVE",
+"45 196 LINE",
+"51 125 OFFCURVE",
+"106 -5 OFFCURVE",
+"259 -5 CURVE SMOOTH",
+"409 -5 OFFCURVE",
+"470 95 OFFCURVE",
+"470 206 CURVE SMOOTH",
+"470 308 OFFCURVE",
+"407 353 OFFCURVE",
+"381 366 CURVE"
 );
 }
 );
-width = 545;
+width = 525;
 }
 );
 unicode = 0033;
 },
 {
 glyphname = four;
-lastChange = "2019-07-06 20:58:09 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1664,36 +1361,36 @@ paths = (
 {
 closed = 1;
 nodes = (
-"354 699 LINE",
-"60 263 LINE",
-"60 163 LINE",
-"366 163 LINE",
-"366 0 LINE",
-"463 0 LINE",
-"463 163 LINE",
-"542 163 LINE",
-"542 263 LINE",
-"463 263 LINE",
-"463 699 LINE"
+"340 699 LINE",
+"46 263 LINE",
+"46 163 LINE",
+"352 163 LINE",
+"352 0 LINE",
+"449 0 LINE",
+"449 163 LINE",
+"528 163 LINE",
+"528 263 LINE",
+"449 263 LINE",
+"449 699 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"366 263 LINE",
-"178 263 LINE",
-"366 545 LINE"
+"352 263 LINE",
+"164 263 LINE",
+"352 545 LINE"
 );
 }
 );
-width = 602;
+width = 580;
 }
 );
 unicode = 0034;
 },
 {
 glyphname = five;
-lastChange = "2019-07-06 20:58:25 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1702,45 +1399,45 @@ paths = (
 {
 closed = 1;
 nodes = (
-"501 588 LINE",
-"501 700 LINE",
-"205 700 LINE",
-"60 300 LINE",
-"97 305 OFFCURVE",
-"168 315 OFFCURVE",
-"219 315 CURVE",
-"316 315 OFFCURVE",
-"393 288 OFFCURVE",
-"393 202 CURVE",
-"393 117 OFFCURVE",
-"295 88 OFFCURVE",
-"231 88 CURVE",
-"184 88 OFFCURVE",
-"133 96 OFFCURVE",
-"110 99 CURVE",
-"82 19 LINE",
-"116 8 OFFCURVE",
-"173 -6 OFFCURVE",
-"225 -6 CURVE",
-"280 -6 OFFCURVE",
-"501 6 OFFCURVE",
-"501 214 CURVE",
-"501 427 OFFCURVE",
-"245 404 OFFCURVE",
-"245 404 CURVE",
-"222 400 LINE",
-"282 588 LINE"
+"486 588 LINE",
+"486 700 LINE",
+"190 700 LINE",
+"45 300 LINE",
+"82 305 OFFCURVE",
+"153 315 OFFCURVE",
+"204 315 CURVE",
+"301 315 OFFCURVE",
+"378 288 OFFCURVE",
+"378 202 CURVE",
+"378 117 OFFCURVE",
+"280 88 OFFCURVE",
+"216 88 CURVE",
+"169 88 OFFCURVE",
+"118 96 OFFCURVE",
+"95 99 CURVE",
+"67 19 LINE",
+"101 8 OFFCURVE",
+"158 -6 OFFCURVE",
+"210 -6 CURVE",
+"265 -6 OFFCURVE",
+"486 6 OFFCURVE",
+"486 214 CURVE",
+"486 427 OFFCURVE",
+"230 404 OFFCURVE",
+"230 404 CURVE",
+"207 400 LINE",
+"267 588 LINE"
 );
 }
 );
-width = 561;
+width = 549;
 }
 );
 unicode = 0035;
 },
 {
 glyphname = six;
-lastChange = "2019-07-06 20:58:43 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1749,52 +1446,52 @@ paths = (
 {
 closed = 1;
 nodes = (
-"395.794 402 OFFCURVE",
-"474 361.943 OFFCURVE",
-"474 256 CURVE",
-"474 143.756 OFFCURVE",
-"401.553 98 OFFCURVE",
-"316 98 CURVE",
-"235.564 98 OFFCURVE",
-"164 147.618 OFFCURVE",
-"164 256 CURVE",
-"164 354.157 OFFCURVE",
-"244.375 402 OFFCURVE",
-"328 402 CURVE"
+"387.794 402 OFFCURVE",
+"466 361.943 OFFCURVE",
+"466 256 CURVE",
+"466 143.756 OFFCURVE",
+"393.553 98 OFFCURVE",
+"308 98 CURVE",
+"227.564 98 OFFCURVE",
+"156 147.618 OFFCURVE",
+"156 256 CURVE",
+"156 354.157 OFFCURVE",
+"236.375 402 OFFCURVE",
+"320 402 CURVE"
 );
 },
 {
 closed = 1;
 nodes = (
-"281 703 LINE",
-"124 447 LINE SMOOTH",
-"89 378 OFFCURVE",
-"60 320 OFFCURVE",
-"60 256 CURVE SMOOTH",
-"60 76 OFFCURVE",
-"171 0 OFFCURVE",
-"310 0 CURVE SMOOTH",
-"444 0 OFFCURVE",
-"577 76 OFFCURVE",
-"577 256 CURVE SMOOTH",
-"577 436 OFFCURVE",
-"438 500 OFFCURVE",
-"333 500 CURVE SMOOTH",
-"293 500 OFFCURVE",
-"267 492 OFFCURVE",
-"267 492 CURVE",
-"385 703 LINE"
+"273 703 LINE",
+"116 447 LINE SMOOTH",
+"81 378 OFFCURVE",
+"52 320 OFFCURVE",
+"52 256 CURVE SMOOTH",
+"52 76 OFFCURVE",
+"163 0 OFFCURVE",
+"302 0 CURVE SMOOTH",
+"436 0 OFFCURVE",
+"569 76 OFFCURVE",
+"569 256 CURVE SMOOTH",
+"569 436 OFFCURVE",
+"430 500 OFFCURVE",
+"325 500 CURVE SMOOTH",
+"285 500 OFFCURVE",
+"259 492 OFFCURVE",
+"259 492 CURVE",
+"377 703 LINE"
 );
 }
 );
-width = 637;
+width = 614;
 }
 );
 unicode = 0036;
 },
 {
 glyphname = seven;
-lastChange = "2019-07-06 20:59:13 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1803,24 +1500,24 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 596 LINE",
-"424 596 LINE",
-"182 0 LINE",
-"185 0 LINE",
-"294 0 LINE",
-"578 700 LINE",
-"60 700 LINE"
+"43 596 LINE",
+"407 596 LINE",
+"165 0 LINE",
+"168 0 LINE",
+"277 0 LINE",
+"561 700 LINE",
+"43 700 LINE"
 );
 }
 );
-width = 638;
+width = 583;
 }
 );
 unicode = 0037;
 },
 {
 glyphname = eight;
-lastChange = "2019-07-06 21:12:27 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1829,75 +1526,75 @@ paths = (
 {
 closed = 1;
 nodes = (
-"161 710 OFFCURVE",
-"84 619 OFFCURVE",
-"84 516 CURVE SMOOTH",
-"84 424 OFFCURVE",
-"141 377 OFFCURVE",
-"141 377 CURVE SMOOTH",
-"141 377 OFFCURVE",
-"60 339 OFFCURVE",
-"60 208 CURVE SMOOTH",
-"62 118 OFFCURVE",
-"122 -8 OFFCURVE",
-"280 -8 CURVE SMOOTH",
-"443 -8 OFFCURVE",
-"511 93 OFFCURVE",
-"511 213 CURVE SMOOTH",
-"511 333 OFFCURVE",
-"434 379 OFFCURVE",
-"434 379 CURVE SMOOTH",
-"434 379 OFFCURVE",
-"487 416 OFFCURVE",
-"487 518 CURVE SMOOTH",
-"487 655 OFFCURVE",
-"374 710 OFFCURVE",
-"297 710 CURVE SMOOTH"
+"152 710 OFFCURVE",
+"75 619 OFFCURVE",
+"75 516 CURVE SMOOTH",
+"75 424 OFFCURVE",
+"132 377 OFFCURVE",
+"132 377 CURVE SMOOTH",
+"132 377 OFFCURVE",
+"51 339 OFFCURVE",
+"51 208 CURVE SMOOTH",
+"53 118 OFFCURVE",
+"113 -8 OFFCURVE",
+"271 -8 CURVE SMOOTH",
+"434 -8 OFFCURVE",
+"502 93 OFFCURVE",
+"502 213 CURVE SMOOTH",
+"502 333 OFFCURVE",
+"425 379 OFFCURVE",
+"425 379 CURVE SMOOTH",
+"425 379 OFFCURVE",
+"478 416 OFFCURVE",
+"478 518 CURVE SMOOTH",
+"478 655 OFFCURVE",
+"365 710 OFFCURVE",
+"288 710 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"340 323 OFFCURVE",
-"410 300 OFFCURVE",
-"410 208 CURVE SMOOTH",
-"410 116 OFFCURVE",
-"333 97 OFFCURVE",
-"289 97 CURVE SMOOTH",
-"244 97 OFFCURVE",
-"165 118 OFFCURVE",
-"165 211 CURVE SMOOTH",
-"165 304 OFFCURVE",
-"242 323 OFFCURVE",
-"289 323 CURVE SMOOTH"
+"331 323 OFFCURVE",
+"401 300 OFFCURVE",
+"401 208 CURVE SMOOTH",
+"401 116 OFFCURVE",
+"324 97 OFFCURVE",
+"280 97 CURVE SMOOTH",
+"235 97 OFFCURVE",
+"156 118 OFFCURVE",
+"156 211 CURVE SMOOTH",
+"156 304 OFFCURVE",
+"233 323 OFFCURVE",
+"280 323 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"353 608 OFFCURVE",
-"390 570 OFFCURVE",
-"390 518 CURVE SMOOTH",
-"390 465 OFFCURVE",
-"359 420 OFFCURVE",
-"289 420 CURVE SMOOTH",
-"218 420 OFFCURVE",
-"186 469 OFFCURVE",
-"186 514 CURVE SMOOTH",
-"186 558 OFFCURVE",
-"222 608 OFFCURVE",
-"289 608 CURVE SMOOTH"
+"344 608 OFFCURVE",
+"381 570 OFFCURVE",
+"381 518 CURVE SMOOTH",
+"381 465 OFFCURVE",
+"350 420 OFFCURVE",
+"280 420 CURVE SMOOTH",
+"209 420 OFFCURVE",
+"177 469 OFFCURVE",
+"177 514 CURVE SMOOTH",
+"177 558 OFFCURVE",
+"213 608 OFFCURVE",
+"280 608 CURVE SMOOTH"
 );
 }
 );
-width = 571;
+width = 553;
 }
 );
 unicode = 0038;
 },
 {
 glyphname = nine;
-lastChange = "2019-07-06 20:56:06 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1906,51 +1603,51 @@ paths = (
 {
 closed = 1;
 nodes = (
-"473 358 OFFCURVE",
-"407 305 OFFCURVE",
-"316 305 CURVE SMOOTH",
-"219 305 OFFCURVE",
-"159 368 OFFCURVE",
-"159 456 CURVE SMOOTH",
-"159 541 OFFCURVE",
-"227 610 OFFCURVE",
-"316 610 CURVE SMOOTH",
-"409 610 OFFCURVE",
-"473 543 OFFCURVE",
-"473 458 CURVE SMOOTH"
+"459 358 OFFCURVE",
+"393 305 OFFCURVE",
+"302 305 CURVE SMOOTH",
+"205 305 OFFCURVE",
+"145 368 OFFCURVE",
+"145 456 CURVE SMOOTH",
+"145 541 OFFCURVE",
+"213 610 OFFCURVE",
+"302 610 CURVE SMOOTH",
+"395 610 OFFCURVE",
+"459 543 OFFCURVE",
+"459 458 CURVE SMOOTH"
 );
 },
 {
 closed = 1;
 nodes = (
-"339 0 LINE",
-"534 318 LINE",
-"534 318 OFFCURVE",
-"573 375 OFFCURVE",
-"573 447 CURVE SMOOTH",
-"573 541 OFFCURVE",
-"524 706 OFFCURVE",
-"325 710 CURVE SMOOTH",
-"125 712 OFFCURVE",
-"60 553 OFFCURVE",
-"60 444 CURVE SMOOTH",
-"60 285 OFFCURVE",
-"185 214 OFFCURVE",
-"276 212 CURVE SMOOTH",
-"358 212 LINE",
-"228 0 LINE",
-"234 0 LINE"
+"325 0 LINE",
+"520 318 LINE",
+"520 318 OFFCURVE",
+"559 375 OFFCURVE",
+"559 447 CURVE SMOOTH",
+"559 541 OFFCURVE",
+"510 706 OFFCURVE",
+"311 710 CURVE SMOOTH",
+"111 712 OFFCURVE",
+"46 553 OFFCURVE",
+"46 444 CURVE SMOOTH",
+"46 285 OFFCURVE",
+"171 214 OFFCURVE",
+"262 212 CURVE SMOOTH",
+"344 212 LINE",
+"214 0 LINE",
+"220 0 LINE"
 );
 }
 );
-width = 633;
+width = 605;
 }
 );
 unicode = 0039;
 },
 {
 glyphname = comma;
-lastChange = "2019-07-06 21:11:07 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1959,21 +1656,21 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 0 LINE",
-"162 0 LINE",
-"225 157 LINE",
-"114 157 LINE"
+"25 0 LINE",
+"127 0 LINE",
+"190 157 LINE",
+"79 157 LINE"
 );
 }
 );
-width = 285;
+width = 229;
 }
 );
 unicode = 002C;
 },
 {
 glyphname = period;
-lastChange = "2019-07-06 21:11:56 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1982,29 +1679,29 @@ paths = (
 {
 closed = 1;
 nodes = (
-"203 34 OFFCURVE",
-"168 0 OFFCURVE",
-"134 0 CURVE SMOOTH",
-"94 0 OFFCURVE",
-"60 34 OFFCURVE",
-"60 69 CURVE SMOOTH",
-"60 108 OFFCURVE",
-"94 143 OFFCURVE",
-"134 143 CURVE SMOOTH",
-"168 143 OFFCURVE",
-"203 108 OFFCURVE",
-"203 69 CURVE SMOOTH"
+"168 34 OFFCURVE",
+"133 0 OFFCURVE",
+"99 0 CURVE SMOOTH",
+"59 0 OFFCURVE",
+"25 34 OFFCURVE",
+"25 69 CURVE SMOOTH",
+"25 108 OFFCURVE",
+"59 143 OFFCURVE",
+"99 143 CURVE SMOOTH",
+"133 143 OFFCURVE",
+"168 108 OFFCURVE",
+"168 69 CURVE SMOOTH"
 );
 }
 );
-width = 263;
+width = 200;
 }
 );
 unicode = 002E;
 },
 {
 glyphname = quotesingle;
-lastChange = "2019-07-10 07:28:27 +0000";
+lastChange = "2026-12-22 16:48:30 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -2013,14 +1710,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"60 545 LINE",
-"162 545 LINE",
-"225 702 LINE",
-"114 702 LINE"
+"45 545 LINE",
+"147 545 LINE",
+"210 702 LINE",
+"99 702 LINE"
 );
 }
 );
-width = 285;
+width = 240;
 }
 );
 unicode = 0027;
@@ -2327,6 +2024,136 @@ width = 490;
 unicode = 003F;
 },
 {
+export = 0;
+glyphname = _acute;
+lastChange = "2026-12-22 17:00:00 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"-62 762 LINE",
+"34 762 LINE",
+"112 900 LINE",
+"-2 900 LINE"
+);
+}
+);
+width = 0;
+}
+);
+},
+{
+export = 0;
+glyphname = _dieresis;
+lastChange = "2026-12-22 17:00:00 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"-35 789 OFFCURVE",
+"-63 762 OFFCURVE",
+"-90 762 CURVE SMOOTH",
+"-122 762 OFFCURVE",
+"-149 789 OFFCURVE",
+"-149 817 CURVE SMOOTH",
+"-149 848 OFFCURVE",
+"-122 876 OFFCURVE",
+"-90 876 CURVE SMOOTH",
+"-63 876 OFFCURVE",
+"-35 848 OFFCURVE",
+"-35 817 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"149 789 OFFCURVE",
+"121 762 OFFCURVE",
+"94 762 CURVE SMOOTH",
+"62 762 OFFCURVE",
+"35 789 OFFCURVE",
+"35 817 CURVE SMOOTH",
+"35 848 OFFCURVE",
+"62 876 OFFCURVE",
+"94 876 CURVE SMOOTH",
+"121 876 OFFCURVE",
+"149 848 OFFCURVE",
+"149 817 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+},
+{
+export = 0;
+glyphname = _circumflex;
+lastChange = "2026-12-22 17:00:00 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"-158 762 LINE",
+"-64 762 LINE",
+"0 844 LINE",
+"64 762 LINE",
+"158 762 LINE",
+"46 900 LINE",
+"-46 900 LINE"
+);
+}
+);
+width = 0;
+}
+);
+},
+{
+export = 0;
+glyphname = _breve;
+lastChange = "2026-12-22 17:00:00 +0000";
+layers = (
+{
+layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
+name = Regular;
+paths = (
+{
+closed = 1;
+nodes = (
+"-146 900 LINE",
+"-146 812 OFFCURVE",
+"-92 762 OFFCURVE",
+"0 762 CURVE",
+"92 762 OFFCURVE",
+"146 812 OFFCURVE",
+"146 900 CURVE",
+"68 900 LINE",
+"68 858 OFFCURVE",
+"42 836 OFFCURVE",
+"0 836 CURVE",
+"-42 836 OFFCURVE",
+"-68 858 OFFCURVE",
+"-68 900 CURVE"
+);
+}
+);
+width = 0;
+}
+);
+},
+{
 glyphname = space;
 lastChange = "2019-07-10 07:23:36 +0000";
 layers = (
@@ -2346,4457 +2173,1708 @@ name = Regular;
 );
 kerning = {
 "4646E42D-B7EF-4922-8014-FEFC5A6E791A" = {
-A = {
-A = "-42";
-B = "-24";
-C = "-72";
-D = "-10";
-E = "-21";
-F = "-10";
-G = "-62";
-H = "-20";
-I = "-20";
-J = "-30";
-K = "-8";
-L = "-10";
-M = "-24";
-N = "-10";
-O = "-60";
-P = "-24";
-Q = "-60";
-R = "-16";
-S = "-52";
-T = "-116";
-U = "-23";
-V = "-140";
-W = "-120";
-X = "-56";
-Y = "-150";
-Z = "-44";
-a = "-42";
-b = "-24";
-c = "-72";
-comma = "-30";
-d = "-10";
-e = "-21";
-eight = "-18";
-f = "-10";
-five = "-20";
-four = "-42";
-g = "-62";
-h = "-20";
-i = "-20";
-j = "-30";
-k = "-8";
-l = "-10";
-m = "-24";
-n = "-10";
-nine = "-50";
-o = "-60";
-one = "-80";
-p = "-24";
-period = "-30";
-q = "-60";
-quotesingle = "-110";
-r = "-16";
-s = "-52";
-seven = "-64";
-six = "-36";
-space = 0;
-t = "-116";
-three = "-24";
-two = "-20";
-u = "-23";
-v = "-140";
-w = "-120";
-x = "-56";
-y = "-150";
-z = "-44";
-zero = "-40";
-};
-B = {
-A = "-60";
-B = "-18";
-C = "-40";
-D = "-30";
-E = "-12";
-F = "-12";
-G = "-40";
-H = "-10";
-I = "-10";
-J = "-30";
-K = "-10";
-L = "-4";
-M = "-24";
-N = "-20";
-O = "-20";
-P = "-10";
-Q = "-30";
-R = 0;
-S = "-20";
-T = "-60";
-U = "-6";
-V = "-92";
-W = "-60";
-X = "-34";
-Y = "-60";
-Z = "-40";
-a = "-60";
-b = "-18";
-c = "-40";
-comma = "-50";
-d = "-30";
-e = "-12";
-eight = "-26";
-f = "-12";
-five = "-30";
-four = "-16";
-g = "-40";
-h = "-10";
-i = "-10";
-j = "-30";
-k = "-10";
-l = "-4";
-m = "-24";
-n = "-20";
-nine = "-30";
-o = "-20";
-one = "-50";
-p = "-10";
-period = "-50";
-q = "-30";
-quotesingle = "-36";
-s = "-20";
-seven = "-50";
-six = "-24";
-space = "-10";
-t = "-60";
-three = "-26";
-two = "-34";
-u = "-6";
-v = "-92";
-w = "-60";
-x = "-34";
-y = "-60";
-z = "-40";
-zero = "-18";
-};
-C = {
-A = "-80";
-B = "-30";
-C = "-40";
-D = "-20";
-E = "-30";
-F = "-22";
-G = "-30";
-H = "-22";
-I = "-34";
-J = "-40";
-K = "-12";
-L = "-13";
-M = "-18";
-N = "-23";
-O = "-40";
-P = "-20";
-Q = "-20";
-R = "-20";
-S = "-20";
-T = "-60";
-U = "-24";
-V = "-70";
-W = "-70";
-X = "-70";
-Y = "-100";
-Z = "-50";
-a = "-80";
-b = "-30";
-c = "-40";
-comma = "-60";
-d = "-20";
-e = "-30";
-eight = "-30";
-f = "-22";
-five = "-46";
-four = "-40";
-g = "-30";
-h = "-22";
-i = "-34";
-j = "-40";
-k = "-12";
-l = "-13";
-m = "-18";
-n = "-23";
-nine = "-20";
-o = "-40";
-one = "-40";
-p = "-20";
-period = "-60";
-q = "-20";
-quotesingle = "-30";
-r = "-20";
-s = "-20";
-seven = "-50";
-six = "-20";
-t = "-60";
-three = "-20";
-two = "-30";
-u = "-24";
-v = "-70";
-w = "-70";
-x = "-70";
-y = "-100";
-z = "-50";
-zero = "-20";
-};
-D = {
-A = "-70";
-B = "-12";
-C = "-30";
-D = "-16";
-E = "-2";
-F = "-10";
-G = "-16";
-H = "-10";
-I = "-10";
-J = "-60";
-K = "-10";
-L = "-10";
-M = "-10";
-N = "-10";
-O = "-26";
-P = "-20";
-Q = "-30";
-R = "-14";
-S = "-24";
-T = "-80";
-U = "-10";
-V = "-86";
-W = "-90";
-X = "-80";
-Y = "-100";
-Z = "-70";
-a = "-70";
-b = "-12";
-c = "-30";
-comma = "-50";
-d = "-16";
-e = "-2";
-eight = "-24";
-f = "-10";
-five = "-40";
-four = "-26";
-g = "-16";
-h = "-10";
-i = "-10";
-j = "-60";
-k = "-10";
-l = "-10";
-m = "-10";
-n = "-10";
-nine = "-20";
-o = "-26";
-one = "-80";
-p = "-20";
-period = "-50";
-q = "-30";
-quotesingle = "-50";
-r = "-14";
-s = "-24";
-seven = "-70";
-six = "-20";
-space = 0;
-t = "-80";
-three = "-30";
-two = "-50";
-u = "-10";
-v = "-86";
-w = "-90";
-x = "-80";
-y = "-100";
-z = "-70";
-zero = "-12";
-};
-E = {
-A = "-30";
-B = 0;
-C = "-50";
-D = "-8";
-E = 16;
-F = "-10";
-G = "-50";
-H = "-2";
-I = 0;
-J = 0;
-K = "-8";
-L = 10;
-M = "-10";
-N = 0;
-O = "-60";
-P = 0;
-Q = "-50";
-R = 10;
-S = "-28";
-T = "-38";
-U = "-6";
-V = "-60";
-W = "-50";
-X = "-30";
-Y = "-40";
-Z = "-32";
-a = "-30";
-b = 0;
-c = "-50";
-comma = "-30";
-d = "-8";
-e = 16;
-eight = "-30";
-f = "-10";
-five = "-10";
-four = "-30";
-g = "-50";
-h = "-2";
-i = 0;
-j = 0;
-k = "-8";
-l = 10;
-m = "-10";
-n = 0;
-nine = "-30";
-o = "-60";
-one = "-24";
-p = 0;
-period = "-30";
-q = "-50";
-quotesingle = "-20";
-r = 10;
-s = "-28";
-seven = "-10";
-six = "-14";
-space = 10;
-t = "-38";
-three = "-20";
-two = "-10";
-u = "-6";
-v = "-60";
-w = "-50";
-x = "-30";
-y = "-40";
-z = "-32";
-zero = "-40";
-};
-F = {
-A = "-115";
-B = 0;
-C = "-70";
-D = "-20";
-E = "-20";
-F = "-20";
-G = "-50";
-H = 0;
-I = "-10";
-J = "-150";
-K = 3;
-L = 0;
-M = 2;
-N = 2;
-O = "-60";
-P = 6;
-Q = "-60";
-R = "-10";
-S = "-60";
-T = "-10";
-U = "-20";
-V = "-40";
-W = "-40";
-X = "-20";
-Y = "-38";
-Z = "-20";
-a = "-115";
-b = 0;
-c = "-70";
-comma = "-120";
-d = "-20";
-e = "-20";
-eight = "-50";
-f = "-20";
-five = "-70";
-four = "-70";
-g = "-50";
-h = 0;
-i = "-10";
-j = "-150";
-k = 3;
-l = 0;
-m = 2;
-n = 2;
-nine = "-40";
-o = "-60";
-one = "-30";
-p = 6;
-period = "-120";
-q = "-60";
-quotesingle = 0;
-r = "-10";
-s = "-60";
-seven = "-10";
-six = "-60";
-space = "-50";
-t = "-10";
-three = "-50";
-two = "-40";
-u = "-20";
-v = "-40";
-w = "-40";
-x = "-20";
-y = "-38";
-z = "-20";
-zero = "-40";
-};
-G = {
-A = "-60";
-B = "-6";
-C = "-30";
-D = "-10";
-E = 0;
-F = 4;
-G = "-20";
-H = 0;
-I = "-4";
-J = "-50";
-K = 4;
-L = 5;
-M = "-20";
-N = "-20";
-O = "-25";
-P = "-6";
-Q = "-30";
-R = 2;
-S = "-26";
-T = "-60";
-U = 2;
-V = "-66";
-W = "-62";
-X = "-50";
-Y = "-70";
-Z = "-50";
-a = "-60";
-b = "-6";
-c = "-30";
-comma = "-50";
-d = "-10";
-e = 0;
-eight = 4;
-f = 4;
-five = "-6";
-four = "-6";
-g = "-20";
-h = 0;
-i = "-4";
-j = "-50";
-k = 4;
-l = 5;
-m = "-20";
-n = "-20";
-nine = "-12";
-o = "-25";
-one = "-50";
-p = "-6";
-period = "-50";
-q = "-30";
-quotesingle = "-30";
-r = 2;
-s = "-26";
-seven = "-30";
-six = "-10";
-t = "-60";
-three = "-20";
-two = "-10";
-u = 2;
-v = "-66";
-w = "-62";
-x = "-50";
-y = "-70";
-z = "-50";
-zero = "-6";
-};
-H = {
-A = "-20";
-B = 4;
-C = "-6";
-D = 0;
-E = 16;
-F = 0;
-G = "-20";
-H = 4;
-I = 20;
-J = "-2";
-K = 4;
-L = 4;
-M = 4;
-N = 4;
-O = "-10";
-P = 10;
-Q = "-10";
-R = 18;
-S = 0;
-T = 0;
-U = 6;
-V = "-20";
-W = "-20";
-X = 0;
-Y = "-20";
-Z = "-4";
-a = "-20";
-b = 4;
-c = "-6";
-comma = "-4";
-d = 0;
-e = 16;
-eight = 12;
-f = 0;
-five = "-2";
-four = "-4";
-g = "-20";
-h = 4;
-i = 20;
-j = "-2";
-k = 4;
-l = 4;
-m = 4;
-n = 4;
-nine = 10;
-o = "-10";
-one = 6;
-p = 10;
-period = "-10";
-q = "-10";
-quotesingle = "-4";
-r = 18;
-s = 0;
-seven = 2;
-six = 6;
-space = 0;
-t = 0;
-three = 6;
-two = "-2";
-u = 6;
-v = "-20";
-w = "-20";
-x = 0;
-y = "-20";
-z = "-4";
-zero = 4;
-};
-I = {
-A = "-20";
-B = 0;
-C = "-10";
-D = 14;
-E = 14;
-F = 30;
-G = "-20";
-H = 10;
-I = 10;
-J = "-10";
-K = 14;
-L = 6;
-M = 0;
-N = 14;
-O = "-4";
-P = 0;
-Q = "-10";
-R = 20;
-S = "-14";
-T = "-10";
-U = 14;
-V = "-40";
-W = "-20";
-X = "-18";
-Y = "-38";
-Z = 0;
-a = "-20";
-c = "-10";
-comma = 0;
-d = 14;
-e = 14;
-eight = 4;
-f = 30;
-five = "-2";
-four = "-4";
-g = "-20";
-h = 10;
-i = 10;
-j = "-10";
-k = 14;
-l = 6;
-m = 0;
-n = 14;
-nine = 4;
-o = "-4";
-one = "-8";
-p = 0;
-period = 0;
-q = "-10";
-quotesingle = 0;
-r = 20;
-s = "-14";
-seven = 8;
-six = 6;
-space = 0;
-t = "-10";
-three = "-10";
-two = 0;
-u = 14;
-v = "-40";
-w = "-20";
-x = "-18";
-y = "-38";
-z = 0;
-zero = 4;
-};
-J = {
-A = "-40";
-B = 4;
-C = "-12";
-D = 4;
-E = "-6";
-F = 4;
-G = "-4";
-H = 4;
-J = "-30";
-K = 4;
-L = 4;
-M = 0;
-N = 0;
-O = "-12";
-P = 0;
-Q = "-12";
-R = 0;
-S = "-14";
-T = "-8";
-U = 6;
-V = "-24";
-W = "-18";
-X = "-22";
-Y = "-28";
-Z = "-12";
-a = "-40";
-b = 4;
-c = "-12";
-comma = "-40";
-d = 4;
-e = "-6";
-eight = 0;
-f = 4;
-five = "-8";
-four = "-8";
-g = "-4";
-h = 4;
-i = 0;
-j = "-30";
-k = 4;
-l = 4;
-m = 0;
-n = 0;
-nine = "-6";
-o = "-12";
-one = 0;
-p = 0;
-period = "-40";
-q = "-12";
-quotesingle = "-14";
-r = 0;
-s = "-14";
-seven = 0;
-six = "-6";
-space = 0;
-t = "-8";
-three = "-8";
-two = "-6";
-u = 6;
-v = "-24";
-w = "-18";
-x = "-22";
-y = "-28";
-z = "-12";
-zero = 0;
-};
-K = {
-A = "-46";
-B = "-16";
-C = "-80";
-D = "-20";
-E = "-16";
-F = "-20";
-G = "-80";
-H = "-26";
-I = "-30";
-J = "-60";
-K = "-10";
-L = "-20";
-M = "-30";
-N = "-24";
-O = "-100";
-P = 0;
-Q = "-80";
-R = "-34";
-S = "-70";
-T = "-70";
-U = "-30";
-V = "-70";
-W = "-94";
-X = "-40";
-Y = "-70";
-Z = "-40";
-a = "-46";
-b = "-16";
-c = "-80";
-comma = "-30";
-d = "-20";
-e = "-16";
-eight = "-70";
-f = "-20";
-five = "-54";
-four = "-100";
-g = "-80";
-h = "-26";
-i = "-30";
-j = "-60";
-k = "-10";
-l = "-20";
-m = "-30";
-n = "-24";
-nine = "-96";
-o = "-100";
-one = "-50";
-period = "-30";
-q = "-80";
-quotesingle = "-86";
-r = "-34";
-s = "-70";
-seven = "-60";
-six = "-86";
-space = "-40";
-t = "-70";
-three = "-68";
-two = "-40";
-u = "-30";
-v = "-70";
-w = "-94";
-x = "-40";
-y = "-70";
-z = "-40";
-zero = "-80";
-};
-L = {
-A = "-36";
-B = 0;
-C = "-60";
-D = 0;
-E = "-10";
-F = "-10";
-G = "-70";
-H = 0;
-I = 0;
-J = "-30";
-K = 0;
-L = 4;
-M = 0;
-N = 0;
-O = "-82";
-P = 0;
-Q = "-70";
-R = 0;
-S = "-40";
-T = "-130";
-U = "-24";
-V = "-157";
-W = "-140";
-X = "-20";
-Y = "-140";
-Z = "-20";
-a = "-36";
-b = 0;
-c = "-60";
-comma = "-10";
-d = 0;
-e = "-10";
-eight = "-30";
-f = "-10";
-five = "-20";
-four = "-60";
-g = "-70";
-h = 0;
-i = 0;
-j = "-30";
-k = 0;
-l = 4;
-m = 0;
-n = 0;
-nine = "-100";
-o = "-82";
-one = "-80";
-p = 0;
-period = "-10";
-q = "-70";
-quotesingle = "-110";
-r = 0;
-s = "-40";
-seven = "-80";
-six = "-40";
-space = "-50";
-t = "-130";
-three = "-44";
-two = "-30";
-u = "-24";
-v = "-157";
-w = "-140";
-x = "-20";
-y = "-140";
-z = "-20";
-zero = "-40";
-};
-M = {
-A = "-20";
-B = 4;
-C = "-6";
-D = 16;
-E = 30;
-F = 0;
-G = "-20";
-H = 0;
-I = 10;
-J = "-10";
-K = 10;
-L = 10;
-M = 24;
-N = 10;
-O = "-20";
-P = 10;
-Q = "-10";
-R = 0;
-S = "-2";
-T = "-10";
-U = 14;
-V = "-20";
-W = "-20";
-X = "-10";
-Y = "-40";
-Z = "-10";
-a = "-20";
-b = 4;
-c = "-6";
-comma = "-16";
-d = 16;
-e = 30;
-eight = 0;
-f = 0;
-five = 0;
+"@MMK_L_A" = {
+"@MMK_R_A" = 28;
+"@MMK_R_B" = 1;
+"@MMK_R_C" = "-33";
+"@MMK_R_D" = 11;
+"@MMK_R_E" = "-4";
+"@MMK_R_F" = 13;
+"@MMK_R_G" = "-19";
+"@MMK_R_H" = 3;
+"@MMK_R_I" = 3;
+"@MMK_R_J" = 23;
+"@MMK_R_K" = 11;
+"@MMK_R_L" = 13;
+"@MMK_R_M" = "-1";
+"@MMK_R_N" = 13;
+"@MMK_R_O" = "-19";
+"@MMK_R_P" = 3;
+"@MMK_R_Q" = "-17";
+"@MMK_R_R" = 11;
+"@MMK_R_S" = "-5";
+"@MMK_R_T" = "-70";
+"@MMK_R_U" = 0;
+"@MMK_R_V" = "-70";
+"@MMK_R_W" = "-59";
+"@MMK_R_X" = "-8";
+"@MMK_R_Y" = "-84";
+"@MMK_R_Z" = "-1";
+comma = 33;
+eight = 19;
+five = 23;
 four = 0;
-g = "-20";
-h = 0;
-i = 10;
-j = "-10";
-k = 10;
-l = 10;
-m = 24;
-n = 10;
-nine = 0;
-o = "-20";
-one = 0;
-p = 10;
-period = "-12";
-q = "-10";
-quotesingle = "-20";
-r = 0;
-s = "-2";
-seven = 0;
+nine = "-8";
+one = "-38";
+period = 33;
+quotesingle = "-67";
+seven = "-19";
 six = 0;
-space = 0;
-t = "-10";
-three = 0;
-two = 0;
-u = 14;
-v = "-20";
-w = "-20";
-x = "-10";
-y = "-40";
-z = "-10";
-zero = "-6";
-};
-N = {
-A = "-16";
-B = 10;
-C = "-20";
-D = 26;
-E = 10;
-F = 0;
-G = "-8";
-H = 0;
-I = 16;
-J = "-10";
-K = 18;
-L = 0;
-M = 12;
-N = 0;
-O = "-8";
-P = 0;
-Q = "-20";
-R = 0;
-S = "-10";
-T = "-26";
-U = 0;
-V = "-42";
-W = "-30";
-X = 0;
-Y = "-20";
-Z = 0;
-a = "-16";
-b = 10;
-c = "-20";
-comma = "-12";
-d = 26;
-e = 10;
-eight = 10;
-f = 0;
-five = 0;
-four = "-4";
-g = "-8";
-h = 0;
-i = 16;
-j = "-10";
-k = 18;
-l = 0;
-m = 12;
-n = 0;
-nine = 6;
-o = "-8";
-one = "-14";
-p = 0;
-period = 0;
-q = "-20";
-quotesingle = "-6";
-r = 0;
-s = "-10";
-seven = "-10";
-six = 8;
-space = 10;
-t = "-26";
-three = 4;
-two = 0;
-u = 0;
-v = "-42";
-w = "-30";
-x = 0;
-y = "-20";
-z = 0;
-zero = 4;
-};
-O = {
-A = "-66";
-B = "-10";
-C = "-20";
-D = "-8";
-E = "-16";
-F = "-10";
-G = "-26";
-H = "-10";
-I = "-12";
-J = "-40";
-K = 6;
-L = "-6";
-M = "-14";
-N = "-2";
-O = "-22";
-P = "-14";
-Q = "-30";
-R = "-16";
-S = "-40";
-T = "-66";
-U = "-10";
-V = "-88";
-W = "-72";
-X = "-58";
-Y = "-106";
-Z = "-50";
-a = "-66";
-b = "-10";
-c = "-20";
-comma = "-50";
-d = "-8";
-e = "-16";
-eight = "-10";
-f = "-10";
-five = "-20";
-four = "-20";
-g = "-26";
-h = "-10";
-i = "-12";
-j = "-40";
-k = 6;
-l = "-6";
-m = "-14";
-n = "-2";
-nine = "-4";
-o = "-22";
-one = "-50";
-p = "-14";
-period = "-50";
-q = "-30";
-quotesingle = "-32";
-r = "-16";
-s = "-40";
-seven = "-34";
-six = 6;
-t = "-66";
-three = "-30";
-two = "-40";
-u = "-10";
-v = "-88";
-w = "-72";
-x = "-58";
-y = "-106";
-z = "-50";
-zero = "-8";
-};
-P = {
-A = "-120";
-B = "-20";
-C = "-40";
-D = "-20";
-E = "-10";
-F = "-30";
-G = "-40";
-H = "-20";
-I = "-20";
-J = "-150";
-K = "-14";
-L = "-26";
-M = "-30";
-N = "-20";
-O = "-40";
-P = "-10";
-Q = "-40";
-R = "-20";
-S = "-60";
-T = "-60";
-U = "-20";
-V = "-70";
-W = "-70";
-X = "-60";
-Y = "-90";
-Z = "-44";
-a = "-120";
-b = "-20";
-c = "-40";
-comma = "-190";
-d = "-20";
-e = "-10";
-eight = "-40";
-f = "-30";
-five = "-60";
-four = "-74";
-g = "-40";
-h = "-20";
-i = "-20";
-j = "-150";
-k = "-14";
-l = "-26";
-m = "-30";
-n = "-20";
-nine = "-10";
-o = "-40";
-one = "-40";
-p = "-10";
-period = "-190";
-q = "-40";
-quotesingle = "-16";
-r = "-20";
-s = "-60";
-seven = "-40";
-six = "-44";
-space = "-40";
-t = "-60";
-three = "-46";
-two = "-40";
-u = "-20";
-v = "-70";
-w = "-70";
-x = "-60";
-y = "-90";
-z = "-44";
-zero = "-30";
-};
-Q = {
-A = "-47";
-B = 0;
-C = "-16";
-D = "-10";
-E = 4;
-F = 0;
-G = "-30";
-H = 0;
-I = "-4";
-J = "-36";
-K = 10;
-L = 0;
-M = "-10";
-N = "-20";
-O = "-30";
-P = 0;
-Q = "-10";
-R = 0;
-S = "-34";
-T = "-60";
-U = "-2";
-V = "-70";
-W = "-66";
-X = "-46";
-Y = "-100";
-Z = "-28";
-a = "-47";
-b = 0;
-c = "-16";
-comma = "-20";
-d = "-10";
-e = 4;
-eight = "-10";
-f = 0;
-five = "-6";
-four = "-14";
-g = "-30";
-h = 0;
-i = "-4";
-j = "-36";
-k = 10;
-m = "-10";
-n = "-20";
-nine = "-14";
-o = "-30";
-one = "-36";
-p = 0;
-period = "-20";
-q = "-10";
-quotesingle = "-30";
-r = 0;
-s = "-34";
-seven = "-30";
-six = "-10";
-t = "-60";
-three = "-4";
-two = "-20";
-u = "-2";
-v = "-70";
-w = "-66";
-x = "-46";
-y = "-100";
-z = "-28";
-zero = 8;
-};
-R = {
-A = "-44";
-B = "-16";
-C = "-68";
-D = "-16";
-E = "-22";
-F = "-20";
-G = "-80";
-H = "-24";
-I = "-28";
-J = "-50";
-K = "-12";
-L = "-20";
-M = "-12";
-N = "-16";
-O = "-62";
-P = "-10";
-Q = "-80";
-R = "-20";
-S = "-64";
-T = "-98";
-U = "-30";
-V = "-113";
-W = "-120";
-X = "-30";
-Y = "-128";
-Z = "-56";
-a = "-44";
-b = "-16";
-c = "-68";
-comma = "-50";
-d = "-16";
-e = "-22";
-eight = "-50";
-f = "-20";
-five = "-50";
-four = "-60";
-g = "-80";
-h = "-24";
-i = "-28";
-j = "-50";
-k = "-12";
-l = "-20";
-m = "-12";
-n = "-16";
-nine = "-60";
-o = "-62";
-one = "-70";
-p = "-10";
-period = "-50";
-q = "-80";
-quotesingle = "-72";
-r = "-20";
-s = "-64";
-seven = "-54";
-six = "-64";
-space = "-12";
-t = "-98";
-three = "-50";
-two = "-30";
-u = "-30";
-v = "-113";
-w = "-120";
-x = "-30";
-y = "-128";
-z = "-56";
-zero = "-44";
-};
-S = {
-A = "-60";
-B = 4;
-C = "-26";
-D = 6;
-E = "-12";
-F = "-6";
-G = "-30";
-H = "-20";
-I = "-2";
-J = "-50";
-K = 2;
-L = "-10";
-M = "-10";
-N = "-20";
-O = "-24";
-P = "-10";
-Q = "-24";
-R = "-4";
-S = "-40";
-T = "-44";
-U = "-20";
-V = "-44";
-W = "-42";
-X = "-30";
-Y = "-44";
-Z = "-36";
-a = "-60";
-b = 4;
-c = "-26";
-comma = "-50";
-d = 6;
-e = "-12";
-eight = 4;
-f = "-6";
-five = "-26";
-four = "-20";
-g = "-30";
-h = "-20";
-i = "-2";
-j = "-50";
-k = 2;
-l = "-10";
-m = "-10";
-n = "-20";
-nine = "-6";
-o = "-24";
-one = "-30";
-p = "-10";
-period = "-50";
-q = "-24";
-quotesingle = "-6";
-r = "-4";
-s = "-40";
-seven = "-30";
-six = "-10";
-space = 0;
-t = "-44";
-three = 4;
-two = "-6";
-v = "-44";
-w = "-42";
-x = "-30";
-y = "-44";
-z = "-36";
+space = 28;
+three = 19;
+two = 17;
 zero = "-9";
 };
-T = {
-A = "-112";
-B = 0;
-C = "-50";
-D = "-4";
-E = "-8";
-F = 2;
-G = "-74";
-H = "-13";
-I = "-10";
-J = "-140";
-K = 2;
-L = "-6";
-M = "-10";
-N = "-30";
-O = "-72";
-P = "-2";
-Q = "-70";
-R = "-24";
-S = "-48";
-T = "-30";
-U = "-10";
-V = "-32";
-W = "-32";
-X = "-20";
-Y = "-50";
-Z = "-30";
-a = "-112";
-b = 0;
-c = "-50";
-comma = "-110";
-d = "-4";
-e = "-8";
-eight = "-40";
-f = 2;
-five = "-50";
-four = "-60";
-g = "-74";
-h = "-13";
-i = "-10";
-j = "-140";
-k = 2;
-l = "-6";
-m = "-10";
-n = "-30";
-nine = "-10";
-o = "-72";
-one = 2;
-p = "-2";
-period = "-110";
-q = "-70";
-quotesingle = "-8";
-r = "-24";
-s = "-48";
-seven = 2;
-six = "-60";
-space = "-10";
-t = "-30";
-three = "-10";
-two = "-10";
-v = "-32";
-w = "-32";
-x = "-20";
-y = "-50";
-z = "-30";
-zero = "-40";
+"@MMK_L_B" = {
+"@MMK_R_A" = "-1";
+"@MMK_R_B" = "-4";
+"@MMK_R_C" = "-12";
+"@MMK_R_D" = "-20";
+"@MMK_R_E" = "-6";
+"@MMK_R_F" = 0;
+"@MMK_R_G" = "-8";
+"@MMK_R_H" = 2;
+"@MMK_R_I" = 2;
+"@MMK_R_J" = 12;
+"@MMK_R_K" = "-2";
+"@MMK_R_L" = 8;
+"@MMK_R_M" = "-12";
+"@MMK_R_N" = "-8";
+"@MMK_R_O" = 10;
+"@MMK_R_P" = 6;
+"@MMK_R_Q" = 2;
+"@MMK_R_R" = 16;
+"@MMK_R_S" = 16;
+"@MMK_R_T" = "-25";
+"@MMK_R_U" = 6;
+"@MMK_R_V" = "-33";
+"@MMK_R_W" = "-10";
+"@MMK_R_X" = 3;
+"@MMK_R_Y" = "-5";
+"@MMK_R_Z" = "-8";
+comma = 2;
+eight = 0;
+five = 2;
+four = 15;
+nine = 1;
+one = "-19";
+period = 2;
+quotesingle = "-4";
+seven = "-16";
+six = 1;
+space = 7;
+three = 6;
+two = "-8";
+zero = 2;
 };
-U = {
-A = "-32";
-B = 6;
-C = "-12";
-D = 0;
-E = 0;
-F = 0;
-G = "-12";
-H = 0;
-I = 14;
-J = "-30";
-K = 10;
-L = 7;
-M = 4;
-N = 10;
-O = "-4";
-P = 2;
-Q = "-8";
-R = 2;
-S = "-4";
-T = "-4";
-U = 4;
-V = "-30";
-W = "-40";
-X = "-16";
-Y = "-10";
-Z = "-12";
-a = "-32";
-b = 6;
-c = "-12";
-comma = "-20";
-d = 0;
-e = 0;
-eight = 10;
-f = 0;
-five = "-14";
-four = 2;
-g = "-12";
-h = 0;
-i = 14;
-j = "-30";
-k = 10;
-l = 7;
-m = 4;
-n = 10;
-nine = 2;
-o = "-4";
-one = 2;
-p = 2;
-period = "-20";
-q = "-8";
-quotesingle = "-6";
-r = 2;
-s = "-4";
-seven = 10;
-six = 8;
-t = "-4";
-three = "-2";
-two = 2;
-u = 4;
-v = "-30";
-w = "-40";
-x = "-16";
-y = "-10";
-z = "-12";
+"@MMK_L_C" = {
+"@MMK_R_A" = "-11";
+"@MMK_R_B" = "-6";
+"@MMK_R_C" = "-2";
+"@MMK_R_D" = 0;
+"@MMK_R_E" = "-14";
+"@MMK_R_F" = 0;
+"@MMK_R_G" = 12;
+"@MMK_R_H" = 0;
+"@MMK_R_I" = "-12";
+"@MMK_R_J" = 12;
+"@MMK_R_K" = 6;
+"@MMK_R_L" = 9;
+"@MMK_R_M" = 4;
+"@MMK_R_N" = "-1";
+"@MMK_R_O" = 0;
+"@MMK_R_P" = 6;
+"@MMK_R_Q" = 22;
+"@MMK_R_R" = 6;
+"@MMK_R_S" = 26;
+"@MMK_R_T" = "-15";
+"@MMK_R_U" = "-2";
+"@MMK_R_V" = "-1";
+"@MMK_R_W" = "-10";
+"@MMK_R_X" = "-23";
+"@MMK_R_Y" = "-35";
+"@MMK_R_Z" = "-8";
+comma = 2;
+eight = 6;
+five = "-4";
+four = 1;
+nine = 21;
+one = 1;
+period = 2;
+quotesingle = 12;
+seven = "-6";
+six = 15;
+space = 27;
+three = 22;
+two = 6;
+zero = 10;
+};
+"@MMK_L_D" = {
+"@MMK_R_A" = "-13";
+"@MMK_R_B" = 0;
+"@MMK_R_C" = "-4";
+"@MMK_R_D" = "-8";
+"@MMK_R_E" = 2;
+"@MMK_R_F" = 0;
+"@MMK_R_G" = 14;
+"@MMK_R_H" = 0;
+"@MMK_R_I" = 0;
+"@MMK_R_J" = "-20";
+"@MMK_R_K" = "-4";
+"@MMK_R_L" = 0;
+"@MMK_R_M" = 0;
+"@MMK_R_N" = 0;
+"@MMK_R_O" = 2;
+"@MMK_R_P" = "-6";
+"@MMK_R_Q" = 0;
+"@MMK_R_R" = 0;
+"@MMK_R_S" = 10;
+"@MMK_R_T" = "-47";
+"@MMK_R_U" = 0;
+"@MMK_R_V" = "-29";
+"@MMK_R_W" = "-42";
+"@MMK_R_X" = "-45";
+"@MMK_R_Y" = "-47";
+"@MMK_R_Z" = "-40";
+comma = 0;
+eight = 0;
+five = "-10";
+four = 3;
+nine = 9;
+one = "-51";
+period = 0;
+quotesingle = "-20";
+seven = "-38";
+six = 3;
+space = 15;
+three = 0;
+two = "-26";
 zero = 6;
 };
-V = {
-A = "-160";
-B = "-40";
-C = "-80";
-D = "-30";
-E = "-36";
-F = "-40";
-G = "-80";
-H = "-20";
-I = "-34";
-J = "-150";
-K = "-16";
-L = "-42";
-M = "-20";
-N = "-30";
-O = "-86";
-P = "-40";
-Q = "-70";
-R = "-40";
-S = "-60";
-T = "-20";
-U = "-26";
-V = "-40";
-W = "-33";
-X = "-30";
-Y = "-55";
-Z = "-20";
-a = "-160";
-b = "-40";
-c = "-80";
-comma = "-160";
-d = "-30";
-e = "-36";
-eight = "-62";
-emdash = "-80";
-endash = "-80";
-f = "-40";
-figuredash = "-80";
-five = "-108";
-four = "-124";
-g = "-80";
-h = "-20";
-hyphen = "-80";
-i = "-34";
-j = "-150";
-k = "-16";
-l = "-42";
-m = "-20";
-n = "-30";
-nine = "-50";
-o = "-86";
-one = "-10";
-p = "-40";
-period = "-160";
-q = "-70";
-quotesingle = "-30";
-r = "-40";
-s = "-60";
-seven = "-30";
-six = "-100";
-t = "-20";
-three = "-50";
-two = "-50";
-u = "-26";
-v = "-40";
-w = "-33";
-x = "-30";
-y = "-55";
-z = "-20";
-zero = "-76";
+"@MMK_L_E" = {
+"@MMK_R_A" = 22;
+"@MMK_R_B" = 7;
+"@MMK_R_C" = "-29";
+"@MMK_R_D" = "-5";
+"@MMK_R_E" = 15;
+"@MMK_R_F" = "-5";
+"@MMK_R_G" = "-25";
+"@MMK_R_H" = 3;
+"@MMK_R_I" = 5;
+"@MMK_R_J" = 35;
+"@MMK_R_K" = "-7";
+"@MMK_R_L" = 15;
+"@MMK_R_M" = "-5";
+"@MMK_R_N" = 5;
+"@MMK_R_O" = "-37";
+"@MMK_R_P" = 9;
+"@MMK_R_Q" = "-25";
+"@MMK_R_R" = 19;
+"@MMK_R_S" = 1;
+"@MMK_R_T" = "-10";
+"@MMK_R_U" = "-1";
+"@MMK_R_V" = "-8";
+"@MMK_R_W" = "-7";
+"@MMK_R_X" = 0;
+"@MMK_R_Y" = 8;
+"@MMK_R_Z" = "-7";
+comma = 15;
+eight = "-11";
+five = 15;
+four = "-6";
+nine = "-6";
+one = 0;
+period = 15;
+quotesingle = 5;
+seven = 17;
+six = 4;
+space = 20;
+three = 5;
+two = 9;
+zero = "-27";
 };
-W = {
-A = "-152";
-B = "-14";
-C = "-80";
-D = "-30";
-E = "-44";
-F = "-40";
-G = "-72";
-H = "-20";
-I = "-28";
-J = "-110";
-K = "-22";
-L = "-24";
-M = "-20";
-N = "-30";
-O = "-92";
-P = "-30";
-Q = "-76";
-R = 10;
-S = "-50";
-T = "-30";
-U = "-30";
-V = "-20";
-W = "-60";
-X = "-12";
-Y = "-20";
-Z = "-20";
-a = "-152";
-b = "-14";
-c = "-80";
-comma = "-160";
-d = "-30";
-e = "-44";
-eight = "-54";
-f = "-40";
-five = "-100";
-four = "-110";
-g = "-72";
-h = "-20";
-i = "-28";
-j = "-110";
-k = "-22";
-l = "-24";
-m = "-20";
-n = "-30";
-nine = "-30";
-o = "-92";
-one = "-20";
-p = "-30";
-period = "-170";
-q = "-76";
-quotesingle = "-32";
-r = 10;
-s = "-50";
-seven = "-28";
-six = "-80";
-t = "-30";
-three = "-42";
-two = "-40";
-v = "-20";
-w = "-60";
-x = "-12";
-y = "-20";
-z = "-20";
-zero = "-50";
-};
-X = {
-A = "-40";
-B = "-10";
-C = "-80";
-D = "-10";
-E = "-16";
-F = "-6";
-G = "-50";
-H = "-4";
-I = "-12";
-J = "-20";
-K = "-12";
-L = "-10";
-M = "-6";
-N = "-14";
-O = "-52";
-P = "-4";
-Q = "-56";
-R = "-10";
-S = "-60";
-T = "-20";
-U = "-20";
-V = "-40";
-W = "-12";
-X = "-36";
-Y = "-50";
-Z = "-10";
-a = "-40";
-b = "-10";
-c = "-80";
-comma = "-34";
-d = "-10";
-e = "-16";
-eight = "-36";
-emdash = "-60";
-endash = "-60";
-f = "-6";
-figuredash = "-60";
-five = "-50";
-four = "-70";
-g = "-50";
-h = "-4";
-hyphen = "-60";
-i = "-12";
-j = "-20";
-k = "-12";
-l = "-10";
-m = "-6";
-n = "-14";
-nine = "-48";
-o = "-52";
-one = "-20";
-p = "-4";
-period = "-40";
-q = "-56";
-quotesingle = "-60";
-r = "-10";
-s = "-60";
-seven = "-30";
-six = "-56";
-t = "-20";
-three = "-50";
-two = "-20";
-u = "-20";
-v = "-40";
-w = "-12";
-x = "-36";
-y = "-50";
-z = "-10";
-zero = "-48";
-};
-Y = {
-A = "-152";
-B = "-20";
-C = "-100";
-D = "-34";
-E = "-20";
-F = "-30";
-G = "-80";
-H = "-20";
-I = 0;
-J = "-120";
-K = "-10";
-L = "-10";
-M = "-30";
-N = "-20";
-O = "-88";
-P = "-40";
-Q = "-100";
-R = "-30";
-S = "-64";
-T = "-30";
-U = "-10";
-V = "-50";
-W = "-34";
-X = "-50";
-Y = "-40";
-Z = "-30";
-a = "-152";
-b = "-20";
-c = "-100";
-comma = "-140";
-d = "-34";
-e = "-20";
-eight = "-64";
-f = "-30";
-five = "-80";
-four = "-120";
-g = "-80";
-h = "-20";
-i = 0;
-j = "-120";
-k = "-10";
-l = "-10";
-m = "-30";
-n = "-20";
-nine = "-54";
-o = "-88";
-one = "-20";
-p = "-40";
-period = "-150";
-q = "-100";
-quotesingle = "-40";
-r = "-30";
-s = "-64";
-seven = "-20";
-six = "-104";
-space = "-60";
-t = "-30";
-three = "-50";
-two = "-60";
-u = "-10";
-v = "-50";
-w = "-34";
-x = "-50";
-y = "-40";
-z = "-30";
-zero = "-60";
-};
-Z = {
-A = "-80";
-B = "-4";
-C = "-70";
-D = "-4";
-E = "-22";
-F = "-20";
-G = "-90";
-H = "-2";
-I = "-20";
-J = "-50";
-K = "-2";
-L = "-10";
-M = "-20";
-N = "-10";
-O = "-84";
-P = "-4";
-Q = "-45";
-R = "-6";
-S = "-54";
-T = "-20";
-U = "-26";
-V = "-48";
-W = "-56";
-X = "-20";
-Y = "-40";
-Z = "-30";
-a = "-80";
-b = "-4";
-c = "-70";
-comma = "-50";
-d = "-4";
-e = "-22";
-eight = "-50";
-f = "-20";
-five = "-60";
-four = "-100";
-g = "-90";
-h = "-2";
-i = "-20";
-j = "-50";
-k = "-2";
-l = "-10";
-m = "-20";
-n = "-10";
-nine = "-60";
-o = "-84";
-one = "-10";
-p = "-4";
-period = "-50";
-q = "-45";
-quotesingle = "-40";
-r = "-6";
-s = "-54";
-seven = "-20";
-six = "-50";
-space = "-10";
-t = "-20";
-three = "-60";
-two = "-30";
-u = "-26";
-v = "-48";
-w = "-56";
-x = "-20";
-y = "-40";
-z = "-30";
-zero = "-70";
-};
-a = {
-A = "-42";
-B = "-24";
-C = "-72";
-D = "-10";
-E = "-21";
-F = "-10";
-G = "-62";
-H = "-20";
-I = "-20";
-J = "-30";
-K = "-8";
-L = "-10";
-M = "-24";
-N = "-10";
-O = "-60";
-P = "-24";
-Q = "-60";
-R = "-16";
-S = "-52";
-T = "-116";
-U = "-23";
-V = "-140";
-W = "-120";
-X = "-56";
-Y = "-150";
-Z = "-44";
-a = "-42";
-b = "-24";
-c = "-72";
-comma = "-30";
-d = "-10";
-e = "-21";
-eight = "-18";
-f = "-10";
-five = "-20";
-four = "-42";
-g = "-62";
-h = "-20";
-i = "-20";
-j = "-30";
-k = "-8";
-l = "-10";
-m = "-24";
-n = "-10";
-nine = "-50";
-o = "-60";
-one = "-80";
-p = "-24";
-period = "-30";
-q = "-60";
-quotesingle = "-110";
-r = "-16";
-s = "-52";
-seven = "-64";
-six = "-36";
-space = 0;
-t = "-116";
-three = "-24";
-two = "-20";
-u = "-23";
-v = "-140";
-w = "-120";
-x = "-56";
-y = "-150";
-z = "-44";
-zero = "-40";
-};
-b = {
-A = "-60";
-B = "-18";
-C = "-40";
-D = "-30";
-E = "-12";
-F = "-12";
-G = "-40";
-H = "-10";
-I = "-10";
-J = "-30";
-K = "-10";
-L = "-4";
-M = "-24";
-N = "-20";
-O = "-20";
-P = "-10";
-Q = "-30";
-S = "-20";
-T = "-60";
-U = "-6";
-V = "-92";
-W = "-60";
-X = "-34";
-Y = "-60";
-Z = "-40";
-a = "-60";
-b = "-18";
-c = "-40";
-comma = "-50";
-d = "-30";
-e = "-12";
-eight = "-26";
-f = "-12";
-five = "-30";
-four = "-16";
-g = "-40";
-h = "-10";
-i = "-10";
-j = "-30";
-k = "-10";
-l = "-4";
-m = "-24";
-n = "-20";
-nine = "-30";
-o = "-20";
-one = "-50";
-p = "-10";
-period = "-50";
-q = "-30";
-quotesingle = "-36";
-s = "-20";
-seven = "-50";
-six = "-24";
-space = "-10";
-t = "-60";
-three = "-26";
-two = "-34";
-u = "-6";
-v = "-92";
-w = "-60";
-x = "-34";
-y = "-60";
-z = "-40";
-zero = "-18";
-};
-c = {
-A = "-80";
-B = "-30";
-C = "-40";
-D = "-20";
-E = "-30";
-F = "-22";
-G = "-30";
-H = "-22";
-I = "-34";
-J = "-40";
-K = "-12";
-L = "-13";
-M = "-18";
-N = "-23";
-O = "-40";
-P = "-20";
-Q = "-20";
-R = "-20";
-S = "-20";
-T = "-60";
-U = "-24";
-V = "-70";
-W = "-70";
-X = "-70";
-Y = "-100";
-Z = "-50";
-a = "-80";
-b = "-30";
-c = "-40";
+"@MMK_L_F" = {
+"@MMK_R_A" = "-48";
+"@MMK_R_B" = 22;
+"@MMK_R_C" = "-34";
+"@MMK_R_D" = "-2";
+"@MMK_R_E" = "-6";
+"@MMK_R_F" = 0;
+"@MMK_R_G" = "-10";
+"@MMK_R_H" = 20;
+"@MMK_R_I" = 10;
+"@MMK_R_J" = "-100";
+"@MMK_R_K" = 19;
+"@MMK_R_L" = 20;
+"@MMK_R_M" = 22;
+"@MMK_R_N" = 22;
+"@MMK_R_O" = "-22";
+"@MMK_R_P" = 30;
+"@MMK_R_Q" = "-20";
+"@MMK_R_R" = 14;
+"@MMK_R_S" = "-16";
+"@MMK_R_T" = 33;
+"@MMK_R_U" = 0;
+"@MMK_R_V" = 27;
+"@MMK_R_W" = 18;
+"@MMK_R_X" = 25;
+"@MMK_R_Y" = 25;
+"@MMK_R_Z" = 20;
 comma = "-60";
-d = "-20";
-e = "-30";
-eight = "-30";
-f = "-22";
-five = "-46";
-four = "-40";
-g = "-30";
-h = "-22";
-i = "-34";
-j = "-40";
-k = "-12";
-l = "-13";
-m = "-18";
-n = "-23";
-nine = "-20";
-o = "-40";
-one = "-40";
-p = "-20";
+eight = "-16";
+five = "-30";
+four = "-31";
+nine = "-1";
+one = 9;
 period = "-60";
-q = "-20";
-quotesingle = "-30";
-r = "-20";
-s = "-20";
-seven = "-50";
-six = "-20";
-t = "-60";
-three = "-20";
-two = "-30";
-u = "-24";
-v = "-70";
-w = "-70";
-x = "-70";
-y = "-100";
-z = "-50";
-zero = "-20";
-};
-comma = {
-A = "-30";
-B = "-8";
-C = "-70";
-D = 0;
-E = 0;
-F = 0;
-G = "-70";
-H = 0;
-I = 0;
-J = 0;
-K = 0;
-L = 0;
-M = 0;
-N = 0;
-O = "-50";
-P = 0;
-Q = "-50";
-R = 0;
-S = "-40";
-T = "-110";
-U = "-20";
-V = "-160";
-W = "-160";
-X = 0;
-Y = "-140";
-Z = "-50";
-a = "-30";
-b = "-8";
-c = "-70";
-comma = "-24";
-d = 0;
-e = 0;
-eight = "-30";
-f = 0;
-five = "-50";
-four = "-40";
-g = "-70";
-h = 0;
-i = 0;
-j = 0;
-k = 0;
-l = 0;
-m = 0;
-n = 0;
-nine = "-120";
-o = "-50";
-one = "-100";
-p = 0;
-period = "-40";
-q = "-50";
-quotesingle = "-40";
-r = 0;
-s = "-40";
-seven = "-130";
-six = "-50";
-t = "-110";
-three = "-30";
-two = "-40";
-u = "-20";
-v = "-160";
-w = "-160";
-x = 0;
-y = "-140";
-z = "-50";
-zero = 0;
-};
-d = {
-A = "-70";
-B = "-12";
-C = "-30";
-D = "-16";
-E = "-2";
-F = "-10";
-G = "-16";
-H = "-10";
-I = "-10";
-J = "-60";
-K = "-10";
-L = "-10";
-M = "-10";
-N = "-10";
-O = "-26";
-P = "-20";
-Q = "-30";
-R = "-14";
-S = "-24";
-T = "-80";
-U = "-10";
-V = "-86";
-W = "-90";
-X = "-80";
-Y = "-100";
-Z = "-70";
-a = "-70";
-b = "-12";
-c = "-30";
-comma = "-50";
-d = "-16";
-e = "-2";
-eight = "-24";
-f = "-10";
-five = "-40";
-four = "-26";
-g = "-16";
-h = "-10";
-i = "-10";
-j = "-60";
-k = "-10";
-l = "-10";
-m = "-10";
-n = "-10";
-nine = "-20";
-o = "-26";
-one = "-80";
-p = "-20";
-period = "-50";
-q = "-30";
-quotesingle = "-50";
-r = "-14";
-s = "-24";
-seven = "-70";
-six = "-20";
-space = 0;
-t = "-80";
-three = "-30";
-two = "-50";
-u = "-10";
-v = "-86";
-w = "-90";
-x = "-80";
-y = "-100";
-z = "-70";
+quotesingle = 40;
+seven = 32;
+six = "-27";
+space = "-25";
+three = "-10";
+two = "-6";
 zero = "-12";
 };
-e = {
-A = "-30";
-B = 0;
-C = "-50";
-D = "-8";
-E = 16;
-F = "-10";
-G = "-50";
-H = "-2";
-I = 0;
-J = 0;
-K = "-8";
-L = 10;
-M = "-10";
-N = 0;
-O = "-60";
-P = 0;
-Q = "-50";
-R = 10;
-S = "-28";
-T = "-38";
-U = "-6";
-V = "-60";
-W = "-50";
-X = "-30";
-Y = "-40";
-Z = "-32";
-a = "-30";
-b = 0;
-c = "-50";
-comma = "-30";
-d = "-8";
-e = 16;
-eight = "-30";
-f = "-10";
-five = "-10";
-four = "-30";
-g = "-50";
-h = "-2";
-i = 0;
-j = 0;
-k = "-8";
-l = 10;
-m = "-10";
-n = 0;
-nine = "-30";
-o = "-60";
-one = "-24";
-p = 0;
-period = "-30";
-q = "-50";
-quotesingle = "-20";
-r = 10;
-s = "-28";
-seven = "-10";
-six = "-14";
+"@MMK_L_G" = {
+"@MMK_R_A" = "-9";
+"@MMK_R_B" = 0;
+"@MMK_R_C" = "-10";
+"@MMK_R_D" = "-8";
+"@MMK_R_E" = "-2";
+"@MMK_R_F" = 8;
+"@MMK_R_G" = 4;
+"@MMK_R_H" = 4;
+"@MMK_R_I" = 0;
+"@MMK_R_J" = "-16";
+"@MMK_R_K" = 4;
+"@MMK_R_L" = 9;
+"@MMK_R_M" = "-16";
+"@MMK_R_N" = "-16";
+"@MMK_R_O" = "-3";
+"@MMK_R_P" = 2;
+"@MMK_R_Q" = "-6";
+"@MMK_R_R" = 10;
+"@MMK_R_S" = 2;
+"@MMK_R_T" = "-33";
+"@MMK_R_U" = 6;
+"@MMK_R_V" = "-15";
+"@MMK_R_W" = "-20";
+"@MMK_R_X" = "-21";
+"@MMK_R_Y" = "-23";
+"@MMK_R_Z" = "-26";
+comma = "-6";
+eight = 22;
+five = 18;
+four = 17;
+nine = 11;
+one = "-27";
+period = "-6";
+quotesingle = "-6";
+seven = "-4";
+six = 7;
+space = 9;
+three = 4;
+two = 8;
+zero = 6;
+};
+"@MMK_L_H" = {
+"@MMK_R_A" = 17;
+"@MMK_R_B" = "-4";
+"@MMK_R_C" = 0;
+"@MMK_R_D" = "-12";
+"@MMK_R_E" = 0;
+"@MMK_R_F" = "-10";
+"@MMK_R_G" = "-10";
+"@MMK_R_H" = "-6";
+"@MMK_R_I" = 10;
+"@MMK_R_J" = 18;
+"@MMK_R_K" = "-10";
+"@MMK_R_L" = "-6";
+"@MMK_R_M" = "-6";
+"@MMK_R_N" = "-6";
+"@MMK_R_O" = "-2";
+"@MMK_R_P" = 4;
+"@MMK_R_Q" = 0;
+"@MMK_R_R" = 12;
+"@MMK_R_S" = 14;
+"@MMK_R_T" = 13;
+"@MMK_R_U" = "-4";
+"@MMK_R_V" = 17;
+"@MMK_R_W" = 8;
+"@MMK_R_X" = 15;
+"@MMK_R_Y" = 13;
+"@MMK_R_Z" = 6;
+comma = 26;
+eight = 16;
+five = 8;
+four = 5;
+nine = 19;
+one = 15;
+period = 20;
+quotesingle = 6;
+seven = 14;
+six = 9;
+space = "-5";
+three = 16;
+two = 2;
+zero = 2;
+};
+"@MMK_L_I" = {
+"@MMK_R_A" = 17;
+"@MMK_R_B" = "-8";
+"@MMK_R_C" = "-4";
+"@MMK_R_D" = 2;
+"@MMK_R_E" = "-2";
+"@MMK_R_F" = 20;
+"@MMK_R_G" = "-10";
+"@MMK_R_H" = 0;
+"@MMK_R_I" = 0;
+"@MMK_R_J" = 10;
+"@MMK_R_K" = 0;
+"@MMK_R_L" = "-4";
+"@MMK_R_M" = "-10";
+"@MMK_R_N" = 4;
+"@MMK_R_O" = 4;
+"@MMK_R_P" = "-6";
+"@MMK_R_Q" = 0;
+"@MMK_R_R" = 14;
+"@MMK_R_S" = 0;
+"@MMK_R_T" = 3;
+"@MMK_R_U" = 4;
+"@MMK_R_V" = "-3";
+"@MMK_R_W" = 8;
+"@MMK_R_X" = "-3";
+"@MMK_R_Y" = "-5";
+"@MMK_R_Z" = 10;
+comma = 30;
+eight = 8;
+five = 8;
+four = 5;
+nine = 13;
+one = 1;
+period = 30;
+quotesingle = 10;
+seven = 20;
+six = 9;
+space = "-5";
+three = 0;
+two = 4;
+zero = 2;
+};
+"@MMK_L_J" = {
+"@MMK_R_A" = 0;
+"@MMK_R_B" = "-1";
+"@MMK_R_C" = "-3";
+"@MMK_R_D" = "-5";
+"@MMK_R_E" = "-19";
+"@MMK_R_F" = "-3";
+"@MMK_R_G" = 9;
+"@MMK_R_H" = "-3";
+"@MMK_R_I" = "-7";
+"@MMK_R_J" = "-7";
+"@MMK_R_K" = "-7";
+"@MMK_R_L" = "-3";
+"@MMK_R_M" = "-7";
+"@MMK_R_N" = "-7";
+"@MMK_R_O" = "-1";
+"@MMK_R_P" = "-3";
+"@MMK_R_Q" = 1;
+"@MMK_R_R" = "-3";
+"@MMK_R_S" = 3;
+"@MMK_R_T" = 8;
+"@MMK_R_U" = "-1";
+"@MMK_R_V" = 16;
+"@MMK_R_W" = 13;
+"@MMK_R_X" = "-4";
+"@MMK_R_Y" = 8;
+"@MMK_R_Z" = 1;
+comma = "-7";
+eight = 7;
+five = 5;
+four = 4;
+nine = 6;
+one = 12;
+period = "-7";
+quotesingle = "-1";
+seven = 15;
+six = 0;
+space = "-2";
+three = 5;
+two = 1;
+zero = 1;
+};
+"@MMK_L_K" = {
+"@MMK_R_A" = 31;
+"@MMK_R_B" = 16;
+"@MMK_R_C" = "-34";
+"@MMK_R_D" = 8;
+"@MMK_R_E" = 8;
+"@MMK_R_F" = 10;
+"@MMK_R_G" = "-30";
+"@MMK_R_H" = 4;
+"@MMK_R_I" = 0;
+"@MMK_R_J" = 0;
+"@MMK_R_K" = 16;
+"@MMK_R_L" = 10;
+"@MMK_R_M" = 0;
+"@MMK_R_N" = 6;
+"@MMK_R_O" = "-52";
+"@MMK_R_P" = 34;
+"@MMK_R_Q" = "-30";
+"@MMK_R_R" = 0;
+"@MMK_R_S" = "-16";
+"@MMK_R_T" = "-17";
+"@MMK_R_U" = 0;
+"@MMK_R_V" = 7;
+"@MMK_R_W" = "-26";
+"@MMK_R_X" = 15;
+"@MMK_R_Y" = 3;
+"@MMK_R_Z" = 10;
+comma = 40;
+eight = "-26";
+five = "-4";
+four = "-51";
+nine = "-47";
+one = "-1";
+period = 40;
+quotesingle = "-36";
+seven = "-8";
+six = "-43";
+space = "-5";
+three = "-18";
+two = 4;
+zero = "-42";
+};
+"@MMK_L_L" = {
+"@MMK_R_A" = 27;
+"@MMK_R_B" = 18;
+"@MMK_R_C" = "-28";
+"@MMK_R_D" = 14;
+"@MMK_R_E" = 0;
+"@MMK_R_F" = 6;
+"@MMK_R_G" = "-34";
+"@MMK_R_H" = 16;
+"@MMK_R_I" = 16;
+"@MMK_R_J" = 16;
+"@MMK_R_K" = 12;
+"@MMK_R_L" = 20;
+"@MMK_R_M" = 16;
+"@MMK_R_N" = 16;
+"@MMK_R_O" = "-48";
+"@MMK_R_P" = 20;
+"@MMK_R_Q" = "-34";
+"@MMK_R_R" = 20;
+"@MMK_R_S" = 0;
+"@MMK_R_T" = "-91";
+"@MMK_R_U" = "-8";
+"@MMK_R_V" = "-94";
+"@MMK_R_W" = "-86";
+"@MMK_R_X" = 21;
+"@MMK_R_Y" = "-81";
+"@MMK_R_Z" = 16;
+comma = 46;
+eight = 0;
+five = 16;
+four = "-25";
+nine = "-65";
+one = "-45";
+period = 46;
+quotesingle = "-74";
+seven = "-42";
+six = "-11";
+space = "-29";
+three = "-8";
+two = 0;
+zero = "-16";
+};
+"@MMK_L_M" = {
+"@MMK_R_A" = 17;
+"@MMK_R_B" = "-4";
+"@MMK_R_C" = 0;
+"@MMK_R_D" = 4;
+"@MMK_R_E" = 14;
+"@MMK_R_F" = "-10";
+"@MMK_R_G" = "-10";
+"@MMK_R_H" = "-10";
+"@MMK_R_I" = 0;
+"@MMK_R_J" = 10;
+"@MMK_R_K" = "-4";
+"@MMK_R_L" = 0;
+"@MMK_R_M" = 14;
+"@MMK_R_N" = 0;
+"@MMK_R_O" = "-12";
+"@MMK_R_P" = 4;
+"@MMK_R_Q" = 0;
+"@MMK_R_R" = "-6";
+"@MMK_R_S" = 12;
+"@MMK_R_T" = 3;
+"@MMK_R_U" = 4;
+"@MMK_R_V" = 17;
+"@MMK_R_W" = 8;
+"@MMK_R_X" = 5;
+"@MMK_R_Y" = "-7";
+"@MMK_R_Z" = 0;
+comma = 14;
+eight = 4;
+five = 10;
+four = 9;
+nine = 9;
+one = 9;
+period = 18;
+quotesingle = "-10";
+seven = 12;
+six = 3;
+space = "-5";
+three = 10;
+two = 4;
+zero = "-8";
+};
+"@MMK_L_N" = {
+"@MMK_R_A" = 26;
+"@MMK_R_B" = 7;
+"@MMK_R_C" = "-9";
+"@MMK_R_D" = 19;
+"@MMK_R_E" = "-1";
+"@MMK_R_F" = "-5";
+"@MMK_R_G" = 7;
+"@MMK_R_H" = "-5";
+"@MMK_R_I" = 11;
+"@MMK_R_J" = 15;
+"@MMK_R_K" = 9;
+"@MMK_R_L" = "-5";
+"@MMK_R_M" = 7;
+"@MMK_R_N" = "-5";
+"@MMK_R_O" = 5;
+"@MMK_R_P" = "-1";
+"@MMK_R_Q" = "-5";
+"@MMK_R_R" = "-1";
+"@MMK_R_S" = 9;
+"@MMK_R_T" = "-8";
+"@MMK_R_U" = "-5";
+"@MMK_R_V" = 0;
+"@MMK_R_W" = 3;
+"@MMK_R_X" = 20;
+"@MMK_R_Y" = 18;
+"@MMK_R_Z" = 15;
+comma = 23;
+eight = 19;
+five = 15;
+four = 10;
+nine = 20;
+one = 0;
+period = 35;
+quotesingle = 9;
+seven = 7;
+six = 16;
 space = 10;
-t = "-38";
+three = 19;
+two = 9;
+zero = 7;
+};
+"@MMK_L_O" = {
+"@MMK_R_A" = "-12";
+"@MMK_R_B" = "-1";
+"@MMK_R_C" = 3;
+"@MMK_R_D" = "-3";
+"@MMK_R_E" = "-15";
+"@MMK_R_F" = "-3";
+"@MMK_R_G" = 1;
+"@MMK_R_H" = "-3";
+"@MMK_R_I" = "-5";
+"@MMK_R_J" = "-3";
+"@MMK_R_K" = 9;
+"@MMK_R_L" = 1;
+"@MMK_R_M" = "-7";
+"@MMK_R_N" = 5;
+"@MMK_R_O" = 3;
+"@MMK_R_P" = "-3";
+"@MMK_R_Q" = "-3";
+"@MMK_R_R" = "-5";
+"@MMK_R_S" = "-9";
+"@MMK_R_T" = "-36";
+"@MMK_R_U" = "-3";
+"@MMK_R_V" = "-34";
+"@MMK_R_W" = "-27";
+"@MMK_R_X" = "-26";
+"@MMK_R_Y" = "-56";
+"@MMK_R_Z" = "-23";
+comma = "-3";
+eight = 11;
+five = 7;
+four = 6;
+nine = 22;
+one = "-24";
+period = "-3";
+quotesingle = "-5";
+seven = "-5";
+six = 26;
+space = 12;
+three = "-3";
+two = "-19";
+zero = 7;
+};
+"@MMK_L_P" = {
+"@MMK_R_A" = "-50";
+"@MMK_R_B" = 5;
+"@MMK_R_C" = "-1";
+"@MMK_R_D" = 1;
+"@MMK_R_E" = 7;
+"@MMK_R_F" = "-7";
+"@MMK_R_G" = 3;
+"@MMK_R_H" = 3;
+"@MMK_R_I" = 3;
+"@MMK_R_J" = "-97";
+"@MMK_R_K" = 5;
+"@MMK_R_L" = "-3";
+"@MMK_R_M" = "-7";
+"@MMK_R_N" = 3;
+"@MMK_R_O" = 1;
+"@MMK_R_P" = 17;
+"@MMK_R_Q" = 3;
+"@MMK_R_R" = 7;
+"@MMK_R_S" = "-13";
+"@MMK_R_T" = "-14";
+"@MMK_R_U" = 3;
+"@MMK_R_V" = 0;
+"@MMK_R_W" = "-9";
+"@MMK_R_X" = "-12";
+"@MMK_R_Y" = "-24";
+"@MMK_R_Z" = "-1";
+comma = "-127";
+eight = "-3";
+five = "-17";
+four = "-32";
+nine = 32;
+one = 2;
+period = "-127";
+quotesingle = 27;
+seven = 5;
+six = "-8";
+space = "-12";
+three = "-3";
+two = "-3";
+zero = 1;
+};
+"@MMK_L_Q" = {
+"@MMK_R_A" = 0;
+"@MMK_R_B" = 2;
+"@MMK_R_C" = 0;
+"@MMK_R_D" = "-12";
+"@MMK_R_E" = "-2";
+"@MMK_R_F" = 0;
+"@MMK_R_G" = "-10";
+"@MMK_R_H" = 0;
+"@MMK_R_I" = "-4";
+"@MMK_R_J" = "-6";
+"@MMK_R_K" = 6;
+"@MMK_R_L" = 0;
+"@MMK_R_M" = "-10";
+"@MMK_R_N" = "-20";
+"@MMK_R_O" = "-12";
+"@MMK_R_P" = 4;
+"@MMK_R_Q" = 10;
+"@MMK_R_R" = 4;
+"@MMK_R_S" = "-10";
+"@MMK_R_T" = "-37";
+"@MMK_R_U" = "-2";
+"@MMK_R_V" = "-23";
+"@MMK_R_W" = "-28";
+"@MMK_R_X" = "-21";
+"@MMK_R_Y" = "-57";
+"@MMK_R_Z" = "-8";
+comma = 20;
+eight = 4;
+five = 14;
+four = 5;
+nine = 5;
+one = "-17";
+period = 20;
+quotesingle = "-10";
+seven = "-8";
+six = 3;
+space = 5;
+three = 16;
+two = "-6";
+zero = 16;
+};
+"@MMK_L_R" = {
+"@MMK_R_A" = 33;
+"@MMK_R_B" = 16;
+"@MMK_R_C" = "-22";
+"@MMK_R_D" = 12;
+"@MMK_R_E" = 2;
+"@MMK_R_F" = 10;
+"@MMK_R_G" = "-30";
+"@MMK_R_H" = 6;
+"@MMK_R_I" = 2;
+"@MMK_R_J" = 10;
+"@MMK_R_K" = 14;
+"@MMK_R_L" = 10;
+"@MMK_R_M" = 18;
+"@MMK_R_N" = 14;
+"@MMK_R_O" = "-14";
+"@MMK_R_P" = 24;
+"@MMK_R_Q" = "-30";
+"@MMK_R_R" = 14;
+"@MMK_R_S" = "-10";
+"@MMK_R_T" = "-45";
+"@MMK_R_U" = 0;
+"@MMK_R_V" = "-36";
+"@MMK_R_W" = "-52";
+"@MMK_R_X" = 25;
+"@MMK_R_Y" = "-55";
+"@MMK_R_Z" = "-6";
+comma = 20;
+eight = "-6";
+five = 0;
+four = "-11";
+nine = "-11";
+one = "-21";
+period = 20;
+quotesingle = "-22";
+seven = "-2";
+six = "-21";
+space = 23;
+three = 0;
+two = 14;
+zero = "-6";
+};
+"@MMK_L_S" = {
+"@MMK_R_A" = "-7";
+"@MMK_R_B" = 12;
+"@MMK_R_C" = "-4";
+"@MMK_R_D" = 10;
+"@MMK_R_E" = "-12";
+"@MMK_R_F" = 0;
+"@MMK_R_G" = "-4";
+"@MMK_R_H" = "-14";
+"@MMK_R_I" = 4;
+"@MMK_R_J" = "-14";
+"@MMK_R_K" = 4;
+"@MMK_R_L" = "-4";
+"@MMK_R_M" = "-4";
+"@MMK_R_N" = "-14";
+"@MMK_R_O" = 0;
+"@MMK_R_P" = 0;
+"@MMK_R_Q" = 2;
+"@MMK_R_R" = 6;
+"@MMK_R_S" = "-10";
+"@MMK_R_T" = "-15";
+"@MMK_R_U" = "-14";
+"@MMK_R_V" = 9;
+"@MMK_R_W" = 2;
+"@MMK_R_X" = 1;
+"@MMK_R_Y" = 5;
+"@MMK_R_Z" = "-10";
+comma = "-4";
+eight = 24;
+five = 0;
+four = 5;
+nine = 19;
+one = "-5";
+period = "-4";
+quotesingle = 20;
+seven = "-2";
+six = 9;
+space = 11;
+three = 30;
+two = 14;
+zero = 5;
+};
+"@MMK_L_T" = {
+"@MMK_R_A" = "-55";
+"@MMK_R_B" = 12;
+"@MMK_R_C" = "-24";
+"@MMK_R_D" = 4;
+"@MMK_R_E" = "-4";
+"@MMK_R_F" = 12;
+"@MMK_R_G" = "-44";
+"@MMK_R_H" = "-3";
+"@MMK_R_I" = 0;
+"@MMK_R_J" = "-100";
+"@MMK_R_K" = 8;
+"@MMK_R_L" = 4;
+"@MMK_R_M" = 0;
+"@MMK_R_N" = "-20";
+"@MMK_R_O" = "-44";
+"@MMK_R_P" = 12;
+"@MMK_R_Q" = "-40";
+"@MMK_R_R" = "-10";
+"@MMK_R_S" = "-14";
+"@MMK_R_T" = 3;
+"@MMK_R_U" = 0;
+"@MMK_R_V" = 25;
+"@MMK_R_W" = 16;
+"@MMK_R_X" = 15;
+"@MMK_R_Y" = 3;
+"@MMK_R_Z" = 0;
+comma = "-60";
+eight = "-16";
+five = "-20";
+four = "-31";
+nine = 19;
+one = 31;
+period = "-60";
+quotesingle = 22;
+seven = 34;
+six = "-37";
+space = 5;
+three = 20;
+two = 14;
+zero = "-22";
+};
+"@MMK_L_U" = {
+"@MMK_R_A" = 7;
+"@MMK_R_B" = 0;
+"@MMK_R_C" = "-4";
+"@MMK_R_D" = "-10";
+"@MMK_R_E" = "-14";
+"@MMK_R_F" = "-8";
+"@MMK_R_G" = 0;
+"@MMK_R_H" = "-8";
+"@MMK_R_I" = 6;
+"@MMK_R_J" = "-8";
+"@MMK_R_K" = "-2";
+"@MMK_R_L" = "-1";
+"@MMK_R_M" = "-4";
+"@MMK_R_N" = 2;
+"@MMK_R_O" = 6;
+"@MMK_R_P" = "-2";
+"@MMK_R_Q" = 4;
+"@MMK_R_R" = "-2";
+"@MMK_R_S" = 12;
+"@MMK_R_T" = 11;
+"@MMK_R_U" = "-4";
+"@MMK_R_V" = 9;
+"@MMK_R_W" = "-10";
+"@MMK_R_X" = 1;
+"@MMK_R_Y" = 25;
+"@MMK_R_Z" = 0;
+comma = 12;
+eight = 16;
+five = "-2";
+four = 13;
+nine = 13;
+one = 13;
+period = 12;
+quotesingle = 6;
+seven = 24;
+six = 13;
+space = "-3";
+three = 10;
+two = 8;
+zero = 6;
+};
+"@MMK_L_V" = {
+"@MMK_R_A" = "-77";
+"@MMK_R_B" = "-2";
+"@MMK_R_C" = "-28";
+"@MMK_R_D" = 4;
+"@MMK_R_E" = "-6";
+"@MMK_R_F" = "-4";
+"@MMK_R_G" = "-24";
+"@MMK_R_H" = 16;
+"@MMK_R_I" = 2;
+"@MMK_R_J" = "-84";
+"@MMK_R_K" = 16;
+"@MMK_R_L" = "-6";
+"@MMK_R_M" = 16;
+"@MMK_R_N" = 6;
+"@MMK_R_O" = "-32";
+"@MMK_R_P" = 0;
+"@MMK_R_Q" = "-14";
+"@MMK_R_R" = 0;
+"@MMK_R_S" = 0;
+"@MMK_R_T" = 39;
+"@MMK_R_U" = 10;
+"@MMK_R_V" = 43;
+"@MMK_R_W" = 41;
+"@MMK_R_X" = 31;
+"@MMK_R_Y" = 24;
+"@MMK_R_Z" = 36;
+comma = "-84";
+eight = "-12";
+emdash = "-39";
+endash = "-39";
+figuredash = "-39";
+five = "-52";
+four = "-69";
+hyphen = "-39";
+nine = 5;
+one = 45;
+period = "-84";
+quotesingle = 26;
+seven = 28;
+six = "-51";
+space = 41;
+three = 6;
+two = 0;
+zero = "-32";
+};
+"@MMK_L_W" = {
+"@MMK_R_A" = "-79";
+"@MMK_R_B" = 14;
+"@MMK_R_C" = "-38";
+"@MMK_R_D" = "-6";
+"@MMK_R_E" = "-24";
+"@MMK_R_F" = "-14";
+"@MMK_R_G" = "-26";
+"@MMK_R_H" = 6;
+"@MMK_R_I" = "-2";
+"@MMK_R_J" = "-54";
+"@MMK_R_K" = 0;
+"@MMK_R_L" = 2;
+"@MMK_R_M" = 6;
+"@MMK_R_N" = "-4";
+"@MMK_R_O" = "-48";
+"@MMK_R_P" = 0;
+"@MMK_R_Q" = "-30";
+"@MMK_R_R" = 40;
+"@MMK_R_S" = 0;
+"@MMK_R_T" = 19;
+"@MMK_R_U" = "-4";
+"@MMK_R_V" = 53;
+"@MMK_R_W" = 4;
+"@MMK_R_X" = 39;
+"@MMK_R_Y" = 49;
+"@MMK_R_Z" = 26;
+comma = "-94";
+eight = "-14";
+five = "-54";
+four = "-65";
+nine = 15;
+one = 25;
+period = "-104";
+quotesingle = 14;
+seven = 20;
+six = "-41";
+space = 31;
+three = 4;
+two = 0;
+zero = "-16";
+};
+"@MMK_L_X" = {
+"@MMK_R_A" = 19;
+"@MMK_R_B" = 4;
+"@MMK_R_C" = "-52";
+"@MMK_R_D" = 0;
+"@MMK_R_E" = "-10";
+"@MMK_R_F" = 6;
+"@MMK_R_G" = "-18";
+"@MMK_R_H" = 8;
+"@MMK_R_I" = 0;
+"@MMK_R_J" = 22;
+"@MMK_R_K" = "-4";
+"@MMK_R_L" = 2;
+"@MMK_R_M" = 6;
+"@MMK_R_N" = "-2";
+"@MMK_R_O" = "-22";
+"@MMK_R_P" = 12;
+"@MMK_R_Q" = "-24";
+"@MMK_R_R" = 6;
+"@MMK_R_S" = "-24";
+"@MMK_R_T" = 15;
+"@MMK_R_U" = "-8";
+"@MMK_R_V" = 19;
+"@MMK_R_W" = 38;
+"@MMK_R_X" = 1;
+"@MMK_R_Y" = 5;
+"@MMK_R_Z" = 22;
+comma = 18;
+eight = "-10";
+emdash = "-43";
+endash = "-43";
+figuredash = "-43";
+five = "-18";
+four = "-39";
+hyphen = "-43";
+nine = "-17";
+one = 11;
+period = 12;
+quotesingle = "-28";
+seven = 4;
+six = "-31";
+space = 17;
+three = "-18";
+two = 6;
+zero = "-28";
+};
+"@MMK_L_Y" = {
+"@MMK_R_A" = "-75";
+"@MMK_R_B" = 12;
+"@MMK_R_C" = "-54";
+"@MMK_R_D" = "-6";
+"@MMK_R_E" = 4;
+"@MMK_R_F" = 0;
+"@MMK_R_G" = "-30";
+"@MMK_R_H" = 10;
+"@MMK_R_I" = 30;
+"@MMK_R_J" = "-60";
+"@MMK_R_K" = 16;
+"@MMK_R_L" = 20;
+"@MMK_R_M" = 0;
+"@MMK_R_N" = 10;
+"@MMK_R_O" = "-40";
+"@MMK_R_P" = "-6";
+"@MMK_R_Q" = "-50";
+"@MMK_R_R" = 4;
+"@MMK_R_S" = "-10";
+"@MMK_R_T" = 23;
+"@MMK_R_U" = 20;
+"@MMK_R_V" = 27;
+"@MMK_R_W" = 34;
+"@MMK_R_X" = 5;
+"@MMK_R_Y" = 33;
+"@MMK_R_Z" = 20;
+comma = "-70";
+eight = "-20";
+five = "-30";
+four = "-71";
+nine = "-5";
+one = 29;
+period = "-80";
+quotesingle = 10;
+seven = 32;
+six = "-61";
+space = "-25";
+three = 0;
+two = "-16";
+zero = "-22";
+};
+"@MMK_L_Z" = {
+"@MMK_R_A" = "-13";
+"@MMK_R_B" = 18;
+"@MMK_R_C" = "-34";
+"@MMK_R_D" = 14;
+"@MMK_R_E" = "-8";
+"@MMK_R_F" = 0;
+"@MMK_R_G" = "-50";
+"@MMK_R_H" = 18;
+"@MMK_R_I" = 0;
+"@MMK_R_J" = 0;
+"@MMK_R_K" = 14;
+"@MMK_R_L" = 10;
+"@MMK_R_M" = 0;
+"@MMK_R_N" = 10;
+"@MMK_R_O" = "-46";
+"@MMK_R_P" = 20;
+"@MMK_R_Q" = "-5";
+"@MMK_R_R" = 18;
+"@MMK_R_S" = "-10";
+"@MMK_R_T" = 23;
+"@MMK_R_U" = "-6";
+"@MMK_R_V" = 19;
+"@MMK_R_W" = 2;
+"@MMK_R_X" = 25;
+"@MMK_R_Y" = 23;
+"@MMK_R_Z" = 10;
+comma = 10;
+eight = "-16";
+five = "-20";
+four = "-61";
+nine = "-21";
+one = 29;
+period = 10;
+quotesingle = 0;
+seven = 22;
+six = "-17";
+space = 15;
 three = "-20";
+two = 4;
+zero = "-42";
+};
+comma = {
+"@MMK_R_A" = 33;
+"@MMK_R_B" = 10;
+"@MMK_R_C" = "-38";
+"@MMK_R_D" = 14;
+"@MMK_R_E" = 10;
+"@MMK_R_F" = 16;
+"@MMK_R_G" = "-34";
+"@MMK_R_H" = 16;
+"@MMK_R_I" = 16;
+"@MMK_R_J" = 46;
+"@MMK_R_K" = 12;
+"@MMK_R_L" = 16;
+"@MMK_R_M" = 16;
+"@MMK_R_N" = 16;
+"@MMK_R_O" = "-16";
+"@MMK_R_P" = 20;
+"@MMK_R_Q" = "-14";
+"@MMK_R_R" = 20;
+"@MMK_R_S" = 0;
+"@MMK_R_T" = "-71";
+"@MMK_R_U" = "-4";
+"@MMK_R_V" = "-97";
+"@MMK_R_W" = "-106";
+"@MMK_R_X" = 41;
+"@MMK_R_Y" = "-81";
+"@MMK_R_Z" = "-14";
+comma = 32;
+eight = 0;
+five = "-14";
+four = "-5";
+nine = "-85";
+one = "-65";
+period = 16;
+quotesingle = "-4";
+seven = "-92";
+six = "-21";
+space = 21;
+three = 6;
 two = "-10";
-u = "-6";
-v = "-60";
-w = "-50";
-x = "-30";
-y = "-40";
-z = "-32";
-zero = "-40";
+zero = 24;
 };
 eight = {
-A = "-46";
-B = "-6";
-C = "-16";
-D = "-2";
-E = "-6";
-F = "-6";
-G = "-4";
-H = 10;
-I = "-2";
-J = "-34";
-K = "-2";
-L = "-4";
-M = "-4";
-N = "-2";
-O = "-16";
-P = 10;
-Q = "-30";
-R = 10;
-S = "-14";
-T = "-40";
-U = "-2";
-V = "-65";
-W = "-56";
-X = "-40";
-Y = "-64";
-Z = "-50";
-a = "-46";
-b = "-6";
-c = "-16";
-comma = "-50";
-d = "-2";
-e = "-6";
-eight = "-26";
-f = "-6";
-five = "-30";
-four = "-20";
-g = "-4";
-h = 10;
-i = "-2";
-j = "-34";
-k = "-2";
-l = "-4";
-m = "-4";
-n = "-2";
-nine = "-24";
-o = "-16";
-one = "-40";
-p = 10;
-period = "-50";
-q = "-30";
-quotesingle = "-30";
-r = 10;
-s = "-14";
-seven = "-40";
-six = "-8";
-t = "-40";
-three = "-30";
-two = "-40";
-u = "-2";
-v = "-65";
-w = "-56";
-x = "-40";
-y = "-64";
-z = "-50";
-zero = "-10";
+"@MMK_R_A" = 5;
+"@MMK_R_B" = 0;
+"@MMK_R_C" = 4;
+"@MMK_R_D" = 0;
+"@MMK_R_E" = "-8";
+"@MMK_R_F" = "-2";
+"@MMK_R_G" = 20;
+"@MMK_R_H" = 14;
+"@MMK_R_I" = 2;
+"@MMK_R_J" = 0;
+"@MMK_R_K" = "-2";
+"@MMK_R_L" = 0;
+"@MMK_R_M" = 0;
+"@MMK_R_N" = 2;
+"@MMK_R_O" = 6;
+"@MMK_R_P" = 18;
+"@MMK_R_Q" = "-6";
+"@MMK_R_R" = 18;
+"@MMK_R_S" = 14;
+"@MMK_R_T" = "-13";
+"@MMK_R_U" = 2;
+"@MMK_R_V" = "-14";
+"@MMK_R_W" = "-14";
+"@MMK_R_X" = "-11";
+"@MMK_R_Y" = "-17";
+"@MMK_R_Z" = "-26";
+comma = "-6";
+eight = "-8";
+five = "-6";
+four = 3;
+nine = "-1";
+one = "-17";
+period = "-6";
+quotesingle = "-6";
+seven = "-14";
+six = 9;
+space = 9;
+three = "-6";
+two = "-22";
+zero = 2;
 };
 emdash = {
-I = 10;
-M = 10;
-i = 10;
-m = 10;
+"@MMK_R_I" = 5;
+"@MMK_R_M" = 5;
 };
 endash = {
-I = 10;
-M = 10;
-i = 10;
-m = 10;
-};
-f = {
-A = "-115";
-B = 0;
-C = "-70";
-D = "-20";
-E = "-20";
-F = "-20";
-G = "-50";
-H = 0;
-I = "-10";
-J = "-150";
-K = 3;
-L = 0;
-M = 2;
-N = 2;
-O = "-60";
-P = 6;
-Q = "-60";
-R = "-10";
-S = "-60";
-T = "-10";
-U = "-20";
-V = "-40";
-W = "-40";
-X = "-20";
-Y = "-38";
-Z = "-20";
-a = "-115";
-b = 0;
-c = "-70";
-comma = "-120";
-d = "-20";
-e = "-20";
-eight = "-50";
-f = "-20";
-five = "-70";
-four = "-70";
-g = "-50";
-h = 0;
-i = "-10";
-j = "-150";
-k = 3;
-l = 0;
-m = 2;
-n = 2;
-nine = "-40";
-o = "-60";
-one = "-30";
-p = 6;
-period = "-120";
-q = "-60";
-quotesingle = 0;
-r = "-10";
-s = "-60";
-seven = "-10";
-six = "-60";
-space = "-50";
-t = "-10";
-three = "-50";
-two = "-40";
-u = "-20";
-v = "-40";
-w = "-40";
-x = "-20";
-y = "-38";
-z = "-20";
-zero = "-40";
+"@MMK_R_I" = 5;
+"@MMK_R_M" = 5;
 };
 figuredash = {
-I = 10;
-M = 10;
-i = 10;
-m = 10;
+"@MMK_R_I" = 5;
+"@MMK_R_M" = 5;
 };
 five = {
-A = "-30";
-B = 6;
-C = "-20";
-D = 0;
-E = 14;
-F = 10;
-G = "-6";
-H = 6;
-I = 8;
-J = "-14";
-K = 10;
-L = "-6";
-M = 0;
-N = 6;
-O = "-20";
-P = 6;
-Q = "-20";
-R = 10;
-S = "-20";
-T = 0;
-U = 10;
-V = "-20";
-W = "-24";
-X = "-20";
-Y = 10;
-Z = "-8";
-a = "-30";
-b = 6;
-c = "-20";
-comma = "-50";
-d = 0;
-e = 14;
-eight = 10;
-f = 10;
-five = "-30";
-four = "-20";
-g = "-6";
-h = 6;
-i = 8;
-j = "-14";
-k = 10;
-l = "-6";
-m = 0;
-n = 6;
-nine = "-30";
-o = "-20";
-one = 0;
-p = 6;
-period = "-50";
-q = "-20";
-quotesingle = "-4";
-r = 10;
-s = "-20";
-seven = "-10";
-six = "-4";
-t = 0;
-three = "-20";
-two = "-20";
-u = 10;
-v = "-20";
-w = "-24";
-x = "-20";
-y = 10;
-z = "-8";
+"@MMK_R_A" = 9;
+"@MMK_R_B" = 0;
+"@MMK_R_C" = "-12";
+"@MMK_R_D" = "-10";
+"@MMK_R_E" = 0;
+"@MMK_R_F" = 2;
+"@MMK_R_G" = 6;
+"@MMK_R_H" = "-2";
+"@MMK_R_I" = 0;
+"@MMK_R_J" = 8;
+"@MMK_R_K" = "-2";
+"@MMK_R_L" = "-14";
+"@MMK_R_M" = "-8";
+"@MMK_R_N" = "-2";
+"@MMK_R_O" = "-10";
+"@MMK_R_P" = 2;
+"@MMK_R_Q" = "-8";
+"@MMK_R_R" = 6;
+"@MMK_R_S" = "-4";
+"@MMK_R_T" = 15;
+"@MMK_R_U" = 2;
+"@MMK_R_V" = 19;
+"@MMK_R_W" = 6;
+"@MMK_R_X" = "-3";
+"@MMK_R_Y" = 45;
+"@MMK_R_Z" = 4;
+comma = "-18";
+eight = 16;
+five = "-18";
+four = "-9";
+nine = "-19";
+one = 11;
+period = "-18";
+quotesingle = 8;
+seven = 4;
+six = 1;
+space = "-3";
+three = "-8";
+two = "-14";
 zero = "-20";
 };
 four = {
-A = "-30";
-B = 0;
-C = "-24";
-D = 0;
-E = "-2";
-F = 0;
-G = "-6";
-H = 2;
-I = 0;
-J = "-20";
-K = 0;
-L = 0;
-M = 0;
-N = 0;
-O = "-20";
-P = 0;
-Q = "-20";
-R = "-4";
-S = "-20";
-T = "-30";
-U = "-10";
-V = "-70";
-W = "-64";
-X = "-40";
-Y = "-44";
-Z = "-50";
-a = "-30";
-b = 0;
-c = "-24";
-comma = "-50";
-d = 0;
-e = "-2";
-eight = "-20";
-f = 0;
-five = "-26";
-four = 0;
-g = "-6";
-h = 2;
-i = 0;
-j = "-20";
-k = 0;
-l = 0;
-m = 0;
-n = 0;
-nine = "-40";
-o = "-20";
-one = "-30";
-p = 0;
-period = "-50";
-q = "-20";
-quotesingle = "-60";
-r = "-4";
-s = "-20";
-seven = "-40";
-six = "-20";
-t = "-30";
-three = "-32";
-two = "-36";
-u = "-10";
-v = "-70";
-w = "-64";
-x = "-40";
-y = "-44";
-z = "-50";
-zero = "-20";
-};
-g = {
-A = "-60";
-B = "-6";
-C = "-30";
-D = "-10";
-E = 0;
-F = 4;
-G = "-20";
-H = 0;
-I = "-4";
-J = "-50";
-K = 4;
-L = 5;
-M = "-20";
-N = "-20";
-O = "-25";
-P = "-6";
-Q = "-30";
-R = 2;
-S = "-26";
-T = "-60";
-U = 2;
-V = "-66";
-W = "-62";
-X = "-50";
-Y = "-70";
-Z = "-50";
-a = "-60";
-b = "-6";
-c = "-30";
-comma = "-50";
-d = "-10";
-e = 0;
-eight = 4;
-f = 4;
-five = "-6";
-four = "-6";
-g = "-20";
-h = 0;
-i = "-4";
-j = "-50";
-k = 4;
-l = 5;
-m = "-20";
-n = "-20";
-nine = "-12";
-o = "-25";
-one = "-50";
-p = "-6";
-period = "-50";
-q = "-30";
-quotesingle = "-30";
-r = 2;
-s = "-26";
-seven = "-30";
-six = "-10";
-t = "-60";
-three = "-20";
-two = "-10";
-u = 2;
-v = "-66";
-w = "-62";
-x = "-50";
-y = "-70";
-z = "-50";
-zero = "-6";
-};
-h = {
-A = "-20";
-B = 4;
-C = "-6";
-D = 0;
-E = 16;
-F = 0;
-G = "-20";
-H = 4;
-I = 20;
-J = "-2";
-K = 4;
-L = 4;
-M = 4;
-N = 4;
-O = "-10";
-P = 10;
-Q = "-10";
-R = 18;
-S = 0;
-T = 0;
-U = 6;
-V = "-20";
-W = "-20";
-X = 0;
-Y = "-20";
-Z = "-4";
-a = "-20";
-b = 4;
-c = "-6";
-comma = "-4";
-d = 0;
-e = 16;
-eight = 12;
-f = 0;
-five = "-2";
-four = "-4";
-g = "-20";
-h = 4;
-i = 20;
-j = "-2";
-k = 4;
-l = 4;
-m = 4;
-n = 4;
-nine = 10;
-o = "-10";
-one = 6;
-p = 10;
-period = "-10";
-q = "-10";
-quotesingle = "-4";
-r = 18;
-s = 0;
-seven = 2;
-six = 6;
-space = 0;
-t = 0;
-three = 6;
-two = "-2";
-u = 6;
-v = "-20";
-w = "-20";
-x = 0;
-y = "-20";
-z = "-4";
-zero = 4;
-};
-hyphen = {
-I = 10;
-M = 10;
-i = 10;
-m = 10;
-};
-i = {
-A = "-20";
-C = "-10";
-D = 14;
-E = 14;
-F = 30;
-G = "-20";
-H = 10;
-I = 10;
-J = "-10";
-K = 14;
-L = 6;
-M = 0;
-N = 14;
-O = "-4";
-P = 0;
-Q = "-10";
-R = 20;
-S = "-14";
-T = "-10";
-U = 14;
-V = "-40";
-W = "-20";
-X = "-18";
-Y = "-38";
-Z = 0;
-a = "-20";
-b = 0;
-c = "-10";
-comma = 0;
-d = 14;
-e = 14;
-eight = 4;
-f = 30;
-five = "-2";
-four = "-4";
-g = "-20";
-h = 10;
-i = 10;
-j = "-10";
-k = 14;
-l = 6;
-m = 0;
-n = 14;
-nine = 4;
-o = "-4";
+"@MMK_R_A" = 20;
+"@MMK_R_B" = 5;
+"@MMK_R_C" = "-5";
+"@MMK_R_D" = 1;
+"@MMK_R_E" = "-5";
+"@MMK_R_F" = 3;
+"@MMK_R_G" = 17;
+"@MMK_R_H" = 5;
+"@MMK_R_I" = 3;
+"@MMK_R_J" = 13;
+"@MMK_R_K" = "-1";
+"@MMK_R_L" = 3;
+"@MMK_R_M" = 3;
+"@MMK_R_N" = 3;
+"@MMK_R_O" = 1;
+"@MMK_R_P" = 7;
+"@MMK_R_Q" = 3;
+"@MMK_R_R" = 3;
+"@MMK_R_S" = 7;
+"@MMK_R_T" = "-4";
+"@MMK_R_U" = "-7";
+"@MMK_R_V" = "-20";
+"@MMK_R_W" = "-23";
+"@MMK_R_X" = "-12";
+"@MMK_R_Y" = 2;
+"@MMK_R_Z" = "-27";
+comma = "-7";
+eight = "-3";
+five = "-3";
+four = 22;
+nine = "-18";
 one = "-8";
-p = 0;
-period = 0;
-q = "-10";
-quotesingle = 0;
-r = 20;
-s = "-14";
-seven = 8;
-six = 6;
-space = 0;
-t = "-10";
-three = "-10";
-two = 0;
-u = 14;
-v = "-40";
-w = "-20";
-x = "-18";
-y = "-38";
-z = 0;
-zero = 4;
-};
-j = {
-A = "-40";
-B = 4;
-C = "-12";
-D = 4;
-E = "-6";
-F = 4;
-G = "-4";
-H = 4;
-J = "-30";
-K = 4;
-L = 4;
-M = 0;
-N = 0;
-O = "-12";
-P = 0;
-Q = "-12";
-R = 0;
-S = "-14";
-T = "-8";
-U = 6;
-V = "-24";
-W = "-18";
-X = "-22";
-Y = "-28";
-Z = "-12";
-a = "-40";
-b = 4;
-c = "-12";
-d = 4;
-e = "-6";
-eight = 0;
-f = 4;
-five = "-8";
-four = "-8";
-g = "-4";
-h = 4;
-j = "-30";
-k = 4;
-l = 4;
-m = 0;
-n = 0;
-nine = "-6";
-o = "-12";
-one = 0;
-p = 0;
-period = "-40";
-q = "-12";
-quotesingle = "-14";
-r = 0;
-s = "-14";
-seven = 0;
-six = "-6";
-space = 0;
-t = "-8";
-three = "-8";
-two = "-6";
-u = 6;
-v = "-24";
-w = "-18";
-x = "-22";
-y = "-28";
-z = "-12";
-zero = 0;
-};
-k = {
-A = "-46";
-B = "-16";
-C = "-80";
-D = "-20";
-E = "-16";
-F = "-20";
-G = "-80";
-H = "-26";
-I = "-30";
-J = "-60";
-K = "-10";
-L = "-20";
-M = "-30";
-N = "-24";
-O = "-100";
-Q = "-80";
-R = "-34";
-S = "-70";
-T = "-70";
-U = "-30";
-V = "-70";
-W = "-94";
-X = "-40";
-Y = "-70";
-Z = "-40";
-a = "-46";
-b = "-16";
-c = "-80";
-comma = "-30";
-d = "-20";
-e = "-16";
-eight = "-70";
-f = "-20";
-five = "-54";
-four = "-100";
-g = "-80";
-h = "-26";
-i = "-30";
-j = "-60";
-k = "-10";
-l = "-20";
-m = "-30";
-n = "-24";
-nine = "-96";
-o = "-100";
-one = "-50";
-period = "-30";
-q = "-80";
-quotesingle = "-86";
-r = "-34";
-s = "-70";
-seven = "-60";
-six = "-86";
-space = "-40";
-t = "-70";
-three = "-68";
-two = "-40";
-u = "-30";
-v = "-70";
-w = "-94";
-x = "-40";
-y = "-70";
-z = "-40";
-zero = "-80";
-};
-l = {
-A = "-36";
-B = 0;
-C = "-60";
-D = 0;
-E = "-10";
-F = "-10";
-G = "-70";
-H = 0;
-I = 0;
-J = "-30";
-K = 0;
-L = 4;
-M = 0;
-N = 0;
-O = "-82";
-P = 0;
-Q = "-70";
-R = 0;
-S = "-40";
-T = "-130";
-U = "-24";
-V = "-157";
-W = "-140";
-X = "-20";
-Y = "-140";
-Z = "-20";
-a = "-36";
-b = 0;
-c = "-60";
-comma = "-10";
-d = 0;
-e = "-10";
-eight = "-30";
-f = "-10";
-five = "-20";
-four = "-60";
-g = "-70";
-h = 0;
-i = 0;
-j = "-30";
-k = 0;
-l = 4;
-m = 0;
-n = 0;
-nine = "-100";
-o = "-82";
-one = "-80";
-p = 0;
-period = "-10";
-q = "-70";
-quotesingle = "-110";
-r = 0;
-s = "-40";
-seven = "-80";
-six = "-40";
-space = "-50";
-t = "-130";
-three = "-44";
-two = "-30";
-u = "-24";
-v = "-157";
-w = "-140";
-x = "-20";
-y = "-140";
-z = "-20";
-zero = "-40";
-};
-m = {
-A = "-20";
-B = 4;
-C = "-6";
-D = 16;
-E = 30;
-F = 0;
-G = "-20";
-H = 0;
-I = 10;
-J = "-10";
-K = 10;
-L = 10;
-M = 24;
-N = 10;
-O = "-20";
-P = 10;
-Q = "-10";
-R = 0;
-S = "-2";
-T = "-10";
-U = 14;
-V = "-20";
-W = "-20";
-X = "-10";
-Y = "-40";
-Z = "-10";
-a = "-20";
-b = 4;
-c = "-6";
-comma = "-16";
-d = 16;
-e = 30;
-eight = 0;
-f = 0;
-five = 0;
-four = 0;
-g = "-20";
-h = 0;
-i = 10;
-j = "-10";
-k = 10;
-l = 10;
-m = 24;
-n = 10;
-nine = 0;
-o = "-20";
-one = 0;
-p = 10;
-period = "-12";
-q = "-10";
-quotesingle = "-20";
-r = 0;
-s = "-2";
-seven = 0;
-six = 0;
-space = 0;
-t = "-10";
-three = 0;
-two = 0;
-u = 14;
-v = "-20";
-w = "-20";
-x = "-10";
-y = "-40";
-z = "-10";
-zero = "-6";
-};
-n = {
-A = "-16";
-B = 10;
-C = "-20";
-D = 26;
-E = 10;
-F = 0;
-G = "-8";
-H = 0;
-I = 16;
-J = "-10";
-K = 18;
-L = 0;
-M = 12;
-N = 0;
-O = "-8";
-P = 0;
-Q = "-20";
-R = 0;
-S = "-10";
-T = "-26";
-U = 0;
-V = "-42";
-W = "-30";
-X = 0;
-Y = "-20";
-Z = 0;
-a = "-16";
-b = 10;
-c = "-20";
-comma = "-12";
-d = 26;
-e = 10;
-eight = 10;
-f = 0;
-five = 0;
-four = "-4";
-g = "-8";
-h = 0;
-i = 16;
-j = "-10";
-k = 18;
-l = 0;
-m = 12;
-n = 0;
-nine = 6;
-o = "-8";
-one = "-14";
-p = 0;
-period = 0;
-q = "-20";
-quotesingle = "-6";
-r = 0;
-s = "-10";
-seven = "-10";
-six = 8;
-space = 10;
-t = "-26";
-three = 4;
-two = 0;
-u = 0;
-v = "-42";
-w = "-30";
-x = 0;
-y = "-20";
-z = 0;
-zero = 4;
-};
-nine = {
-A = "-70";
-B = "-6";
-C = "-20";
-D = 0;
-E = "-2";
-F = "-10";
-G = "-20";
-H = 0;
-I = 0;
-J = "-110";
-K = "-10";
-L = "-10";
-M = 0;
-N = "-6";
-O = "-6";
-P = "-4";
-Q = "-19";
-R = 10;
-S = "-20";
-T = "-16";
-U = 0;
-V = "-54";
-W = "-30";
-X = "-56";
-Y = "-64";
-Z = "-50";
-a = "-70";
-b = "-6";
-c = "-20";
-comma = "-140";
-d = 0;
-e = "-2";
-eight = "-32";
-f = "-10";
-five = "-60";
-four = "-50";
-g = "-20";
-h = 0;
-i = 0;
-j = "-110";
-k = "-10";
-l = "-10";
-m = 0;
-n = "-6";
-nine = "-30";
-o = "-6";
-one = "-60";
-p = "-4";
-period = "-140";
-q = "-19";
-quotesingle = "-16";
-r = 10;
-s = "-20";
-seven = "-56";
-six = "-50";
-t = "-16";
-three = "-36";
-two = "-26";
-u = 0;
-v = "-54";
-w = "-30";
-x = "-56";
-y = "-64";
-z = "-50";
-zero = "-18";
-};
-o = {
-A = "-66";
-B = "-10";
-C = "-20";
-D = "-8";
-E = "-16";
-F = "-10";
-G = "-26";
-H = "-10";
-I = "-12";
-J = "-40";
-K = 6;
-L = "-6";
-M = "-14";
-N = "-2";
-O = "-22";
-P = "-14";
-Q = "-30";
-R = "-16";
-S = "-40";
-T = "-66";
-U = "-10";
-V = "-88";
-W = "-72";
-X = "-58";
-Y = "-106";
-Z = "-50";
-a = "-66";
-b = "-10";
-c = "-20";
-comma = "-50";
-d = "-8";
-e = "-16";
-eight = "-10";
-f = "-10";
-five = "-20";
-four = "-20";
-g = "-26";
-h = "-10";
-i = "-12";
-j = "-40";
-k = 6;
-l = "-6";
-m = "-14";
-n = "-2";
-nine = "-4";
-o = "-22";
-one = "-50";
-p = "-14";
-period = "-50";
-q = "-30";
-quotesingle = "-32";
-r = "-16";
-s = "-40";
-seven = "-34";
-six = 6;
-t = "-66";
-three = "-30";
-two = "-40";
-u = "-10";
-v = "-88";
-w = "-72";
-x = "-58";
-y = "-106";
-z = "-50";
-zero = "-8";
-};
-one = {
-A = "-6";
-B = 10;
-C = 0;
-D = 6;
-E = 12;
-F = 6;
-G = 0;
-H = 12;
-I = 14;
-J = 0;
-K = 24;
-L = 10;
-M = 4;
-N = 8;
-O = 0;
-P = 12;
-Q = 8;
-R = 10;
-S = 0;
-T = 0;
-U = 14;
-V = "-4";
-W = 6;
-X = 20;
-Y = "-20";
-Z = 10;
-a = "-6";
-b = 10;
-c = 0;
-comma = "-20";
-d = 6;
-e = 12;
-eight = 14;
-f = 6;
-five = 8;
-four = 0;
-g = 0;
-h = 12;
-i = 14;
-j = 0;
-k = 24;
-l = 10;
-m = 4;
-n = 8;
-nine = 0;
-o = 0;
-one = 0;
-p = 12;
-period = "-20";
-q = 8;
-quotesingle = 0;
-r = 10;
-s = 0;
-seven = 0;
-six = 0;
-space = 0;
-t = 0;
-three = 0;
-two = 14;
-u = 14;
-v = "-4";
-w = 6;
-x = 20;
-y = "-20";
-z = 10;
-zero = 14;
-};
-p = {
-A = "-120";
-B = "-20";
-C = "-40";
-D = "-20";
-E = "-10";
-F = "-30";
-G = "-40";
-H = "-20";
-I = "-20";
-J = "-150";
-K = "-14";
-L = "-26";
-M = "-30";
-N = "-20";
-O = "-40";
-P = "-10";
-Q = "-40";
-R = "-20";
-S = "-60";
-T = "-60";
-U = "-20";
-V = "-70";
-W = "-70";
-X = "-60";
-Y = "-90";
-Z = "-44";
-a = "-120";
-b = "-20";
-c = "-40";
-comma = "-190";
-d = "-20";
-e = "-10";
-eight = "-40";
-f = "-30";
-five = "-60";
-four = "-74";
-g = "-40";
-h = "-20";
-i = "-20";
-j = "-150";
-k = "-14";
-l = "-26";
-m = "-30";
-n = "-20";
-nine = "-10";
-o = "-40";
-one = "-40";
-p = "-10";
-period = "-190";
-q = "-40";
-quotesingle = "-16";
-r = "-20";
-s = "-60";
-seven = "-40";
-six = "-44";
-space = "-40";
-t = "-60";
-three = "-46";
-two = "-40";
-u = "-20";
-v = "-70";
-w = "-70";
-x = "-60";
-y = "-90";
-z = "-44";
-zero = "-30";
-};
-period = {
-A = "-20";
-B = 0;
-C = "-70";
-D = 0;
-E = 0;
-F = 0;
-G = "-70";
-H = 0;
-I = 0;
-J = 0;
-K = 0;
-L = 0;
-M = 0;
-N = 0;
-O = "-50";
-P = 0;
-Q = "-50";
-R = 0;
-S = "-40";
-T = "-110";
-U = "-20";
-V = "-160";
-W = "-160";
-X = "-20";
-Y = "-150";
-Z = "-50";
-a = "-20";
-b = 0;
-c = "-70";
-comma = "-30";
-d = 0;
-e = 0;
-eight = "-50";
-f = 0;
-five = "-50";
-four = "-60";
-g = "-70";
-h = 0;
-i = 0;
-j = 0;
-k = 0;
-l = 0;
-m = 0;
-n = 0;
-nine = "-120";
-o = "-50";
-one = "-100";
-period = "-10";
-q = "-50";
-quotesingle = "-20";
-r = 0;
-s = "-40";
-seven = "-130";
-six = "-50";
-space = "-16";
-t = "-110";
-three = "-40";
-two = "-40";
-u = "-20";
-v = "-160";
-w = "-160";
-x = "-20";
-y = "-150";
-z = "-50";
-zero = "-70";
-};
-q = {
-A = "-47";
-B = 0;
-C = "-16";
-D = "-10";
-E = 4;
-F = 0;
-G = "-30";
-H = 0;
-I = "-4";
-J = "-36";
-K = 10;
-M = "-10";
-N = "-20";
-O = "-30";
-P = 0;
-Q = "-10";
-R = 0;
-S = "-34";
-T = "-60";
-U = "-2";
-V = "-70";
-W = "-66";
-X = "-46";
-Y = "-100";
-Z = "-28";
-a = "-47";
-b = 0;
-c = "-16";
-comma = "-20";
-d = "-10";
-e = 4;
-eight = "-10";
-f = 0;
-five = "-6";
-four = "-14";
-g = "-30";
-h = 0;
-i = "-4";
-j = "-36";
-k = 10;
-m = "-10";
-n = "-20";
-nine = "-14";
-o = "-30";
-one = "-36";
-p = 0;
-period = "-20";
-q = "-10";
-quotesingle = "-30";
-r = 0;
-s = "-34";
-seven = "-30";
-six = "-10";
-t = "-60";
-three = "-4";
-two = "-20";
-u = "-2";
-v = "-70";
-w = "-66";
-x = "-46";
-y = "-100";
-z = "-28";
-zero = 8;
-};
-quotesingle = {
-A = "-140";
-B = "-20";
-C = "-50";
-D = "-30";
-E = "-20";
-F = "-20";
-G = "-62";
-H = "-20";
-I = "-20";
-J = "-130";
-K = "-20";
-L = "-20";
-M = "-40";
-N = "-30";
-O = "-60";
-P = "-20";
-Q = "-54";
-R = "-20";
-S = "-72";
-T = "-24";
-U = "-20";
-V = "-20";
-W = "-30";
-X = "-26";
-Y = "-26";
-Z = "-20";
-a = "-140";
-b = "-20";
-c = "-50";
-comma = "-80";
-e = "-20";
-eight = "-52";
-f = "-20";
-five = "-90";
-four = "-150";
-g = "-62";
-h = "-20";
-i = "-20";
-j = "-130";
-k = "-20";
-l = "-20";
-n = "-30";
-nine = "-50";
-o = "-60";
-one = "-20";
-p = "-20";
-period = "-140";
-q = "-54";
-quotesingle = "-30";
-r = "-20";
-s = "-72";
-seven = "-20";
-six = "-130";
-t = "-24";
-three = "-60";
-two = "-30";
-u = "-20";
-v = "-20";
-w = "-30";
-x = "-26";
-y = "-26";
-z = "-20";
-zero = "-50";
-};
-r = {
-A = "-44";
-B = "-16";
-C = "-68";
-D = "-16";
-E = "-22";
-F = "-20";
-G = "-80";
-H = "-24";
-I = "-28";
-J = "-50";
-K = "-12";
-L = "-20";
-M = "-12";
-N = "-16";
-O = "-62";
-P = "-10";
-Q = "-80";
-R = "-20";
-S = "-64";
-T = "-98";
-U = "-30";
-V = "-113";
-W = "-120";
-X = "-30";
-Y = "-128";
-Z = "-56";
-a = "-44";
-b = "-16";
-c = "-68";
-comma = "-50";
-d = "-16";
-e = "-22";
-eight = "-50";
-f = "-20";
-five = "-50";
-four = "-60";
-g = "-80";
-h = "-24";
-i = "-28";
-j = "-50";
-k = "-12";
-l = "-20";
-m = "-12";
-n = "-16";
-nine = "-60";
-o = "-62";
-one = "-70";
-p = "-10";
-period = "-50";
-q = "-80";
-quotesingle = "-72";
-r = "-20";
-s = "-64";
-seven = "-54";
-six = "-64";
-space = "-12";
-t = "-98";
-three = "-50";
-two = "-30";
-u = "-30";
-v = "-113";
-w = "-120";
-x = "-30";
-y = "-128";
-z = "-56";
-zero = "-44";
-};
-s = {
-A = "-60";
-B = 4;
-C = "-26";
-D = 6;
-E = "-12";
-F = "-6";
-G = "-30";
-H = "-20";
-I = "-2";
-J = "-50";
-K = 2;
-L = "-10";
-M = "-10";
-N = "-20";
-O = "-24";
-P = "-10";
-Q = "-24";
-R = "-4";
-S = "-40";
-T = "-44";
-V = "-44";
-W = "-42";
-X = "-30";
-Y = "-44";
-Z = "-36";
-a = "-60";
-b = 4;
-c = "-26";
-comma = "-50";
-d = 6;
-e = "-12";
-eight = 4;
-f = "-6";
-five = "-26";
-four = "-20";
-g = "-30";
-h = "-20";
-i = "-2";
-j = "-50";
-k = 2;
-l = "-10";
-m = "-10";
-n = "-20";
-nine = "-6";
-o = "-24";
-one = "-30";
-p = "-10";
-period = "-50";
-q = "-24";
-quotesingle = "-6";
-r = "-4";
-s = "-40";
-seven = "-30";
-six = "-10";
-space = 0;
-t = "-44";
-three = 4;
-two = "-6";
-v = "-44";
-w = "-42";
-x = "-30";
-y = "-44";
-z = "-36";
+period = "-7";
+quotesingle = "-37";
+seven = "-15";
+six = "-4";
+space = 8;
+three = "-9";
+two = "-19";
 zero = "-9";
 };
+hyphen = {
+"@MMK_R_I" = 5;
+"@MMK_R_M" = 5;
+};
+nine = {
+"@MMK_R_A" = "-14";
+"@MMK_R_B" = 5;
+"@MMK_R_C" = 5;
+"@MMK_R_D" = 7;
+"@MMK_R_E" = 1;
+"@MMK_R_F" = "-1";
+"@MMK_R_G" = 9;
+"@MMK_R_H" = 9;
+"@MMK_R_I" = 9;
+"@MMK_R_J" = "-71";
+"@MMK_R_K" = "-5";
+"@MMK_R_L" = "-1";
+"@MMK_R_M" = 9;
+"@MMK_R_N" = 3;
+"@MMK_R_O" = 21;
+"@MMK_R_P" = 9;
+"@MMK_R_Q" = 10;
+"@MMK_R_R" = 23;
+"@MMK_R_S" = 13;
+"@MMK_R_T" = 16;
+"@MMK_R_U" = 9;
+"@MMK_R_V" = 2;
+"@MMK_R_W" = 17;
+"@MMK_R_X" = "-22";
+"@MMK_R_Y" = "-12";
+"@MMK_R_Z" = "-21";
+comma = "-91";
+eight = "-9";
+five = "-31";
+four = "-22";
+nine = "-2";
+one = "-32";
+period = "-91";
+quotesingle = 13;
+seven = "-25";
+six = "-28";
+space = 14;
+three = "-7";
+two = "-3";
+zero = "-1";
+};
+one = {
+"@MMK_R_A" = 21;
+"@MMK_R_B" = "-8";
+"@MMK_R_C" = "-4";
+"@MMK_R_D" = "-16";
+"@MMK_R_E" = "-14";
+"@MMK_R_F" = "-14";
+"@MMK_R_G" = 0;
+"@MMK_R_H" = "-8";
+"@MMK_R_I" = "-6";
+"@MMK_R_J" = 10;
+"@MMK_R_K" = 0;
+"@MMK_R_L" = "-10";
+"@MMK_R_M" = "-16";
+"@MMK_R_N" = "-12";
+"@MMK_R_O" = "-2";
+"@MMK_R_P" = "-4";
+"@MMK_R_Q" = 8;
+"@MMK_R_R" = "-6";
+"@MMK_R_S" = 4;
+"@MMK_R_T" = 3;
+"@MMK_R_U" = "-6";
+"@MMK_R_V" = 23;
+"@MMK_R_W" = 24;
+"@MMK_R_X" = 25;
+"@MMK_R_Y" = 3;
+"@MMK_R_Z" = 10;
+comma = 0;
+eight = 8;
+five = 8;
+four = "-1";
+nine = "-1";
+one = "-1";
+period = 0;
+quotesingle = 0;
+seven = 2;
+six = "-7";
+space = "-15";
+three = 0;
+two = 8;
+zero = 2;
+};
+period = {
+"@MMK_R_A" = 50;
+"@MMK_R_B" = 25;
+"@MMK_R_C" = "-31";
+"@MMK_R_D" = 21;
+"@MMK_R_E" = 17;
+"@MMK_R_F" = 23;
+"@MMK_R_G" = "-27";
+"@MMK_R_H" = 23;
+"@MMK_R_I" = 23;
+"@MMK_R_J" = 53;
+"@MMK_R_K" = 19;
+"@MMK_R_L" = 23;
+"@MMK_R_M" = 23;
+"@MMK_R_N" = 23;
+"@MMK_R_O" = "-9";
+"@MMK_R_P" = 27;
+"@MMK_R_Q" = "-7";
+"@MMK_R_R" = 27;
+"@MMK_R_S" = 7;
+"@MMK_R_T" = "-64";
+"@MMK_R_U" = 3;
+"@MMK_R_V" = "-90";
+"@MMK_R_W" = "-99";
+"@MMK_R_X" = 28;
+"@MMK_R_Y" = "-84";
+"@MMK_R_Z" = "-7";
+comma = 33;
+eight = "-13";
+five = "-7";
+four = "-18";
+nine = "-78";
+one = "-58";
+period = 53;
+quotesingle = 23;
+seven = "-85";
+six = "-14";
+space = 12;
+three = 3;
+two = "-3";
+zero = "-39";
+};
+quotesingle = {
+"@MMK_R_A" = "-68";
+"@MMK_R_B" = 7;
+"@MMK_R_C" = "-9";
+"@MMK_R_D" = "-7";
+"@MMK_R_E" = "-1";
+"@MMK_R_F" = 5;
+"@MMK_R_G" = "-17";
+"@MMK_R_H" = 5;
+"@MMK_R_I" = 5;
+"@MMK_R_J" = "-75";
+"@MMK_R_K" = 1;
+"@MMK_R_L" = 5;
+"@MMK_R_M" = "-15";
+"@MMK_R_N" = "-5";
+"@MMK_R_O" = "-17";
+"@MMK_R_P" = 9;
+"@MMK_R_Q" = "-9";
+"@MMK_R_R" = 9;
+"@MMK_R_S" = "-23";
+"@MMK_R_T" = 24;
+"@MMK_R_U" = 5;
+"@MMK_R_V" = 52;
+"@MMK_R_W" = 33;
+"@MMK_R_X" = 24;
+"@MMK_R_Y" = 42;
+"@MMK_R_Z" = 25;
+comma = "-15";
+eight = "-13";
+five = "-45";
+four = "-106";
+nine = "-6";
+one = 24;
+period = "-75";
+quotesingle = 15;
+seven = 27;
+six = "-92";
+space = 30;
+three = "-15";
+two = 9;
+zero = "-17";
+};
 seven = {
-A = "-150";
-B = "-19";
-C = "-84";
-D = "-10";
-E = "-30";
-F = "-16";
-G = "-80";
-H = "-4";
-I = "-20";
-J = "-136";
-K = "-20";
-L = "-20";
-M = "-30";
-N = "-24";
-O = "-50";
-P = "-20";
-Q = "-54";
-R = "-40";
-S = "-68";
-T = "-50";
-U = "-40";
-V = "-44";
-W = "-40";
-X = "-60";
-Y = "-40";
-Z = "-20";
-a = "-150";
-b = "-19";
-c = "-84";
-comma = "-200";
-d = "-10";
-e = "-30";
-eight = "-60";
-f = "-16";
-five = "-120";
-four = "-140";
-g = "-80";
-h = "-4";
-i = "-20";
-j = "-136";
-k = "-20";
-l = "-20";
-m = "-30";
-n = "-24";
-nine = "-60";
-o = "-50";
-one = "-30";
-p = "-20";
-period = "-200";
-q = "-54";
-quotesingle = "-20";
-r = "-40";
-s = "-68";
-seven = "-30";
-six = "-110";
-space = "-60";
-t = "-50";
-three = "-70";
-two = "-60";
-u = "-40";
-v = "-44";
-w = "-40";
-x = "-60";
-y = "-40";
-z = "-20";
-zero = "-74";
+"@MMK_R_A" = "-70";
+"@MMK_R_B" = 16;
+"@MMK_R_C" = "-35";
+"@MMK_R_D" = 21;
+"@MMK_R_E" = "-3";
+"@MMK_R_F" = 17;
+"@MMK_R_G" = "-27";
+"@MMK_R_H" = 29;
+"@MMK_R_I" = 13;
+"@MMK_R_J" = "-73";
+"@MMK_R_K" = 9;
+"@MMK_R_L" = 13;
+"@MMK_R_M" = 3;
+"@MMK_R_N" = 9;
+"@MMK_R_O" = 1;
+"@MMK_R_P" = 17;
+"@MMK_R_Q" = "-1";
+"@MMK_R_R" = "-3";
+"@MMK_R_S" = "-11";
+"@MMK_R_T" = 6;
+"@MMK_R_U" = "-7";
+"@MMK_R_V" = 36;
+"@MMK_R_W" = 31;
+"@MMK_R_X" = "-2";
+"@MMK_R_Y" = 36;
+"@MMK_R_Z" = 33;
+comma = "-127";
+eight = "-13";
+five = "-67";
+four = "-88";
+nine = "-8";
+one = 22;
+period = "-127";
+quotesingle = 33;
+seven = 25;
+six = "-64";
+space = "-22";
+three = "-17";
+two = "-13";
+zero = "-33";
 };
 six = {
-A = "-50";
-B = "-6";
-C = "-30";
-D = "-10";
-E = "-4";
-F = "-10";
-G = "-12";
-H = "-16";
-I = "-10";
-J = "-24";
-K = "-6";
-L = "-10";
-M = "-6";
-N = "-8";
-O = "-17";
-P = 2;
-Q = "-16";
-R = "-12";
-S = "-26";
-T = "-70";
-U = 0;
-V = "-100";
-W = "-80";
-X = "-70";
-Y = "-134";
-Z = "-50";
-a = "-50";
-b = "-6";
-c = "-30";
-comma = "-50";
-d = "-10";
-e = "-4";
-eight = "-10";
-f = "-10";
-five = "-30";
-four = "-20";
-g = "-12";
-h = "-16";
-i = "-10";
-j = "-24";
-k = "-6";
-l = "-10";
-m = "-6";
-n = "-8";
-nine = "-40";
-o = "-17";
-one = "-70";
-p = 2;
-period = "-50";
-q = "-16";
-quotesingle = "-100";
-r = "-12";
-s = "-26";
-seven = "-86";
-six = "-18";
-space = 0;
-t = "-70";
-three = "-40";
-two = "-60";
-u = 0;
-v = "-100";
-w = "-80";
-x = "-70";
-y = "-134";
-z = "-50";
-zero = "-16";
+"@MMK_R_A" = 7;
+"@MMK_R_B" = 6;
+"@MMK_R_C" = "-4";
+"@MMK_R_D" = "-2";
+"@MMK_R_E" = 0;
+"@MMK_R_F" = 0;
+"@MMK_R_G" = 18;
+"@MMK_R_H" = "-6";
+"@MMK_R_I" = 0;
+"@MMK_R_J" = 16;
+"@MMK_R_K" = 0;
+"@MMK_R_L" = 0;
+"@MMK_R_M" = 4;
+"@MMK_R_N" = 2;
+"@MMK_R_O" = 11;
+"@MMK_R_P" = 16;
+"@MMK_R_Q" = 14;
+"@MMK_R_R" = 2;
+"@MMK_R_S" = 8;
+"@MMK_R_T" = "-37";
+"@MMK_R_U" = 10;
+"@MMK_R_V" = "-43";
+"@MMK_R_W" = "-32";
+"@MMK_R_X" = "-35";
+"@MMK_R_Y" = "-81";
+"@MMK_R_Z" = "-20";
+comma = 0;
+eight = 14;
+five = 0;
+four = 9;
+nine = "-11";
+one = "-41";
+period = 0;
+quotesingle = "-70";
+seven = "-54";
+six = 5;
+space = 15;
+three = "-10";
+two = "-36";
+zero = 2;
 };
 space = {
-A = "-30";
-B = 10;
-D = 10;
-E = 10;
-G = "-10";
-H = 0;
-I = 10;
-L = 0;
-M = 0;
-N = 0;
-Q = "-16";
-R = 0;
-T = "-30";
-V = "-50";
-W = "-20";
-Y = "-40";
-a = "-30";
-b = 10;
-d = 10;
-e = 10;
-five = "-32";
-four = "-15";
-g = "-10";
-h = 0;
-i = 10;
-l = 0;
-m = 0;
-n = 0;
-nine = "-20";
-o = "-30";
-one = "-18";
-q = "-16";
-quotesingle = 0;
-r = 0;
-t = "-30";
-three = 0;
-two = "-14";
-v = "-50";
-w = "-20";
-y = "-40";
-zero = 0;
-};
-t = {
-A = "-112";
-B = 0;
-C = "-50";
-D = "-4";
-E = "-8";
-F = 2;
-G = "-74";
-H = "-13";
-I = "-10";
-J = "-140";
-K = 2;
-L = "-6";
-M = "-10";
-N = "-30";
-O = "-72";
-P = "-2";
-Q = "-70";
-R = "-24";
-S = "-48";
-T = "-30";
-V = "-32";
-W = "-32";
-X = "-20";
-Y = "-50";
-Z = "-30";
-a = "-112";
-b = 0;
-c = "-50";
-comma = "-110";
-d = "-4";
-e = "-8";
-eight = "-40";
-f = 2;
-five = "-50";
-four = "-60";
-g = "-74";
-h = "-13";
-i = "-10";
-j = "-140";
-k = 2;
-l = "-6";
-m = "-10";
-n = "-30";
-nine = "-10";
-o = "-72";
-one = 2;
-p = "-2";
-period = "-110";
-q = "-70";
-quotesingle = "-8";
-r = "-24";
-s = "-48";
-seven = 2;
-six = "-60";
-space = "-10";
-t = "-30";
-three = "-10";
-two = "-10";
-u = "-10";
-v = "-32";
-w = "-32";
-x = "-20";
-y = "-50";
-z = "-30";
-zero = "-40";
+"@MMK_R_A" = 12;
+"@MMK_R_B" = 7;
+"@MMK_R_C" = 11;
+"@MMK_R_D" = 3;
+"@MMK_R_E" = "-1";
+"@MMK_R_F" = "-5";
+"@MMK_R_G" = 5;
+"@MMK_R_H" = "-5";
+"@MMK_R_I" = 5;
+"@MMK_R_J" = 25;
+"@MMK_R_K" = "-9";
+"@MMK_R_L" = "-5";
+"@MMK_R_M" = "-5";
+"@MMK_R_N" = "-5";
+"@MMK_R_O" = "-17";
+"@MMK_R_P" = "-1";
+"@MMK_R_Q" = "-1";
+"@MMK_R_R" = "-1";
+"@MMK_R_S" = 19;
+"@MMK_R_T" = "-12";
+"@MMK_R_U" = "-5";
+"@MMK_R_V" = "-8";
+"@MMK_R_W" = 13;
+"@MMK_R_X" = 20;
+"@MMK_R_Y" = "-2";
+"@MMK_R_Z" = 15;
+comma = 35;
+eight = 9;
+five = "-17";
+four = "-1";
+nine = "-6";
+one = "-4";
+period = 35;
+quotesingle = 15;
+seven = 17;
+six = 8;
+three = 15;
+two = "-5";
+zero = 3;
 };
 three = {
-A = "-50";
-B = 2;
-C = "-20";
-D = 0;
-E = "-6";
-F = 0;
-G = "-14";
-H = 2;
-I = 4;
-J = "-20";
-K = 5;
-L = "-4";
-M = 0;
-N = 6;
-O = "-10";
-P = "-4";
-Q = "-6";
-R = 0;
-S = "-14";
-T = "-10";
-U = "-6";
-V = "-50";
-W = "-24";
-X = "-50";
-Y = "-54";
-Z = "-50";
-a = "-50";
-b = 2;
-c = "-20";
-comma = "-50";
-d = 0;
-e = "-6";
-eight = "-16";
-f = 0;
-five = "-20";
-four = "-16";
-g = "-14";
-h = 2;
-i = 4;
-j = "-20";
-k = 5;
-l = "-4";
-m = 0;
-n = 6;
-nine = "-22";
-o = "-10";
-one = "-30";
-p = "-4";
-period = "-50";
-q = "-6";
-quotesingle = "-30";
-r = 0;
-s = "-14";
-seven = "-50";
-six = "-20";
-t = "-10";
-three = "-26";
-two = "-30";
-u = "-6";
-v = "-50";
-w = "-24";
-x = "-50";
-y = "-54";
-z = "-50";
-zero = "-2";
-};
-two = {
-A = "-10";
-B = 10;
-C = "-30";
-D = 0;
-E = 2;
-F = 4;
-G = "-20";
-H = 4;
-I = 6;
-J = "-10";
-K = 4;
-L = 4;
-M = 0;
-N = 8;
-O = "-20";
-P = 0;
-Q = "-16";
-R = 0;
-S = "-10";
-T = "-10";
-U = 0;
-V = "-60";
-W = "-40";
-X = "-10";
-Y = "-46";
-Z = "-30";
-a = "-10";
-b = 10;
-c = "-30";
-comma = "-30";
-d = 0;
-e = 2;
-eight = "-18";
-f = 4;
-five = "-10";
-four = "-40";
-g = "-20";
-h = 4;
-i = 6;
-j = "-10";
-k = 4;
-l = 4;
-m = 0;
-n = 8;
-nine = "-30";
-o = "-20";
-one = "-20";
-p = 0;
-period = "-30";
-q = "-16";
-quotesingle = "-20";
-r = 0;
-s = "-10";
-seven = "-34";
-six = "-20";
-t = "-10";
-three = "-4";
-two = "-20";
-u = 0;
-v = "-60";
-w = "-40";
-x = "-10";
-y = "-46";
-z = "-30";
-zero = "-24";
-};
-u = {
-A = "-32";
-B = 6;
-C = "-12";
-D = 0;
-E = 0;
-F = 0;
-G = "-12";
-H = 0;
-I = 14;
-J = "-30";
-K = 10;
-L = 7;
-M = 4;
-N = 10;
-O = "-4";
-P = 2;
-Q = "-8";
-R = 2;
-S = "-4";
-T = "-4";
-U = 4;
-V = "-30";
-W = "-40";
-X = "-16";
-Y = "-10";
-Z = "-12";
-a = "-32";
-b = 6;
-c = "-12";
-comma = "-20";
-d = 0;
-e = 0;
-eight = 10;
-f = 0;
-five = "-14";
-four = 2;
-g = "-12";
-h = 0;
-i = 14;
-j = "-30";
-k = 10;
-l = 7;
-m = 4;
-n = 10;
-nine = 2;
-o = "-4";
-one = 2;
-p = 2;
-period = "-20";
-q = "-8";
-quotesingle = "-6";
-r = 2;
-s = "-4";
-seven = 10;
-six = 8;
-t = "-4";
-three = "-2";
-two = 2;
-u = 4;
-v = "-30";
-w = "-40";
-x = "-16";
-y = "-10";
-z = "-12";
+"@MMK_R_A" = "-3";
+"@MMK_R_B" = 4;
+"@MMK_R_C" = "-4";
+"@MMK_R_D" = "-2";
+"@MMK_R_E" = "-12";
+"@MMK_R_F" = 0;
+"@MMK_R_G" = 6;
+"@MMK_R_H" = 2;
+"@MMK_R_I" = 4;
+"@MMK_R_J" = 10;
+"@MMK_R_K" = 1;
+"@MMK_R_L" = "-4";
+"@MMK_R_M" = 0;
+"@MMK_R_N" = 6;
+"@MMK_R_O" = 8;
+"@MMK_R_P" = 0;
+"@MMK_R_Q" = 14;
+"@MMK_R_R" = 4;
+"@MMK_R_S" = 10;
+"@MMK_R_T" = 13;
+"@MMK_R_U" = "-6";
+"@MMK_R_V" = "-3";
+"@MMK_R_W" = 14;
+"@MMK_R_X" = "-25";
+"@MMK_R_Y" = "-11";
+"@MMK_R_Z" = "-30";
+comma = "-10";
+eight = "-2";
+five = 0;
+four = 3;
+nine = "-3";
+one = "-11";
+period = "-10";
+quotesingle = "-10";
+seven = "-28";
+six = "-7";
+space = 5;
+three = "-6";
+two = "-16";
 zero = 6;
 };
-v = {
-A = "-160";
-B = "-40";
-C = "-80";
-D = "-30";
-E = "-36";
-F = "-40";
-G = "-80";
-H = "-20";
-I = "-34";
-J = "-150";
-K = "-16";
-L = "-42";
-M = "-20";
-N = "-30";
-O = "-86";
-P = "-40";
-Q = "-70";
-R = "-40";
-S = "-60";
-T = "-20";
-U = "-26";
-V = "-40";
-W = "-33";
-X = "-30";
-Y = "-55";
-Z = "-20";
-a = "-160";
-b = "-40";
-c = "-80";
-comma = "-160";
-d = "-30";
-e = "-36";
-eight = "-62";
-emdash = "-80";
-endash = "-80";
-f = "-40";
-figuredash = "-80";
-five = "-108";
-four = "-124";
-g = "-80";
-h = "-20";
-hyphen = "-80";
-i = "-34";
-j = "-150";
-k = "-16";
-l = "-42";
-m = "-20";
-n = "-30";
-nine = "-50";
-o = "-86";
-one = "-10";
-p = "-40";
-period = "-160";
-q = "-70";
-quotesingle = "-30";
-r = "-40";
-s = "-60";
-seven = "-30";
-six = "-100";
-t = "-20";
-three = "-50";
-two = "-50";
-u = "-26";
-v = "-40";
-w = "-33";
-x = "-30";
-y = "-55";
-z = "-20";
-zero = "-76";
-};
-w = {
-A = "-152";
-B = "-14";
-C = "-80";
-D = "-30";
-E = "-44";
-F = "-40";
-G = "-72";
-H = "-20";
-I = "-28";
-J = "-110";
-K = "-22";
-L = "-24";
-M = "-20";
-N = "-30";
-O = "-92";
-P = "-30";
-Q = "-76";
-R = 10;
-S = "-50";
-T = "-30";
-V = "-20";
-W = "-60";
-X = "-12";
-Y = "-20";
-Z = "-20";
-a = "-152";
-b = "-14";
-c = "-80";
-comma = "-160";
-d = "-30";
-e = "-44";
-eight = "-54";
-f = "-40";
-five = "-100";
-four = "-110";
-g = "-72";
-h = "-20";
-i = "-28";
-j = "-110";
-k = "-22";
-l = "-24";
-m = "-20";
-n = "-30";
-nine = "-30";
-o = "-92";
-one = "-20";
-p = "-30";
-period = "-170";
-q = "-76";
-quotesingle = "-32";
-r = 10;
-s = "-50";
-seven = "-28";
-six = "-80";
-t = "-30";
-three = "-42";
-two = "-40";
-v = "-20";
-w = "-60";
-x = "-12";
-y = "-20";
-z = "-20";
-zero = "-50";
-};
-x = {
-A = "-40";
-B = "-10";
-C = "-80";
-D = "-10";
-E = "-16";
-F = "-6";
-G = "-50";
-H = "-4";
-I = "-12";
-J = "-20";
-K = "-12";
-L = "-10";
-M = "-6";
-N = "-14";
-O = "-52";
-P = "-4";
-Q = "-56";
-R = "-10";
-S = "-60";
-T = "-20";
-U = "-20";
-V = "-40";
-W = "-12";
-X = "-36";
-Y = "-50";
-Z = "-10";
-a = "-40";
-b = "-10";
-c = "-80";
-comma = "-34";
-d = "-10";
-e = "-16";
-eight = "-36";
-emdash = "-60";
-endash = "-60";
-f = "-6";
-figuredash = "-60";
-five = "-50";
-four = "-70";
-g = "-50";
-h = "-4";
-hyphen = "-60";
-i = "-12";
-j = "-20";
-k = "-12";
-l = "-10";
-m = "-6";
-n = "-14";
-nine = "-48";
-o = "-52";
-one = "-20";
-p = "-4";
-period = "-40";
-q = "-56";
-r = "-10";
-s = "-60";
-seven = "-30";
-six = "-56";
-t = "-20";
-three = "-50";
-two = "-20";
-u = "-20";
-v = "-40";
-w = "-12";
-x = "-36";
-y = "-50";
-z = "-10";
-zero = "-48";
-};
-y = {
-A = "-152";
-B = "-20";
-C = "-100";
-D = "-34";
-E = "-20";
-F = "-30";
-G = "-80";
-H = "-20";
-I = 0;
-J = "-120";
-K = "-10";
-L = "-10";
-M = "-30";
-N = "-20";
-O = "-88";
-P = "-40";
-Q = "-100";
-R = "-30";
-S = "-64";
-T = "-30";
-U = "-10";
-V = "-50";
-W = "-34";
-X = "-50";
-Y = "-40";
-Z = "-30";
-a = "-152";
-b = "-20";
-c = "-100";
-comma = "-140";
-d = "-34";
-e = "-20";
-eight = "-64";
-f = "-30";
-five = "-80";
-four = "-120";
-g = "-80";
-h = "-20";
-i = 0;
-j = "-120";
-k = "-10";
-l = "-10";
-m = "-30";
-n = "-20";
-nine = "-54";
-o = "-88";
-one = "-20";
-p = "-40";
-period = "-150";
-q = "-100";
-quotesingle = "-40";
-r = "-30";
-s = "-64";
-seven = "-20";
-six = "-104";
-space = "-60";
-t = "-30";
-three = "-50";
-two = "-60";
-u = "-10";
-v = "-50";
-w = "-34";
-x = "-50";
-y = "-40";
-z = "-30";
-zero = "-60";
-};
-z = {
-A = "-80";
-B = "-4";
-C = "-70";
-D = "-4";
-E = "-22";
-F = "-20";
-G = "-90";
-H = "-2";
-I = "-20";
-J = "-50";
-K = "-2";
-L = "-10";
-M = "-20";
-N = "-10";
-O = "-84";
-P = "-4";
-Q = "-45";
-R = "-6";
-S = "-54";
-T = "-20";
-U = "-26";
-V = "-48";
-W = "-56";
-X = "-20";
-Y = "-40";
-Z = "-30";
-a = "-80";
-b = "-4";
-c = "-70";
-comma = "-50";
-d = "-4";
-e = "-22";
-eight = "-50";
-f = "-20";
-five = "-60";
-four = "-100";
-g = "-90";
-h = "-2";
-i = "-20";
-j = "-50";
-k = "-2";
-l = "-10";
-m = "-20";
-n = "-10";
-nine = "-60";
-o = "-84";
-one = "-10";
-p = "-4";
-period = "-50";
-q = "-45";
-quotesingle = "-40";
-r = "-6";
-s = "-54";
-seven = "-20";
-six = "-50";
-space = "-10";
-t = "-20";
-three = "-60";
-two = "-30";
-u = "-26";
-v = "-48";
-w = "-56";
-x = "-20";
-y = "-40";
-z = "-30";
-zero = "-70";
+two = {
+"@MMK_R_A" = 37;
+"@MMK_R_B" = 12;
+"@MMK_R_C" = "-14";
+"@MMK_R_D" = "-2";
+"@MMK_R_E" = "-4";
+"@MMK_R_F" = 4;
+"@MMK_R_G" = 0;
+"@MMK_R_H" = 4;
+"@MMK_R_I" = 6;
+"@MMK_R_J" = 20;
+"@MMK_R_K" = 0;
+"@MMK_R_L" = 4;
+"@MMK_R_M" = 0;
+"@MMK_R_N" = 8;
+"@MMK_R_O" = "-2";
+"@MMK_R_P" = 4;
+"@MMK_R_Q" = 4;
+"@MMK_R_R" = 4;
+"@MMK_R_S" = 14;
+"@MMK_R_T" = 13;
+"@MMK_R_U" = 0;
+"@MMK_R_V" = "-13";
+"@MMK_R_W" = "-2";
+"@MMK_R_X" = 15;
+"@MMK_R_Y" = "-3";
+"@MMK_R_Z" = "-10";
+comma = 10;
+eight = "-4";
+five = 10;
+four = "-21";
+nine = "-11";
+one = "-1";
+period = 10;
+quotesingle = 0;
+seven = "-12";
+six = "-7";
+space = 5;
+three = 16;
+two = "-6";
+zero = "-16";
 };
 zero = {
-A = "-60";
-B = "-8";
-C = "-8";
-D = 0;
-E = "-6";
-F = 0;
-G = "-16";
-H = "-8";
-I = "-12";
-J = "-40";
-K = 0;
-L = 0;
-M = 0;
-N = 0;
-O = "-8";
-P = 0;
-Q = "-10";
-R = 0;
-S = "-32";
-T = "-40";
-U = "-12";
-V = "-76";
-W = "-50";
-X = "-58";
-Y = "-70";
-Z = "-50";
-a = "-60";
-b = "-8";
-c = "-8";
-comma = "-70";
-d = 0;
-e = "-6";
-eight = "-22";
-f = 0;
-five = "-20";
-four = "-30";
-g = "-16";
-h = "-8";
-i = "-12";
-j = "-40";
-k = 0;
-l = 0;
-m = 0;
-n = 0;
-nine = "-22";
-o = "-8";
-one = "-52";
-p = 0;
-period = "-50";
-q = "-10";
-quotesingle = "-30";
-r = 0;
-s = "-32";
-seven = "-40";
-six = "-14";
-space = 0;
-t = "-40";
-three = "-40";
-two = "-46";
-u = "-12";
-v = "-76";
-w = "-50";
-x = "-58";
-y = "-70";
-z = "-50";
-zero = "-6";
+"@MMK_R_A" = "-5";
+"@MMK_R_B" = 2;
+"@MMK_R_C" = 16;
+"@MMK_R_D" = 6;
+"@MMK_R_E" = "-4";
+"@MMK_R_F" = 8;
+"@MMK_R_G" = 12;
+"@MMK_R_H" = 0;
+"@MMK_R_I" = "-4";
+"@MMK_R_J" = "-2";
+"@MMK_R_K" = 4;
+"@MMK_R_L" = 8;
+"@MMK_R_M" = 8;
+"@MMK_R_N" = 8;
+"@MMK_R_O" = 18;
+"@MMK_R_P" = 12;
+"@MMK_R_Q" = 18;
+"@MMK_R_R" = 12;
+"@MMK_R_S" = 0;
+"@MMK_R_T" = "-9";
+"@MMK_R_U" = "-4";
+"@MMK_R_V" = "-21";
+"@MMK_R_W" = "-4";
+"@MMK_R_X" = "-25";
+"@MMK_R_Y" = "-19";
+"@MMK_R_Z" = "-22";
+comma = "-22";
+eight = 0;
+five = 8;
+four = "-3";
+nine = 5;
+one = "-25";
+period = "-2";
+quotesingle = "-2";
+seven = "-10";
+six = 7;
+space = 13;
+three = "-12";
+two = "-24";
+zero = 10;
 };
 };
 };
