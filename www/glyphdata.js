@@ -444,19 +444,19 @@ window.KAWARA_GLYPHS = {
       ],
       [
        431,
-       601,
+       605,
        "OFFCURVE",
        false
       ],
       [
        334,
-       601,
+       605,
        "CURVE",
        true
       ],
       [
        237,
-       601,
+       605,
        "OFFCURVE",
        false
       ],
@@ -480,19 +480,19 @@ window.KAWARA_GLYPHS = {
       ],
       [
        184,
-       107,
+       105,
        "OFFCURVE",
        false
       ],
       [
        322,
-       107,
+       105,
        "CURVE",
        true
       ],
       [
        436,
-       107,
+       105,
        "OFFCURVE",
        false
       ],
@@ -522,19 +522,19 @@ window.KAWARA_GLYPHS = {
       ],
       [
        543,
-       -3,
+       -5,
        "OFFCURVE",
        false
       ],
       [
        315,
-       -3,
+       -5,
        "CURVE",
        true
       ],
       [
        87,
-       -3,
+       -5,
        "OFFCURVE",
        false
       ],
@@ -558,19 +558,19 @@ window.KAWARA_GLYPHS = {
       ],
       [
        71,
-       703,
+       707,
        "OFFCURVE",
        false
       ],
       [
        332,
-       703,
+       707,
        "CURVE",
        true
       ],
       [
        557,
-       703,
+       707,
        "OFFCURVE",
        false
       ],
@@ -695,13 +695,13 @@ window.KAWARA_GLYPHS = {
        true
       ],
       [
-       186,
+       171,
        103,
        "LINE",
        false
       ],
       [
-       186,
+       171,
        596,
        "LINE",
        false
@@ -921,19 +921,19 @@ window.KAWARA_GLYPHS = {
       ],
       [
        513,
-       710,
+       707,
        "OFFCURVE",
        false
       ],
       [
        341,
-       710,
+       707,
        "CURVE",
        true
       ],
       [
        169,
-       710,
+       707,
        "OFFCURVE",
        false
       ],
@@ -957,19 +957,19 @@ window.KAWARA_GLYPHS = {
       ],
       [
        135,
-       -10,
+       -5,
        "OFFCURVE",
        false
       ],
       [
        328,
-       -10,
+       -5,
        "CURVE",
        true
       ],
       [
        520,
-       -10,
+       -5,
        "OFFCURVE",
        false
       ],
@@ -1011,19 +1011,19 @@ window.KAWARA_GLYPHS = {
       ],
       [
        491,
-       96,
+       101,
        "OFFCURVE",
        false
       ],
       [
        328,
-       96,
+       101,
        "CURVE",
        true
       ],
       [
        179,
-       96,
+       101,
        "OFFCURVE",
        false
       ],
@@ -1047,19 +1047,19 @@ window.KAWARA_GLYPHS = {
       ],
       [
        201,
-       599,
+       596,
        "OFFCURVE",
        false
       ],
       [
        341,
-       599,
+       596,
        "CURVE",
        true
       ],
       [
        446,
-       599,
+       596,
        "OFFCURVE",
        false
       ],
@@ -2127,25 +2127,25 @@ window.KAWARA_GLYPHS = {
       ],
       [
        61,
-       708,
+       700,
        "LINE",
        false
       ],
       [
        275,
-       708,
+       700,
        "LINE",
        false
       ],
       [
        366,
-       708,
+       700,
        "OFFCURVE",
        false
       ],
       [
        527,
-       681,
+       673,
        "OFFCURVE",
        false
       ],
@@ -2192,13 +2192,13 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       160,
+       165,
        242,
        "LINE",
        false
       ],
       [
-       160,
+       165,
        0,
        "LINE",
        false
@@ -2234,25 +2234,25 @@ window.KAWARA_GLYPHS = {
       ],
       [
        411,
-       604,
+       596,
        "OFFCURVE",
        false
       ],
       [
        335,
-       604,
+       596,
        "OFFCURVE",
        false
       ],
       [
        290,
-       604,
+       596,
        "CURVE",
        false
       ],
       [
-       163,
-       604,
+       165,
+       596,
        "LINE",
        false
       ],
@@ -3515,73 +3515,73 @@ window.KAWARA_GLYPHS = {
      "nodes": [
       [
        203,
-       579,
+       404,
        "OFFCURVE",
        false
       ],
       [
        168,
-       545,
+       370,
        "OFFCURVE",
        false
       ],
       [
        134,
-       545,
+       370,
        "CURVE",
        true
       ],
       [
        94,
-       545,
+       370,
        "OFFCURVE",
        false
       ],
       [
        60,
-       579,
+       404,
        "OFFCURVE",
        false
       ],
       [
        60,
-       614,
+       439,
        "CURVE",
        true
       ],
       [
        60,
-       653,
+       478,
        "OFFCURVE",
        false
       ],
       [
        94,
-       688,
+       513,
        "OFFCURVE",
        false
       ],
       [
        134,
-       688,
+       513,
        "CURVE",
        true
       ],
       [
        168,
-       688,
+       513,
        "OFFCURVE",
        false
       ],
       [
        203,
-       653,
+       478,
        "OFFCURVE",
        false
       ],
       [
        203,
-       614,
+       439,
        "CURVE",
        true
       ]
@@ -5144,73 +5144,73 @@ window.KAWARA_GLYPHS = {
      "nodes": [
       [
        203,
-       579,
+       404,
        "OFFCURVE",
        false
       ],
       [
        168,
-       545,
+       370,
        "OFFCURVE",
        false
       ],
       [
        134,
-       545,
+       370,
        "CURVE",
        true
       ],
       [
        94,
-       545,
+       370,
        "OFFCURVE",
        false
       ],
       [
        60,
-       579,
+       404,
        "OFFCURVE",
        false
       ],
       [
        60,
-       614,
+       439,
        "CURVE",
        true
       ],
       [
        60,
-       653,
+       478,
        "OFFCURVE",
        false
       ],
       [
        94,
-       688,
+       513,
        "OFFCURVE",
        false
       ],
       [
        134,
-       688,
+       513,
        "CURVE",
        true
       ],
       [
        168,
-       688,
+       513,
        "OFFCURVE",
        false
       ],
       [
        203,
-       653,
+       478,
        "OFFCURVE",
        false
       ],
       [
        203,
-       614,
+       439,
        "CURVE",
        true
       ]
