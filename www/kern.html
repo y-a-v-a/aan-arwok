@@ -33,9 +33,6 @@
   #pairname small { font-weight: 400; opacity: .7; }
   #inspector .stepper { display: flex; gap: 4px; align-items: center; }
   #kernval { width: 72px; text-align: right; font-size: 15px; }
-  #variants { display: flex; gap: 10px; font-size: 12px; }
-  #variants span { cursor: pointer; padding: 2px 6px; border-radius: 3px; background: var(--control); }
-  #variants span.cur { outline: 1px solid var(--accent); }
   #pairlist .v { opacity: .75; }
   #paircount { padding: 6px 12px; font-size: 11px; opacity: .6; border-top: 1px solid var(--line); }
 </style>
@@ -69,9 +66,6 @@
   <button class="swatch" data-bg="#383838" data-fg="#f1f1f1" style="background:#383838" title="white on gray"></button>
   <button class="swatch" data-bg="#cd3838" data-fg="#e2e2e2" style="background:#cd3838" title="white on red"></button>
   <button class="swatch" data-bg="#323b3f" data-fg="#e2e3e4" style="background:#323b3f" title="white on greenish"></button>
-  <label title="lowercase glyphs are copies of the capitals, so keep all four case combinations of a pair in sync">
-    <input type="checkbox" id="casesync" checked> sync case
-  </label>
   <label title="render with the kerning baked into the OTF instead of the editable values">
     <input type="checkbox" id="native"> font's own kerning
   </label>
@@ -94,7 +88,6 @@
         <button id="settle" title="store an explicit 0 for this pair">= 0</button>
         <button id="zero" title="remove this kerning pair">✕ pair</button>
       </span>
-      <span id="variants"></span>
       <span id="hint">←/→ walk pairs · ↑/↓ ±10 · ⇧ ±50 · ⌥ ±1 · ⌥0 settle 0</span>
     </div>
   </div>
@@ -106,14 +99,14 @@
 </main>
 
 <script src="kerning.js"></script>
+<script src="kerngroups.js"></script>
 <script>
 (function () {
   const K = window.KAWARA;
   if (!K) { document.body.innerHTML = "<p style='padding:2em'>kerning.js missing — run <code>make build</code> first.</p>"; return; }
   const kern = K.kerning;                       // {left:{right:val}} — live-edited
-  const charToGlyph = {};
-  for (const [g, c] of Object.entries(K.glyphToChar)) charToGlyph[c] = g;
-  const isLetter = g => /^[A-Za-z]$/.test(g);
+  const KG = window.KawaraGroups;
+  const charToGlyph = KG.charMap(K.glyphToChar);
 
   const $ = s => document.querySelector(s);
   const preview = $("#preview"), sample = $("#sample"), status = $("#status");
@@ -121,22 +114,15 @@
   let dirty = false, live = false, fontVersion = 0;
 
   // ---------- helpers ----------
-  const getKern = (l, r) => (kern[l] && kern[l][r] !== undefined) ? kern[l][r] : null;
+  const getKern = (l, r) => {
+    const [a, b] = KG.find(kern, K.groups, l, r);
+    return (kern[a] && kern[a][b] !== undefined) ? kern[a][b] : null;
+  };
   function setKern(l, r, v) {
-    const targets = pairTargets(l, r);
-    for (const [a, b] of targets) {
-      if (v === null) { if (kern[a]) { delete kern[a][b]; if (!Object.keys(kern[a]).length) delete kern[a]; } }
-      else { (kern[a] = kern[a] || {})[b] = v; }
-    }
+    const [a, b] = KG.find(kern, K.groups, l, r);
+    if (v === null) { if (kern[a]) { delete kern[a][b]; if (!Object.keys(kern[a]).length) delete kern[a]; } }
+    else { (kern[a] = kern[a] || {})[b] = v; }
     markDirty();
-  }
-  function pairTargets(l, r) {
-    if (!$("#casesync").checked) return [[l, r]];
-    const ls = isLetter(l) ? [l.toUpperCase(), l.toLowerCase()] : [l];
-    const rs = isLetter(r) ? [r.toUpperCase(), r.toLowerCase()] : [r];
-    const out = [];
-    for (const a of ls) for (const b of rs) out.push([a, b]);
-    return out;
   }
   function markDirty() {
     dirty = true;
@@ -216,26 +202,12 @@
 
   // ---------- inspector ----------
   function updateInspector() {
-    const kv = $("#kernval"), pn = $("#pairname"), variants = $("#variants");
-    variants.innerHTML = "";
+    const kv = $("#kernval"), pn = $("#pairname");
     if (!sel) { pn.innerHTML = "click between two letters"; kv.value = ""; kv.disabled = true; return; }
     const v = getKern(sel.left, sel.right);
     pn.innerHTML = `${sel.left} <b style="color:var(--accent)">/</b> ${sel.right} <small>${v === null ? "no pair" : ""}</small>`;
     kv.disabled = false;
     kv.value = v === null ? 0 : v;
-    if (isLetter(sel.left) && isLetter(sel.right)) {
-      for (const [a, b] of [[sel.left.toUpperCase(), sel.right.toUpperCase()],
-                            [sel.left.toUpperCase(), sel.right.toLowerCase()],
-                            [sel.left.toLowerCase(), sel.right.toUpperCase()],
-                            [sel.left.toLowerCase(), sel.right.toLowerCase()]]) {
-        const el = document.createElement("span");
-        const val = getKern(a, b);
-        el.textContent = `${a}${b} ${val === null ? "—" : val}`;
-        if (a === sel.left && b === sel.right) el.classList.add("cur");
-        el.onclick = () => { sel.left = a; sel.right = b; updateInspector(); renderPairList(); };
-        variants.appendChild(el);
-      }
-    }
   }
   function nudge(d) {
     if (!sel) return;
@@ -281,26 +253,28 @@
     const q = $("#filter").value.trim().split(/\s+/).filter(Boolean);
     const list = $("#pairlist");
     list.innerHTML = "";
+    const selKey = sel && KG.find(kern, K.groups, sel.left, sel.right);
     let n = 0, matched = 0;
     for (const l of Object.keys(kern).sort()) {
       for (const r of Object.keys(kern[l]).sort()) {
         n++;
-        if (q.length === 1 && !(l.includes(q[0]) || r.includes(q[0]))) continue;
-        if (q.length >= 2 && !(l === q[0] && r === q[1])) continue;
+        const lg = KG.glyph(l), rg = KG.glyph(r);
+        if (q.length === 1 && !(lg.includes(q[0]) || rg.includes(q[0]))) continue;
+        if (q.length >= 2 && !(lg === q[0] && rg === q[1])) continue;
         if (++matched > MAX_ROWS) continue;
         const row = document.createElement("div");
-        if (sel && sel.left === l && sel.right === r) row.classList.add("cur");
+        if (selKey && selKey[0] === l && selKey[1] === r) row.classList.add("cur");
         const name = document.createElement("span"), val = document.createElement("span");
-        name.textContent = `${l} ${r}`;
+        name.textContent = `${lg} ${rg}`;
         val.className = "v";
         val.textContent = kern[l][r];
         row.append(name, val);
         row.onclick = () => {
-          const lc = K.glyphToChar[l], rc = K.glyphToChar[r];
+          const lc = K.glyphToChar[lg], rc = K.glyphToChar[rg];
           sample.value = `HH${lc}${rc}HH OO${lc}${rc}OO ${lc}${rc}`;
           renderPreview();
           const target = [...preview.querySelectorAll(".g")]
-            .find(s => s.dataset.left === l && s.dataset.g === r);
+            .find(s => s.dataset.left === lg && s.dataset.g === rg);
           if (target) select(target);
         };
         list.appendChild(row);

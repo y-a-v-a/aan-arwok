@@ -65,6 +65,7 @@
 
 <script src="glyphdata.js"></script>
 <script src="kerning.js"></script>
+<script src="kerngroups.js"></script>
 <script>
 (function () {
   const $ = s => document.querySelector(s);
@@ -485,7 +486,8 @@
   $("#fit").addEventListener("click", fit);
 
   // ---------- preview strip ----------
-  const charToGlyph = {};
+  const KG = window.KawaraGroups;
+  let charToGlyph = {};
   function renderPreview() {
     const svg = $("#preview");
     svg.innerHTML = "";
@@ -495,7 +497,10 @@
     for (const ch of $("#previewtext").value) {
       const name = charToGlyph[ch];
       if (!name) { prev = null; x += 299; continue; }
-      if (prev && kern[prev] && kern[prev][name] !== undefined) x += kern[prev][name];
+      if (prev) {
+        const [l, r] = KG.find(kern, DATA.groups, prev, name);
+        x += (kern[l] || {})[r] || 0;
+      }
       const d = resolvedPaths(name).map(pathD).join(" ");
       if (d) {
         const p = document.createElementNS(SVGNS, "path");
@@ -591,7 +596,7 @@
       document.body.innerHTML = "<p style='padding:2em'>glyphdata.js missing — run <code>make build</code> first.</p>";
       return;
     }
-    for (const [g, c] of Object.entries(DATA.glyphToChar)) charToGlyph[c] = g;
+    charToGlyph = KG.charMap(DATA.glyphToChar);
     $("#previewtext").value = localStorage.kawaraGlyphSample || "HOW? NO! 1966";
     const want = new URLSearchParams(location.search).get("g");
     cur = (want && DATA.glyphs[want]) ? want

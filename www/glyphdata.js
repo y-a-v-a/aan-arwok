@@ -28,54 +28,28 @@ window.KAWARA_GLYPHS = {
   "X": "X",
   "Y": "Y",
   "Z": "Z",
-  "a": "a",
-  "b": "b",
-  "c": "c",
   "colon": ":",
   "comma": ",",
-  "d": "d",
-  "e": "e",
   "eight": "8",
   "emdash": "\u2014",
   "endash": "\u2013",
   "exclam": "!",
-  "f": "f",
   "figuredash": "\u2012",
   "five": "5",
   "four": "4",
-  "g": "g",
-  "h": "h",
   "horizontalbar": "\u2015",
   "hyphen": "-",
-  "i": "i",
-  "j": "j",
-  "k": "k",
-  "l": "l",
-  "m": "m",
-  "n": "n",
   "nine": "9",
-  "o": "o",
   "one": "1",
-  "p": "p",
   "period": ".",
-  "q": "q",
   "question": "?",
   "quotesingle": "'",
-  "r": "r",
-  "s": "s",
   "semicolon": ";",
   "seven": "7",
   "six": "6",
   "space": " ",
-  "t": "t",
   "three": "3",
   "two": "2",
-  "u": "u",
-  "v": "v",
-  "w": "w",
-  "x": "x",
-  "y": "y",
-  "z": "z",
   "zero": "0"
  },
  "glyphs": {
@@ -2949,63 +2923,6 @@ window.KAWARA_GLYPHS = {
    "unicode": "005A",
    "width": 614
   },
-  "a": {
-   "components": [
-    {
-     "name": "A",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "a",
-   "paths": [],
-   "unicode": "0061",
-   "width": 650
-  },
-  "b": {
-   "components": [
-    {
-     "name": "B",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "b",
-   "paths": [],
-   "unicode": "0062",
-   "width": 549
-  },
-  "c": {
-   "components": [
-    {
-     "name": "C",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "c",
-   "paths": [],
-   "unicode": "0063",
-   "width": 648
-  },
   "colon": {
    "components": [],
    "name": "colon",
@@ -3204,44 +3121,6 @@ window.KAWARA_GLYPHS = {
    ],
    "unicode": "002C",
    "width": 285
-  },
-  "d": {
-   "components": [
-    {
-     "name": "D",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "d",
-   "paths": [],
-   "unicode": "0064",
-   "width": 666
-  },
-  "e": {
-   "components": [
-    {
-     "name": "E",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "e",
-   "paths": [],
-   "unicode": "0065",
-   "width": 502
   },
   "eight": {
    "components": [],
@@ -3742,25 +3621,6 @@ window.KAWARA_GLYPHS = {
    "unicode": "0021",
    "width": 263
   },
-  "f": {
-   "components": [
-    {
-     "name": "F",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "f",
-   "paths": [],
-   "unicode": "0066",
-   "width": 477
-  },
   "figuredash": {
    "components": [],
    "name": "figuredash",
@@ -4081,44 +3941,6 @@ window.KAWARA_GLYPHS = {
    "unicode": "0034",
    "width": 602
   },
-  "g": {
-   "components": [
-    {
-     "name": "G",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "g",
-   "paths": [],
-   "unicode": "0067",
-   "width": 685
-  },
-  "h": {
-   "components": [
-    {
-     "name": "H",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "h",
-   "paths": [],
-   "unicode": "0068",
-   "width": 568
-  },
   "horizontalbar": {
    "components": [],
    "name": "horizontalbar",
@@ -4192,120 +4014,6 @@ window.KAWARA_GLYPHS = {
    ],
    "unicode": "002D",
    "width": 331
-  },
-  "i": {
-   "components": [
-    {
-     "name": "I",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "i",
-   "paths": [],
-   "unicode": "0069",
-   "width": 247
-  },
-  "j": {
-   "components": [
-    {
-     "name": "J",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "j",
-   "paths": [],
-   "unicode": "006A",
-   "width": 455
-  },
-  "k": {
-   "components": [
-    {
-     "name": "K",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "k",
-   "paths": [],
-   "unicode": "006B",
-   "width": 661
-  },
-  "l": {
-   "components": [
-    {
-     "name": "L",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "l",
-   "paths": [],
-   "unicode": "006C",
-   "width": 495
-  },
-  "m": {
-   "components": [
-    {
-     "name": "M",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "m",
-   "paths": [],
-   "unicode": "006D",
-   "width": 686
-  },
-  "n": {
-   "components": [
-    {
-     "name": "N",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "n",
-   "paths": [],
-   "unicode": "006E",
-   "width": 621
   },
   "nine": {
    "components": [],
@@ -4499,25 +4207,6 @@ window.KAWARA_GLYPHS = {
    "unicode": "0039",
    "width": 633
   },
-  "o": {
-   "components": [
-    {
-     "name": "O",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "o",
-   "paths": [],
-   "unicode": "006F",
-   "width": 666
-  },
   "one": {
    "components": [],
    "name": "one",
@@ -4566,25 +4255,6 @@ window.KAWARA_GLYPHS = {
    ],
    "unicode": "0031",
    "width": 353
-  },
-  "p": {
-   "components": [
-    {
-     "name": "P",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "p",
-   "paths": [],
-   "unicode": "0070",
-   "width": 524
   },
   "period": {
    "components": [],
@@ -4670,25 +4340,6 @@ window.KAWARA_GLYPHS = {
    ],
    "unicode": "002E",
    "width": 263
-  },
-  "q": {
-   "components": [
-    {
-     "name": "Q",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "q",
-   "paths": [],
-   "unicode": "0071",
-   "width": 666
   },
   "question": {
    "components": [],
@@ -4948,44 +4599,6 @@ window.KAWARA_GLYPHS = {
    ],
    "unicode": "0027",
    "width": 285
-  },
-  "r": {
-   "components": [
-    {
-     "name": "R",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "r",
-   "paths": [],
-   "unicode": "0072",
-   "width": 642
-  },
-  "s": {
-   "components": [
-    {
-     "name": "S",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "s",
-   "paths": [],
-   "unicode": "0073",
-   "width": 532
   },
   "semicolon": {
    "components": [],
@@ -5360,25 +4973,6 @@ window.KAWARA_GLYPHS = {
    "paths": [],
    "unicode": "0020",
    "width": 299
-  },
-  "t": {
-   "components": [
-    {
-     "name": "T",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "t",
-   "paths": [],
-   "unicode": "0074",
-   "width": 567
   },
   "three": {
    "components": [],
@@ -5814,120 +5408,6 @@ window.KAWARA_GLYPHS = {
    "unicode": "0032",
    "width": 514
   },
-  "u": {
-   "components": [
-    {
-     "name": "U",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "u",
-   "paths": [],
-   "unicode": "0075",
-   "width": 655
-  },
-  "v": {
-   "components": [
-    {
-     "name": "V",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "v",
-   "paths": [],
-   "unicode": "0076",
-   "width": 760
-  },
-  "w": {
-   "components": [
-    {
-     "name": "W",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "w",
-   "paths": [],
-   "unicode": "0077",
-   "width": 968
-  },
-  "x": {
-   "components": [
-    {
-     "name": "X",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "x",
-   "paths": [],
-   "unicode": "0078",
-   "width": 612
-  },
-  "y": {
-   "components": [
-    {
-     "name": "Y",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "y",
-   "paths": [],
-   "unicode": "0079",
-   "width": 726
-  },
-  "z": {
-   "components": [
-    {
-     "name": "Z",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "name": "z",
-   "paths": [],
-   "unicode": "007A",
-   "width": 614
-  },
   "zero": {
    "components": [],
    "name": "zero",
@@ -6091,6 +5571,112 @@ window.KAWARA_GLYPHS = {
    "width": 626
   }
  },
+ "groups": {
+  "A": {
+   "left": "A",
+   "right": "A"
+  },
+  "B": {
+   "left": "B",
+   "right": "B"
+  },
+  "C": {
+   "left": "C",
+   "right": "C"
+  },
+  "D": {
+   "left": "D",
+   "right": "D"
+  },
+  "E": {
+   "left": "E",
+   "right": "E"
+  },
+  "F": {
+   "left": "F",
+   "right": "F"
+  },
+  "G": {
+   "left": "G",
+   "right": "G"
+  },
+  "H": {
+   "left": "H",
+   "right": "H"
+  },
+  "I": {
+   "left": "I",
+   "right": "I"
+  },
+  "J": {
+   "left": "J",
+   "right": "J"
+  },
+  "K": {
+   "left": "K",
+   "right": "K"
+  },
+  "L": {
+   "left": "L",
+   "right": "L"
+  },
+  "M": {
+   "left": "M",
+   "right": "M"
+  },
+  "N": {
+   "left": "N",
+   "right": "N"
+  },
+  "O": {
+   "left": "O",
+   "right": "O"
+  },
+  "P": {
+   "left": "P",
+   "right": "P"
+  },
+  "Q": {
+   "left": "Q",
+   "right": "Q"
+  },
+  "R": {
+   "left": "R",
+   "right": "R"
+  },
+  "S": {
+   "left": "S",
+   "right": "S"
+  },
+  "T": {
+   "left": "T",
+   "right": "T"
+  },
+  "U": {
+   "left": "U",
+   "right": "U"
+  },
+  "V": {
+   "left": "V",
+   "right": "V"
+  },
+  "W": {
+   "left": "W",
+   "right": "W"
+  },
+  "X": {
+   "left": "X",
+   "right": "X"
+  },
+  "Y": {
+   "left": "Y",
+   "right": "Y"
+  },
+  "Z": {
+   "left": "Z",
+   "right": "Z"
+  }
+ },
  "metrics": {
   "ascender": 800,
   "capHeight": 700,
@@ -6124,32 +5710,6 @@ window.KAWARA_GLYPHS = {
   "X",
   "Y",
   "Z",
-  "a",
-  "b",
-  "c",
-  "d",
-  "e",
-  "f",
-  "g",
-  "h",
-  "i",
-  "j",
-  "k",
-  "l",
-  "m",
-  "n",
-  "o",
-  "p",
-  "q",
-  "r",
-  "s",
-  "t",
-  "u",
-  "v",
-  "w",
-  "x",
-  "y",
-  "z",
   "zero",
   "one",
   "two",

@@ -36,8 +36,9 @@ Fine-tune kerning in the browser — no font editor required:
 
 then open <http://localhost:8765/kern.html>. Type any sample text (or pick a preset),
 click between two letters and nudge with the arrow keys (↑/↓ ±10, ⇧ ±50, ⌥ ±1;
-←/→ walks through the pairs). "sync case" keeps all four case combinations of a
-letter pair identical, since the lowercase glyphs are component copies of the capitals.
+←/→ walks through the pairs). There are no lowercase glyphs: each capital also carries
+its lowercase codepoint. Letters are kerned per kerning group (Glyphs' `@MMK_L_A` /
+`@MMK_R_A` keys), so every glyph in a group shares its pairs.
 **= 0** stores an explicit zero — the pair is settled and drops out of the gap report
 (`make gaps`) — while **✕ pair** removes the pair entirely (back to "unconsidered").
 Hitting **Save** writes the pairs back into `kawara2.glyphs` and rebuilds the OTF in
@@ -47,10 +48,6 @@ Without the local server (e.g. the page hosted statically), **Save** downloads a
 `kerning.json` instead; apply it with:
 
     make apply FILE=kerning.json
-
-Check for pairs whose case combinations disagree:
-
-    make audit
 
 List every pair that has no kerning yet, grouped by left-hand glyph, in
 [KERNING_CHECK.md](KERNING_CHECK.md):
@@ -66,8 +63,8 @@ segment to turn it into a curve, ⌫ to delete a point or a pair of handles, and
 arrow keys to nudge (⇧ ×10). ⌘Z undoes, **Revert** returns to the last save.
 The strip at the bottom sets a sample text with the current kerning.
 **Save** writes the glyph's outline and width into `kawara2.glyphs` and rebuilds
-the OTF. Component glyphs (the lowercase copies of the capitals) are shown
-ghosted and edited through their capital.
+the OTF. Glyphs built from components are shown
+ghosted and edited through the glyph they refer to.
 
 Without the server, **Save** downloads a `glyph-NAME.json`; apply it with:
 
@@ -79,7 +76,8 @@ Without the server, **Save** downloads a `glyph-NAME.json`; apply it with:
   (they edit `kawara2.glyphs` as text, so unrelated bytes never change) and
   the local server
 - `www/` — the specimen pages (`index.html`, `text.html`), the kerning
-  workbench and the glyph editor; `kerning.js` and `glyphdata.js` are generated
+  workbench and the glyph editor (`kerngroups.js` is the kerning lookup they
+  share); `kerning.js` and `glyphdata.js` are generated
 - `tests/` — unit tests for the tools and end-to-end tests that drive the
   server over HTTP; they work on temporary copies and never write to
   `kawara2.glyphs`. The release workflow runs them before building.
