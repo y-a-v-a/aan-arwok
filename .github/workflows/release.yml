@@ -51,7 +51,7 @@ jobs:
         run: python -m unittest discover -s tests -t tests
 
       - name: Build font from source
-        run: python tools/build.py --ttf "OnKawara-Regular-${{ inputs.version }}.ttf"
+        run: python tools/build.py --version "${{ inputs.version }}" --ttf "OnKawara-Regular-${{ inputs.version }}.ttf"
 
       - name: Name the release assets
         run: |
