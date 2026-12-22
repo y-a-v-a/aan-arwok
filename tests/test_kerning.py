@@ -194,10 +194,21 @@ class ApplyJson(unittest.TestCase):
         self.assertIn("+1 new, ~1 changed", out.getvalue())
 
 
+class Accents(unittest.TestCase):
+    def test_accented_letters_share_width_and_kerning_with_their_base(self):
+        import unicodedata
+        groups, widths = kk.read_groups(), kk.glyph_widths()
+        for name, char in kk.ACCENTED.items():
+            base = unicodedata.normalize("NFD", char)[0]
+            with self.subTest(glyph=name):
+                self.assertEqual(groups[name], {"left": base, "right": base})
+                self.assertEqual(widths[name], widths[base])
+
+
 class Gaps(unittest.TestCase):
     def test_canon_covers_the_workbench_glyphs(self):
         self.assertEqual(set(kk.CANON),
-                         set(kk.GLYPH_TO_CHAR) - {"space"})
+                         set(kk.GLYPH_TO_CHAR) - {"space"} - set(kk.ACCENTED))
 
     def test_lists_never_kerned_glyphs_from_the_data(self):
         tmp = TempDir()

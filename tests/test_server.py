@@ -158,6 +158,12 @@ class Server(unittest.TestCase):
         self.assertTrue(self.otf.exists())
         self.assertTrue((self.tmp.path / "www" / "OnKawara-Regular.otf").exists())
 
+        # accent parts are building blocks: drawn into Á, not shipped themselves
+        from fontTools.ttLib import TTFont
+        with TTFont(self.otf) as font:
+            self.assertIn("Aacute", font.getGlyphOrder())
+            self.assertNotIn("_acute", font.getGlyphOrder())
+
 
 if __name__ == "__main__":
     unittest.main()

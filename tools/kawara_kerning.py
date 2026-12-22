@@ -27,10 +27,17 @@ GLYPHS_FILE = REPO / "kawara2.glyphs"
 
 UPPER = set("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
 
+# letters with accents: built from components, kerned through their base letter
+ACCENTED = {
+    "Aacute": "Á", "Adieresis": "Ä", "Eacute": "É",
+    "Ucircumflex": "Û", "Ubreve": "Ŭ",
+}
+
 # character shown in the workbench for each glyph name (lowercase text is
 # set with the capitals: each one carries both codepoints)
 GLYPH_TO_CHAR = {
     **{c: c for c in sorted(UPPER)},
+    **ACCENTED,
     "zero": "0", "one": "1", "two": "2", "three": "3", "four": "4",
     "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9",
     "comma": ",", "period": ".", "quotesingle": "'", "hyphen": "-",
@@ -218,9 +225,10 @@ def apply_json(json_path):
 
 
 DIGITS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"]
-# every other glyph the workbench can show, minus space (reported separately)
+# every other glyph the workbench can show, minus the accented letters (same
+# kerning groups as their base) and space (reported separately)
 PUNCT = [g for g in GLYPH_TO_CHAR
-         if g not in UPPER and g not in DIGITS and g != "space"]
+         if g not in UPPER and g not in ACCENTED and g not in DIGITS and g != "space"]
 CANON = sorted(UPPER) + DIGITS + PUNCT
 
 
@@ -232,6 +240,7 @@ def _base(key):
 def gaps(out_path):
     """List glyph pairs that carry no kerning, for visual checking.
 
+    Accented letters are left out: they share the kerning of their base letter.
     `space` is reported separately — kerning against it is rarely meaningful.
     """
     _, kerning = read_kerning()

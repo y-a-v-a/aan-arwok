@@ -65,6 +65,8 @@ The strip at the bottom sets a sample text with the current kerning.
 **Save** writes the glyph's outline and width into `kawara2.glyphs` and rebuilds
 the OTF. Glyphs built from components are shown
 ghosted and edited through the glyph they refer to.
+Accented letters are built that way: `Á` is `A` plus `_acute`, a part that is not
+exported to the font.
 
 Without the server, **Save** downloads a `glyph-NAME.json`; apply it with:
 

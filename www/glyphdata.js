@@ -3,10 +3,13 @@ window.KAWARA_GLYPHS = {
  "familyName": "On Kawara",
  "glyphToChar": {
   "A": "A",
+  "Aacute": "\u00c1",
+  "Adieresis": "\u00c4",
   "B": "B",
   "C": "C",
   "D": "D",
   "E": "E",
+  "Eacute": "\u00c9",
   "F": "F",
   "G": "G",
   "H": "H",
@@ -23,6 +26,8 @@ window.KAWARA_GLYPHS = {
   "S": "S",
   "T": "T",
   "U": "U",
+  "Ubreve": "\u016c",
+  "Ucircumflex": "\u00db",
   "V": "V",
   "W": "W",
   "X": "X",
@@ -135,6 +140,66 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0041",
+   "width": 580
+  },
+  "Aacute": {
+   "components": [
+    {
+     "name": "A",
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "_acute",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      290.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Aacute",
+   "paths": [],
+   "unicode": "00C1",
+   "width": 580
+  },
+  "Adieresis": {
+   "components": [
+    {
+     "name": "A",
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "_dieresis",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      297.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Adieresis",
+   "paths": [],
+   "unicode": "00C4",
    "width": 580
   },
   "B": {
@@ -736,6 +801,36 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0045",
+   "width": 503
+  },
+  "Eacute": {
+   "components": [
+    {
+     "name": "E",
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "_acute",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      246.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Eacute",
+   "paths": [],
+   "unicode": "00C9",
    "width": 503
   },
   "F": {
@@ -2560,6 +2655,66 @@ window.KAWARA_GLYPHS = {
    "unicode": "0055",
    "width": 663
   },
+  "Ubreve": {
+   "components": [
+    {
+     "name": "U",
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "_breve",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      332.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Ubreve",
+   "paths": [],
+   "unicode": "016C",
+   "width": 663
+  },
+  "Ucircumflex": {
+   "components": [
+    {
+     "name": "U",
+     "transform": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "_circumflex",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      332.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Ucircumflex",
+   "paths": [],
+   "unicode": "00DB",
+   "width": 663
+  },
   "V": {
    "components": [],
    "name": "V",
@@ -2922,6 +3077,357 @@ window.KAWARA_GLYPHS = {
    ],
    "unicode": "005A",
    "width": 574
+  },
+  "_acute": {
+   "components": [],
+   "name": "_acute",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       -62,
+       762,
+       "LINE",
+       false
+      ],
+      [
+       34,
+       762,
+       "LINE",
+       false
+      ],
+      [
+       112,
+       900,
+       "LINE",
+       false
+      ],
+      [
+       -2,
+       900,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": null,
+   "width": 0
+  },
+  "_breve": {
+   "components": [],
+   "name": "_breve",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       -146,
+       900,
+       "LINE",
+       false
+      ],
+      [
+       -146,
+       812,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -92,
+       762,
+       "OFFCURVE",
+       false
+      ],
+      [
+       0,
+       762,
+       "CURVE",
+       false
+      ],
+      [
+       92,
+       762,
+       "OFFCURVE",
+       false
+      ],
+      [
+       146,
+       812,
+       "OFFCURVE",
+       false
+      ],
+      [
+       146,
+       900,
+       "CURVE",
+       false
+      ],
+      [
+       68,
+       900,
+       "LINE",
+       false
+      ],
+      [
+       68,
+       858,
+       "OFFCURVE",
+       false
+      ],
+      [
+       42,
+       836,
+       "OFFCURVE",
+       false
+      ],
+      [
+       0,
+       836,
+       "CURVE",
+       false
+      ],
+      [
+       -42,
+       836,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -68,
+       858,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -68,
+       900,
+       "CURVE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": null,
+   "width": 0
+  },
+  "_circumflex": {
+   "components": [],
+   "name": "_circumflex",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       -158,
+       762,
+       "LINE",
+       false
+      ],
+      [
+       -64,
+       762,
+       "LINE",
+       false
+      ],
+      [
+       0,
+       844,
+       "LINE",
+       false
+      ],
+      [
+       64,
+       762,
+       "LINE",
+       false
+      ],
+      [
+       158,
+       762,
+       "LINE",
+       false
+      ],
+      [
+       46,
+       900,
+       "LINE",
+       false
+      ],
+      [
+       -46,
+       900,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": null,
+   "width": 0
+  },
+  "_dieresis": {
+   "components": [],
+   "name": "_dieresis",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       -35,
+       789,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -63,
+       762,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -90,
+       762,
+       "CURVE",
+       true
+      ],
+      [
+       -122,
+       762,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -149,
+       789,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -149,
+       817,
+       "CURVE",
+       true
+      ],
+      [
+       -149,
+       848,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -122,
+       876,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -90,
+       876,
+       "CURVE",
+       true
+      ],
+      [
+       -63,
+       876,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -35,
+       848,
+       "OFFCURVE",
+       false
+      ],
+      [
+       -35,
+       817,
+       "CURVE",
+       true
+      ]
+     ]
+    },
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       149,
+       789,
+       "OFFCURVE",
+       false
+      ],
+      [
+       121,
+       762,
+       "OFFCURVE",
+       false
+      ],
+      [
+       94,
+       762,
+       "CURVE",
+       true
+      ],
+      [
+       62,
+       762,
+       "OFFCURVE",
+       false
+      ],
+      [
+       35,
+       789,
+       "OFFCURVE",
+       false
+      ],
+      [
+       35,
+       817,
+       "CURVE",
+       true
+      ],
+      [
+       35,
+       848,
+       "OFFCURVE",
+       false
+      ],
+      [
+       62,
+       876,
+       "OFFCURVE",
+       false
+      ],
+      [
+       94,
+       876,
+       "CURVE",
+       true
+      ],
+      [
+       121,
+       876,
+       "OFFCURVE",
+       false
+      ],
+      [
+       149,
+       848,
+       "OFFCURVE",
+       false
+      ],
+      [
+       149,
+       817,
+       "CURVE",
+       true
+      ]
+     ]
+    }
+   ],
+   "unicode": null,
+   "width": 0
   },
   "colon": {
    "components": [],
@@ -5576,6 +6082,14 @@ window.KAWARA_GLYPHS = {
    "left": "A",
    "right": "A"
   },
+  "Aacute": {
+   "left": "A",
+   "right": "A"
+  },
+  "Adieresis": {
+   "left": "A",
+   "right": "A"
+  },
   "B": {
    "left": "B",
    "right": "B"
@@ -5589,6 +6103,10 @@ window.KAWARA_GLYPHS = {
    "right": "D"
   },
   "E": {
+   "left": "E",
+   "right": "E"
+  },
+  "Eacute": {
    "left": "E",
    "right": "E"
   },
@@ -5656,6 +6174,14 @@ window.KAWARA_GLYPHS = {
    "left": "U",
    "right": "U"
   },
+  "Ubreve": {
+   "left": "U",
+   "right": "U"
+  },
+  "Ucircumflex": {
+   "left": "U",
+   "right": "U"
+  },
   "V": {
    "left": "V",
    "right": "V"
@@ -5710,6 +6236,11 @@ window.KAWARA_GLYPHS = {
   "X",
   "Y",
   "Z",
+  "Aacute",
+  "Adieresis",
+  "Eacute",
+  "Ucircumflex",
+  "Ubreve",
   "zero",
   "one",
   "two",
@@ -5732,6 +6263,10 @@ window.KAWARA_GLYPHS = {
   "semicolon",
   "exclam",
   "question",
+  "_acute",
+  "_dieresis",
+  "_circumflex",
+  "_breve",
   "space"
  ],
  "upm": 1000

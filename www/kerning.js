@@ -3,10 +3,13 @@ window.KAWARA = {
  "familyName": "On Kawara",
  "glyphToChar": {
   "A": "A",
+  "Aacute": "\u00c1",
+  "Adieresis": "\u00c4",
   "B": "B",
   "C": "C",
   "D": "D",
   "E": "E",
+  "Eacute": "\u00c9",
   "F": "F",
   "G": "G",
   "H": "H",
@@ -23,6 +26,8 @@ window.KAWARA = {
   "S": "S",
   "T": "T",
   "U": "U",
+  "Ubreve": "\u016c",
+  "Ucircumflex": "\u00db",
   "V": "V",
   "W": "W",
   "X": "X",
@@ -57,6 +62,14 @@ window.KAWARA = {
    "left": "A",
    "right": "A"
   },
+  "Aacute": {
+   "left": "A",
+   "right": "A"
+  },
+  "Adieresis": {
+   "left": "A",
+   "right": "A"
+  },
   "B": {
    "left": "B",
    "right": "B"
@@ -70,6 +83,10 @@ window.KAWARA = {
    "right": "D"
   },
   "E": {
+   "left": "E",
+   "right": "E"
+  },
+  "Eacute": {
    "left": "E",
    "right": "E"
   },
@@ -134,6 +151,14 @@ window.KAWARA = {
    "right": "T"
   },
   "U": {
+   "left": "U",
+   "right": "U"
+  },
+  "Ubreve": {
+   "left": "U",
+   "right": "U"
+  },
+  "Ucircumflex": {
    "left": "U",
    "right": "U"
   },
@@ -1867,10 +1892,13 @@ window.KAWARA = {
  "upm": 1000,
  "widths": {
   "A": 580,
+  "Aacute": 580,
+  "Adieresis": 580,
   "B": 535,
   "C": 610,
   "D": 658,
   "E": 503,
+  "Eacute": 503,
   "F": 457,
   "G": 661,
   "H": 578,
@@ -1887,11 +1915,17 @@ window.KAWARA = {
   "S": 502,
   "T": 534,
   "U": 663,
+  "Ubreve": 663,
+  "Ucircumflex": 663,
   "V": 677,
   "W": 904,
   "X": 575,
   "Y": 653,
   "Z": 574,
+  "_acute": 0,
+  "_breve": 0,
+  "_circumflex": 0,
+  "_dieresis": 0,
   "colon": 263,
   "comma": 229,
   "eight": 553,
