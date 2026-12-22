@@ -493,6 +493,7 @@
     svg.innerHTML = "";
     const kern = window.KAWARA ? window.KAWARA.kerning : {};
     let x = 0, prev = null;
+    let top = 740, bottom = -240;   // grows for accents and edited outlines beyond this
     const frag = document.createDocumentFragment();
     for (const ch of $("#previewtext").value) {
       const name = charToGlyph[ch];
@@ -501,7 +502,9 @@
         const [l, r] = KG.find(kern, DATA.groups, prev, name);
         x += (kern[l] || {})[r] || 0;
       }
-      const d = resolvedPaths(name).map(pathD).join(" ");
+      const paths = resolvedPaths(name);
+      for (const [, y] of paths.flat()) { top = Math.max(top, y); bottom = Math.min(bottom, y); }
+      const d = paths.map(pathD).join(" ");
       if (d) {
         const p = document.createElementNS(SVGNS, "path");
         p.setAttribute("d", d);
@@ -511,7 +514,7 @@
       x += DATA.glyphs[name].width;
       prev = name;
     }
-    svg.setAttribute("viewBox", `-40 -780 ${Math.max(x + 80, 400)} 1060`);
+    svg.setAttribute("viewBox", `-40 ${-top - 40} ${Math.max(x + 80, 400)} ${top - bottom + 80}`);
     svg.appendChild(frag);
   }
   $("#previewtext").addEventListener("input", () => {
