@@ -61,38 +61,947 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       274,
+       232,
        699,
        "LINE",
        false
       ],
       [
-       404,
+       362,
        699,
        "LINE",
        false
       ],
       [
-       590,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       479,
+       548,
        0,
        "LINE",
        false
       ],
       [
        437,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       395,
        158,
        "LINE",
        false
       ],
       [
-       215,
+       173,
        158,
+       "LINE",
+       false
+      ],
+      [
+       133,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       18,
+       0,
+       "LINE",
+       false
+      ]
+     ]
+    },
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       367,
+       276,
+       "LINE",
+       false
+      ],
+      [
+       294,
+       556,
+       "LINE",
+       false
+      ],
+      [
+       211,
+       276,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0041",
+   "width": 580
+  },
+  "B": {
+   "components": [],
+   "name": "B",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       63,
+       701,
+       "LINE",
+       false
+      ],
+      [
+       63,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       332,
+       0,
+       "LINE",
+       true
+      ],
+      [
+       423,
+       0,
+       "OFFCURVE",
+       false
+      ],
+      [
+       492,
+       76,
+       "OFFCURVE",
+       false
+      ],
+      [
+       492,
+       206,
+       "CURVE",
+       true
+      ],
+      [
+       492,
+       336,
+       "OFFCURVE",
+       false
+      ],
+      [
+       407,
+       379,
+       "OFFCURVE",
+       false
+      ],
+      [
+       407,
+       379,
+       "CURVE",
+       true
+      ],
+      [
+       407,
+       379,
+       "OFFCURVE",
+       false
+      ],
+      [
+       468,
+       437,
+       "OFFCURVE",
+       false
+      ],
+      [
+       468,
+       523,
+       "CURVE",
+       true
+      ],
+      [
+       468,
+       588,
+       "OFFCURVE",
+       false
+      ],
+      [
+       425,
+       701,
+       "OFFCURVE",
+       false
+      ],
+      [
+       334,
+       701,
+       "CURVE",
+       true
+      ]
+     ]
+    },
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       345,
+       317,
+       "OFFCURVE",
+       false
+      ],
+      [
+       380,
+       266,
+       "OFFCURVE",
+       false
+      ],
+      [
+       380,
+       203,
+       "CURVE",
+       true
+      ],
+      [
+       380,
+       140,
+       "OFFCURVE",
+       false
+      ],
+      [
+       335,
+       98,
+       "OFFCURVE",
+       false
+      ],
+      [
+       305,
+       98,
+       "CURVE",
+       true
+      ],
+      [
+       165,
+       98,
+       "LINE",
+       false
+      ],
+      [
+       165,
+       317,
+       "LINE",
+       false
+      ],
+      [
+       302,
+       317,
+       "LINE",
+       true
+      ]
+     ]
+    },
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       336,
+       602,
+       "OFFCURVE",
+       false
+      ],
+      [
+       360,
+       549,
+       "OFFCURVE",
+       false
+      ],
+      [
+       360,
+       504,
+       "CURVE",
+       true
+      ],
+      [
+       360,
+       461,
+       "OFFCURVE",
+       false
+      ],
+      [
+       339,
+       412,
+       "OFFCURVE",
+       false
+      ],
+      [
+       296,
+       412,
+       "CURVE",
+       true
+      ],
+      [
+       165,
+       412,
+       "LINE",
+       false
+      ],
+      [
+       165,
+       602,
+       "LINE",
+       false
+      ],
+      [
+       296,
+       602,
+       "LINE",
+       true
+      ]
+     ]
+    }
+   ],
+   "unicode": "0042",
+   "width": 535
+  },
+  "C": {
+   "components": [],
+   "name": "C",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       460,
+       501,
+       "LINE",
+       true
+      ],
+      [
+       460,
+       501,
+       "OFFCURVE",
+       false
+      ],
+      [
+       431,
+       601,
+       "OFFCURVE",
+       false
+      ],
+      [
+       334,
+       601,
+       "CURVE",
+       true
+      ],
+      [
+       237,
+       601,
+       "OFFCURVE",
+       false
+      ],
+      [
+       156,
+       511,
+       "OFFCURVE",
+       false
+      ],
+      [
+       156,
+       351,
+       "CURVE",
+       true
+      ],
+      [
+       156,
+       268,
+       "OFFCURVE",
+       false
+      ],
+      [
+       184,
+       107,
+       "OFFCURVE",
+       false
+      ],
+      [
+       322,
+       107,
+       "CURVE",
+       true
+      ],
+      [
+       436,
+       107,
+       "OFFCURVE",
+       false
+      ],
+      [
+       455,
+       196,
+       "OFFCURVE",
+       false
+      ],
+      [
+       453,
+       196,
+       "CURVE",
+       false
+      ],
+      [
+       565,
+       196,
+       "LINE",
+       false
+      ],
+      [
+       565,
+       196,
+       "OFFCURVE",
+       false
+      ],
+      [
+       543,
+       -3,
+       "OFFCURVE",
+       false
+      ],
+      [
+       315,
+       -3,
+       "CURVE",
+       true
+      ],
+      [
+       87,
+       -3,
+       "OFFCURVE",
+       false
+      ],
+      [
+       49,
+       243,
+       "OFFCURVE",
+       false
+      ],
+      [
+       49,
+       342,
+       "CURVE",
+       true
+      ],
+      [
+       49,
+       431,
+       "OFFCURVE",
+       false
+      ],
+      [
+       71,
+       703,
+       "OFFCURVE",
+       false
+      ],
+      [
+       332,
+       703,
+       "CURVE",
+       true
+      ],
+      [
+       557,
+       703,
+       "OFFCURVE",
+       false
+      ],
+      [
+       565,
+       501,
+       "OFFCURVE",
+       false
+      ],
+      [
+       565,
+       501,
+       "CURVE",
+       true
+      ]
+     ]
+    }
+   ],
+   "unicode": "0043",
+   "width": 610
+  },
+  "D": {
+   "components": [],
+   "name": "D",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       67,
+       699,
+       "LINE",
+       false
+      ],
+      [
+       67,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       353,
+       0,
+       "LINE",
+       true
+      ],
+      [
+       423,
+       0,
+       "OFFCURVE",
+       false
+      ],
+      [
+       613,
+       30,
+       "OFFCURVE",
+       false
+      ],
+      [
+       613,
+       340,
+       "CURVE",
+       true
+      ],
+      [
+       613,
+       660,
+       "OFFCURVE",
+       false
+      ],
+      [
+       403,
+       699,
+       "OFFCURVE",
+       false
+      ],
+      [
+       334,
+       699,
+       "CURVE",
+       true
+      ]
+     ]
+    },
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       409,
+       596,
+       "OFFCURVE",
+       false
+      ],
+      [
+       492,
+       544,
+       "OFFCURVE",
+       false
+      ],
+      [
+       492,
+       338,
+       "CURVE",
+       true
+      ],
+      [
+       492,
+       140,
+       "OFFCURVE",
+       false
+      ],
+      [
+       402,
+       103,
+       "OFFCURVE",
+       false
+      ],
+      [
+       351,
+       103,
+       "CURVE",
+       true
+      ],
+      [
+       186,
+       103,
+       "LINE",
+       false
+      ],
+      [
+       186,
+       596,
+       "LINE",
+       false
+      ],
+      [
+       351,
+       596,
+       "LINE",
+       true
+      ]
+     ]
+    }
+   ],
+   "unicode": "0044",
+   "width": 658
+  },
+  "E": {
+   "components": [],
+   "name": "E",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       71,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       453,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       453,
+       104,
+       "LINE",
+       false
+      ],
+      [
+       175,
+       104,
+       "LINE",
+       false
+      ],
+      [
+       175,
+       314,
+       "LINE",
+       false
+      ],
+      [
+       385,
+       314,
+       "LINE",
+       false
+      ],
+      [
+       385,
+       418,
+       "LINE",
+       false
+      ],
+      [
+       175,
+       418,
+       "LINE",
+       false
+      ],
+      [
+       175,
+       597,
+       "LINE",
+       false
+      ],
+      [
+       432,
+       597,
+       "LINE",
+       false
+      ],
+      [
+       432,
+       701,
+       "LINE",
+       false
+      ],
+      [
+       71,
+       701,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0045",
+   "width": 503
+  },
+  "F": {
+   "components": [],
+   "name": "F",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       65,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       169,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       169,
+       314,
+       "LINE",
+       false
+      ],
+      [
+       374,
+       314,
+       "LINE",
+       false
+      ],
+      [
+       374,
+       418,
+       "LINE",
+       false
+      ],
+      [
+       169,
+       418,
+       "LINE",
+       false
+      ],
+      [
+       169,
+       596,
+       "LINE",
+       false
+      ],
+      [
+       422,
+       596,
+       "LINE",
+       false
+      ],
+      [
+       422,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       65,
+       700,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0046",
+   "width": 457
+  },
+  "G": {
+   "components": [],
+   "name": "G",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       597,
+       545,
+       "OFFCURVE",
+       false
+      ],
+      [
+       513,
+       710,
+       "OFFCURVE",
+       false
+      ],
+      [
+       341,
+       710,
+       "CURVE",
+       true
+      ],
+      [
+       169,
+       710,
+       "OFFCURVE",
+       false
+      ],
+      [
+       45,
+       562,
+       "OFFCURVE",
+       false
+      ],
+      [
+       45,
+       352,
+       "CURVE",
+       true
+      ],
+      [
+       45,
+       170,
+       "OFFCURVE",
+       false
+      ],
+      [
+       135,
+       -10,
+       "OFFCURVE",
+       false
+      ],
+      [
+       328,
+       -10,
+       "CURVE",
+       true
+      ],
+      [
+       520,
+       -10,
+       "OFFCURVE",
+       false
+      ],
+      [
+       610,
+       97,
+       "OFFCURVE",
+       false
+      ],
+      [
+       610,
+       378,
+       "CURVE",
+       false
+      ],
+      [
+       343,
+       378,
+       "LINE",
+       false
+      ],
+      [
+       343,
+       270,
+       "LINE",
+       false
+      ],
+      [
+       488,
+       270,
+       "LINE",
+       false
+      ],
+      [
+       488,
+       270,
+       "OFFCURVE",
+       false
+      ],
+      [
+       491,
+       96,
+       "OFFCURVE",
+       false
+      ],
+      [
+       328,
+       96,
+       "CURVE",
+       true
+      ],
+      [
+       179,
+       96,
+       "OFFCURVE",
+       false
+      ],
+      [
+       161,
+       252,
+       "OFFCURVE",
+       false
+      ],
+      [
+       161,
+       352,
+       "CURVE",
+       true
+      ],
+      [
+       161,
+       487,
+       "OFFCURVE",
+       false
+      ],
+      [
+       201,
+       599,
+       "OFFCURVE",
+       false
+      ],
+      [
+       341,
+       599,
+       "CURVE",
+       true
+      ],
+      [
+       446,
+       599,
+       "OFFCURVE",
+       false
+      ],
+      [
+       502,
+       491,
+       "OFFCURVE",
+       false
+      ],
+      [
+       502,
+       491,
+       "CURVE",
+       false
+      ],
+      [
+       597,
+       545,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0047",
+   "width": 661
+  },
+  "H": {
+   "components": [],
+   "name": "H",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       65,
+       0,
        "LINE",
        false
       ],
@@ -103,946 +1012,37 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       60,
-       0,
-       "LINE",
-       false
-      ]
-     ]
-    },
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       409,
-       276,
-       "LINE",
-       false
-      ],
-      [
-       336,
-       556,
-       "LINE",
-       false
-      ],
-      [
-       253,
-       276,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0041",
-   "width": 650
-  },
-  "B": {
-   "components": [],
-   "name": "B",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       60,
-       701,
-       "LINE",
-       false
-      ],
-      [
-       60,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       329,
-       0,
-       "LINE",
-       true
-      ],
-      [
-       420,
-       0,
-       "OFFCURVE",
-       false
-      ],
-      [
-       489,
-       76,
-       "OFFCURVE",
-       false
-      ],
-      [
-       489,
-       206,
-       "CURVE",
-       true
-      ],
-      [
-       489,
-       336,
-       "OFFCURVE",
-       false
-      ],
-      [
-       404,
-       379,
-       "OFFCURVE",
-       false
-      ],
-      [
-       404,
-       379,
-       "CURVE",
-       true
-      ],
-      [
-       404,
-       379,
-       "OFFCURVE",
-       false
-      ],
-      [
-       465,
-       437,
-       "OFFCURVE",
-       false
-      ],
-      [
-       465,
-       523,
-       "CURVE",
-       true
-      ],
-      [
-       465,
-       588,
-       "OFFCURVE",
-       false
-      ],
-      [
-       422,
-       701,
-       "OFFCURVE",
-       false
-      ],
-      [
-       331,
-       701,
-       "CURVE",
-       true
-      ]
-     ]
-    },
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       342,
-       317,
-       "OFFCURVE",
-       false
-      ],
-      [
-       377,
-       266,
-       "OFFCURVE",
-       false
-      ],
-      [
-       377,
-       203,
-       "CURVE",
-       true
-      ],
-      [
-       377,
-       140,
-       "OFFCURVE",
-       false
-      ],
-      [
-       332,
-       98,
-       "OFFCURVE",
-       false
-      ],
-      [
-       302,
-       98,
-       "CURVE",
-       true
-      ],
-      [
-       162,
-       98,
-       "LINE",
-       false
-      ],
-      [
-       162,
-       317,
-       "LINE",
-       false
-      ],
-      [
-       299,
-       317,
-       "LINE",
-       true
-      ]
-     ]
-    },
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       333,
-       602,
-       "OFFCURVE",
-       false
-      ],
-      [
-       357,
-       549,
-       "OFFCURVE",
-       false
-      ],
-      [
-       357,
-       504,
-       "CURVE",
-       true
-      ],
-      [
-       357,
-       461,
-       "OFFCURVE",
-       false
-      ],
-      [
-       336,
-       412,
-       "OFFCURVE",
-       false
-      ],
-      [
-       293,
-       412,
-       "CURVE",
-       true
-      ],
-      [
-       162,
-       412,
-       "LINE",
-       false
-      ],
-      [
-       162,
-       602,
-       "LINE",
-       false
-      ],
-      [
-       293,
-       602,
-       "LINE",
-       true
-      ]
-     ]
-    }
-   ],
-   "unicode": "0042",
-   "width": 549
-  },
-  "C": {
-   "components": [],
-   "name": "C",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       471,
-       501,
-       "LINE",
-       true
-      ],
-      [
-       471,
-       501,
-       "OFFCURVE",
-       false
-      ],
-      [
-       442,
-       601,
-       "OFFCURVE",
-       false
-      ],
-      [
-       345,
-       601,
-       "CURVE",
-       true
-      ],
-      [
-       248,
-       601,
-       "OFFCURVE",
-       false
-      ],
-      [
-       167,
-       511,
-       "OFFCURVE",
-       false
-      ],
-      [
-       167,
-       351,
-       "CURVE",
-       true
-      ],
-      [
-       167,
-       268,
-       "OFFCURVE",
-       false
-      ],
-      [
-       195,
-       107,
-       "OFFCURVE",
-       false
-      ],
-      [
-       333,
-       107,
-       "CURVE",
-       true
-      ],
-      [
-       447,
-       107,
-       "OFFCURVE",
-       false
-      ],
-      [
-       466,
-       196,
-       "OFFCURVE",
-       false
-      ],
-      [
-       464,
-       196,
-       "CURVE",
-       false
-      ],
-      [
-       576,
-       196,
-       "LINE",
-       false
-      ],
-      [
-       576,
-       196,
-       "OFFCURVE",
-       false
-      ],
-      [
-       554,
-       -3,
-       "OFFCURVE",
-       false
-      ],
-      [
-       326,
-       -3,
-       "CURVE",
-       true
-      ],
-      [
-       98,
-       -3,
-       "OFFCURVE",
-       false
-      ],
-      [
-       60,
-       243,
-       "OFFCURVE",
-       false
-      ],
-      [
-       60,
-       342,
-       "CURVE",
-       true
-      ],
-      [
-       60,
-       431,
-       "OFFCURVE",
-       false
-      ],
-      [
-       82,
-       703,
-       "OFFCURVE",
-       false
-      ],
-      [
-       343,
-       703,
-       "CURVE",
-       true
-      ],
-      [
-       568,
-       703,
-       "OFFCURVE",
-       false
-      ],
-      [
-       576,
-       501,
-       "OFFCURVE",
-       false
-      ],
-      [
-       576,
-       501,
-       "CURVE",
-       true
-      ]
-     ]
-    }
-   ],
-   "unicode": "0043",
-   "width": 648
-  },
-  "D": {
-   "components": [],
-   "name": "D",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       60,
-       699,
-       "LINE",
-       false
-      ],
-      [
-       60,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       346,
-       0,
-       "LINE",
-       true
-      ],
-      [
-       416,
-       0,
-       "OFFCURVE",
-       false
-      ],
-      [
-       606,
-       30,
-       "OFFCURVE",
-       false
-      ],
-      [
-       606,
-       340,
-       "CURVE",
-       true
-      ],
-      [
-       606,
-       660,
-       "OFFCURVE",
-       false
-      ],
-      [
-       396,
-       699,
-       "OFFCURVE",
-       false
-      ],
-      [
-       327,
-       699,
-       "CURVE",
-       true
-      ]
-     ]
-    },
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       402,
-       596,
-       "OFFCURVE",
-       false
-      ],
-      [
-       485,
-       544,
-       "OFFCURVE",
-       false
-      ],
-      [
-       485,
-       338,
-       "CURVE",
-       true
-      ],
-      [
-       485,
-       140,
-       "OFFCURVE",
-       false
-      ],
-      [
-       395,
-       103,
-       "OFFCURVE",
-       false
-      ],
-      [
-       344,
-       103,
-       "CURVE",
-       true
-      ],
-      [
-       179,
-       103,
-       "LINE",
-       false
-      ],
-      [
-       179,
-       596,
-       "LINE",
-       false
-      ],
-      [
-       344,
-       596,
-       "LINE",
-       true
-      ]
-     ]
-    }
-   ],
-   "unicode": "0044",
-   "width": 666
-  },
-  "E": {
-   "components": [],
-   "name": "E",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       60,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       442,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       442,
-       104,
-       "LINE",
-       false
-      ],
-      [
-       164,
-       104,
-       "LINE",
-       false
-      ],
-      [
-       164,
-       314,
-       "LINE",
-       false
-      ],
-      [
-       374,
-       314,
-       "LINE",
-       false
-      ],
-      [
-       374,
-       418,
-       "LINE",
-       false
-      ],
-      [
-       164,
-       418,
-       "LINE",
-       false
-      ],
-      [
-       164,
-       597,
-       "LINE",
-       false
-      ],
-      [
-       421,
-       597,
-       "LINE",
-       false
-      ],
-      [
-       421,
-       701,
-       "LINE",
-       false
-      ],
-      [
-       60,
-       701,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0045",
-   "width": 502
-  },
-  "F": {
-   "components": [],
-   "name": "F",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       60,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       164,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       164,
-       314,
-       "LINE",
-       false
-      ],
-      [
-       369,
-       314,
-       "LINE",
-       false
-      ],
-      [
-       369,
-       418,
-       "LINE",
-       false
-      ],
-      [
-       164,
-       418,
-       "LINE",
-       false
-      ],
-      [
-       164,
-       596,
-       "LINE",
-       false
-      ],
-      [
-       417,
-       596,
-       "LINE",
-       false
-      ],
-      [
-       417,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       60,
-       700,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0046",
-   "width": 477
-  },
-  "G": {
-   "components": [],
-   "name": "G",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       612,
-       545,
-       "OFFCURVE",
-       false
-      ],
-      [
-       528,
-       710,
-       "OFFCURVE",
-       false
-      ],
-      [
-       356,
-       710,
-       "CURVE",
-       true
-      ],
-      [
-       184,
-       710,
-       "OFFCURVE",
-       false
-      ],
-      [
-       60,
-       562,
-       "OFFCURVE",
-       false
-      ],
-      [
-       60,
-       352,
-       "CURVE",
-       true
-      ],
-      [
-       60,
-       170,
-       "OFFCURVE",
-       false
-      ],
-      [
-       150,
-       -10,
-       "OFFCURVE",
-       false
-      ],
-      [
-       343,
-       -10,
-       "CURVE",
-       true
-      ],
-      [
-       535,
-       -10,
-       "OFFCURVE",
-       false
-      ],
-      [
-       625,
-       97,
-       "OFFCURVE",
-       false
-      ],
-      [
-       625,
-       378,
-       "CURVE",
-       false
-      ],
-      [
-       358,
-       378,
-       "LINE",
-       false
-      ],
-      [
-       358,
-       270,
-       "LINE",
-       false
-      ],
-      [
-       503,
-       270,
-       "LINE",
-       false
-      ],
-      [
-       503,
-       270,
-       "OFFCURVE",
-       false
-      ],
-      [
-       506,
-       96,
-       "OFFCURVE",
-       false
-      ],
-      [
-       343,
-       96,
-       "CURVE",
-       true
-      ],
-      [
-       194,
-       96,
-       "OFFCURVE",
-       false
-      ],
-      [
-       176,
-       252,
-       "OFFCURVE",
-       false
-      ],
-      [
-       176,
-       352,
-       "CURVE",
-       true
-      ],
-      [
-       176,
-       487,
-       "OFFCURVE",
-       false
-      ],
-      [
-       216,
-       599,
-       "OFFCURVE",
-       false
-      ],
-      [
-       356,
-       599,
-       "CURVE",
-       true
-      ],
-      [
-       461,
-       599,
-       "OFFCURVE",
-       false
-      ],
-      [
-       517,
-       491,
-       "OFFCURVE",
-       false
-      ],
-      [
-       517,
-       491,
-       "CURVE",
-       false
-      ],
-      [
-       612,
-       545,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0047",
-   "width": 685
-  },
-  "H": {
-   "components": [],
-   "name": "H",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       60,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       170,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       170,
+       175,
        298,
        "LINE",
        false
       ],
       [
-       398,
+       403,
        298,
        "LINE",
        false
       ],
       [
-       398,
+       403,
        408,
        "LINE",
        false
       ],
       [
-       170,
+       175,
        408,
        "LINE",
        false
       ],
       [
-       170,
+       175,
        700,
        "LINE",
        false
       ],
       [
-       60,
+       65,
        700,
        "LINE",
        false
@@ -1053,25 +1053,25 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       398,
+       403,
        0,
        "LINE",
        false
       ],
       [
-       508,
+       513,
        0,
        "LINE",
        false
       ],
       [
-       508,
+       513,
        700,
        "LINE",
        false
       ],
       [
-       398,
+       403,
        700,
        "LINE",
        false
@@ -1080,7 +1080,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0048",
-   "width": 568
+   "width": 578
   },
   "I": {
    "components": [],
@@ -1090,25 +1090,25 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       70,
+       75,
        0,
        "LINE",
        false
       ],
       [
-       177,
+       182,
        0,
        "LINE",
        false
       ],
       [
-       177,
+       182,
        700,
        "LINE",
        false
       ],
       [
-       70,
+       75,
        700,
        "LINE",
        false
@@ -1117,7 +1117,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0049",
-   "width": 247
+   "width": 257
   },
   "J": {
    "components": [],
@@ -1127,97 +1127,97 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       395,
+       370,
        700,
        "LINE",
        false
       ],
       [
-       395,
+       370,
        143,
        "LINE",
        true
       ],
       [
-       395,
+       370,
        68,
        "OFFCURVE",
        false
       ],
       [
-       322,
+       297,
        -5,
        "OFFCURVE",
        false
       ],
       [
-       198,
+       173,
        -5,
        "CURVE",
        true
       ],
       [
-       126,
+       101,
        -5,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       35,
        24,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       35,
        24,
        "CURVE",
        false
       ],
       [
-       60,
+       35,
        130,
        "LINE",
        false
       ],
       [
-       60,
+       35,
        130,
        "OFFCURVE",
        false
       ],
       [
-       134,
+       109,
        99,
        "OFFCURVE",
        false
       ],
       [
-       197,
+       172,
        99,
        "CURVE",
        true
       ],
       [
-       257,
+       232,
        99,
        "OFFCURVE",
        false
       ],
       [
-       291,
+       266,
        133,
        "OFFCURVE",
        false
       ],
       [
-       291,
+       266,
        164,
        "CURVE",
        true
       ],
       [
-       291,
+       266,
        700,
        "LINE",
        false
@@ -1226,7 +1226,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "004A",
-   "width": 455
+   "width": 432
   },
   "K": {
    "components": [],
@@ -1236,73 +1236,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       50,
+       59,
        0,
        "LINE",
        false
       ],
       [
-       166,
+       175,
        0,
        "LINE",
        false
       ],
       [
-       166,
+       175,
        166,
        "LINE",
        false
       ],
       [
-       269,
+       278,
        300,
        "LINE",
        false
       ],
       [
-       475,
+       484,
        0,
        "LINE",
        false
       ],
       [
-       611,
+       620,
        0,
        "LINE",
        false
       ],
       [
-       345,
+       354,
        393,
        "LINE",
        false
       ],
       [
-       574,
+       583,
        700,
        "LINE",
        false
       ],
       [
-       442,
+       451,
        700,
        "LINE",
        false
       ],
       [
-       166,
+       175,
        336,
        "LINE",
        false
       ],
       [
-       166,
+       175,
        700,
        "LINE",
        false
       ],
       [
-       50,
+       59,
        700,
        "LINE",
        false
@@ -1311,7 +1311,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "004B",
-   "width": 661
+   "width": 635
   },
   "L": {
    "components": [],
@@ -1321,37 +1321,37 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       60,
+       65,
        0,
        "LINE",
        false
       ],
       [
-       435,
+       440,
        0,
        "LINE",
        false
       ],
       [
-       435,
+       440,
        104,
        "LINE",
        false
       ],
       [
-       164,
+       169,
        104,
        "LINE",
        false
       ],
       [
-       164,
+       169,
        700,
        "LINE",
        false
       ],
       [
-       60,
+       65,
        700,
        "LINE",
        false
@@ -1360,7 +1360,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "004C",
-   "width": 495
+   "width": 479
   },
   "M": {
    "components": [],
@@ -1370,79 +1370,79 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       164,
+       169,
        0,
        "LINE",
        false
       ],
       [
-       164,
+       169,
        423,
        "LINE",
        false
       ],
       [
-       314,
+       319,
        0,
        "LINE",
        false
       ],
       [
-       379,
+       384,
        0,
        "LINE",
        false
       ],
       [
-       522,
+       527,
        423,
        "LINE",
        false
       ],
       [
-       522,
+       527,
        0,
        "LINE",
        false
       ],
       [
-       626,
+       631,
        0,
        "LINE",
        false
       ],
       [
-       626,
+       631,
        700,
        "LINE",
        false
       ],
       [
-       507,
+       512,
        700,
        "LINE",
        false
       ],
       [
-       345,
+       350,
        222,
        "LINE",
        false
       ],
       [
-       177,
+       182,
        700,
        "LINE",
        false
       ],
       [
-       60,
+       65,
        700,
        "LINE",
        false
       ],
       [
-       60,
+       65,
        0,
        "LINE",
        false
@@ -1451,7 +1451,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "004D",
-   "width": 686
+   "width": 696
   },
   "N": {
    "components": [],
@@ -1461,61 +1461,61 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       60,
+       65,
        0,
        "LINE",
        false
       ],
       [
-       60,
+       65,
        700,
        "LINE",
        false
       ],
       [
+       184,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       462,
        179,
+       "LINE",
+       false
+      ],
+      [
+       462,
        700,
        "LINE",
        false
       ],
       [
-       457,
-       179,
-       "LINE",
-       false
-      ],
-      [
-       457,
+       566,
        700,
        "LINE",
        false
       ],
       [
-       561,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       561,
+       566,
        0,
        "LINE",
        false
       ],
       [
-       437,
+       442,
        0,
        "LINE",
        false
       ],
       [
-       164,
+       169,
        491,
        "LINE",
        false
       ],
       [
-       164,
+       169,
        0,
        "LINE",
        false
@@ -1524,7 +1524,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "004E",
-   "width": 621
+   "width": 626
   },
   "O": {
    "components": [],
@@ -1534,73 +1534,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       213,
+       200,
        707,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       47,
        620,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       47,
        351,
        "CURVE",
        true
       ],
       [
-       60,
+       47,
        85,
        "OFFCURVE",
        false
       ],
       [
-       216,
+       203,
        -5,
        "OFFCURVE",
        false
       ],
       [
-       332,
+       319,
        -5,
        "CURVE",
        true
       ],
       [
-       453,
+       440,
        -5,
        "OFFCURVE",
        false
       ],
       [
-       606,
+       593,
        58,
        "OFFCURVE",
        false
       ],
       [
-       606,
+       593,
        351,
        "CURVE",
        true
       ],
       [
-       606,
+       593,
        644,
        "OFFCURVE",
        false
       ],
       [
-       435,
+       422,
        707,
        "OFFCURVE",
        false
       ],
       [
-       332,
+       319,
        707,
        "CURVE",
        true
@@ -1611,73 +1611,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       403,
+       390,
        601,
        "OFFCURVE",
        false
       ],
       [
-       496,
+       483,
        533,
        "OFFCURVE",
        false
       ],
       [
-       496,
+       483,
        353,
        "CURVE",
        true
       ],
       [
-       496,
+       483,
        168,
        "OFFCURVE",
        false
       ],
       [
-       406,
+       393,
        102,
        "OFFCURVE",
        false
       ],
       [
-       332,
+       319,
        102,
        "CURVE",
        true
       ],
       [
-       260,
+       247,
        102,
        "OFFCURVE",
        false
       ],
       [
-       170,
+       157,
        168,
        "OFFCURVE",
        false
       ],
       [
-       170,
+       157,
        353,
        "CURVE",
        true
       ],
       [
-       170,
+       157,
        533,
        "OFFCURVE",
        false
       ],
       [
-       256,
+       243,
        601,
        "OFFCURVE",
        false
       ],
       [
-       332,
+       319,
        601,
        "CURVE",
        true
@@ -1686,7 +1686,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "004F",
-   "width": 666
+   "width": 641
   },
   "P": {
    "components": [],
@@ -1696,67 +1696,67 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       60,
+       61,
        0,
        "LINE",
        false
       ],
       [
-       164,
+       165,
        0,
        "LINE",
        false
       ],
       [
-       164,
+       165,
        285,
        "LINE",
        false
       ],
       [
-       258,
+       259,
        287,
        "LINE",
        false
       ],
       [
-       278,
+       279,
        287,
        "OFFCURVE",
        false
       ],
       [
-       464,
+       465,
        279,
        "OFFCURVE",
        false
       ],
       [
-       464,
+       465,
        483,
        "CURVE",
        false
       ],
       [
-       464,
+       465,
        698,
        "OFFCURVE",
        false
       ],
       [
-       287,
+       288,
        700,
        "OFFCURVE",
        false
       ],
       [
-       241,
+       242,
        700,
        "CURVE",
        true
       ],
       [
-       60,
+       61,
        700,
        "LINE",
        false
@@ -1767,55 +1767,55 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       164,
+       165,
        598,
        "LINE",
        false
       ],
       [
-       247,
+       248,
        598,
        "LINE",
        false
       ],
       [
-       285,
+       286,
        598,
        "OFFCURVE",
        false
       ],
       [
-       371,
+       372,
        604,
        "OFFCURVE",
        false
       ],
       [
-       371,
+       372,
        488,
        "CURVE",
        false
       ],
       [
-       371,
+       372,
        396,
        "OFFCURVE",
        false
       ],
       [
-       281,
+       282,
        387,
        "OFFCURVE",
        false
       ],
       [
-       259,
+       260,
        387,
        "CURVE",
        true
       ],
       [
-       164,
+       165,
        387,
        "LINE",
        false
@@ -1824,7 +1824,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0050",
-   "width": 524
+   "width": 497
   },
   "Q": {
    "components": [],
@@ -1834,73 +1834,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       213,
+       198,
        707,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       45,
        620,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       45,
        351,
        "CURVE",
        true
       ],
       [
-       60,
+       45,
        85,
        "OFFCURVE",
        false
       ],
       [
-       216,
+       201,
        -5,
        "OFFCURVE",
        false
       ],
       [
-       332,
+       317,
        -5,
        "CURVE",
        true
       ],
       [
-       453,
+       438,
        -5,
        "OFFCURVE",
        false
       ],
       [
-       606,
+       591,
        58,
        "OFFCURVE",
        false
       ],
       [
-       606,
+       591,
        351,
        "CURVE",
        true
       ],
       [
-       606,
+       591,
        644,
        "OFFCURVE",
        false
       ],
       [
-       435,
+       420,
        707,
        "OFFCURVE",
        false
       ],
       [
-       332,
+       317,
        707,
        "CURVE",
        true
@@ -1911,73 +1911,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       403,
+       388,
        601,
        "OFFCURVE",
        false
       ],
       [
-       496,
+       481,
        533,
        "OFFCURVE",
        false
       ],
       [
-       496,
+       481,
        353,
        "CURVE",
        true
       ],
       [
-       496,
+       481,
        168,
        "OFFCURVE",
        false
       ],
       [
-       406,
+       391,
        102,
        "OFFCURVE",
        false
       ],
       [
-       332,
+       317,
        102,
        "CURVE",
        true
       ],
       [
-       260,
+       245,
        102,
        "OFFCURVE",
        false
       ],
       [
-       170,
+       155,
        168,
        "OFFCURVE",
        false
       ],
       [
-       170,
+       155,
        353,
        "CURVE",
        true
       ],
       [
-       170,
+       155,
        533,
        "OFFCURVE",
        false
       ],
       [
-       256,
+       241,
        601,
        "OFFCURVE",
        false
       ],
       [
-       332,
+       317,
        601,
        "CURVE",
        true
@@ -1988,25 +1988,25 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       478,
+       463,
        -5,
        "LINE",
        false
       ],
       [
-       594,
+       579,
        -5,
        "LINE",
        false
       ],
       [
-       437,
+       422,
        228,
        "LINE",
        false
       ],
       [
-       322,
+       307,
        228,
        "LINE",
        false
@@ -2015,7 +2015,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0051",
-   "width": 666
+   "width": 646
   },
   "R": {
    "components": [],
@@ -2025,85 +2025,85 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       60,
+       61,
        0,
        "LINE",
        false
       ],
       [
-       60,
+       61,
        708,
        "LINE",
        false
       ],
       [
-       274,
+       275,
        708,
        "LINE",
        false
       ],
       [
-       365,
+       366,
        708,
        "OFFCURVE",
        false
       ],
       [
-       526,
+       527,
        681,
        "OFFCURVE",
        false
       ],
       [
-       526,
+       527,
        479,
        "CURVE",
        false
       ],
       [
-       526,
+       527,
        349,
        "OFFCURVE",
        false
       ],
       [
-       469,
+       470,
        326,
        "OFFCURVE",
        false
       ],
       [
-       440,
+       441,
        282,
        "CURVE",
        false
       ],
       [
-       582,
+       583,
        0,
        "LINE",
        false
       ],
       [
-       465,
+       466,
        0,
        "LINE",
        false
       ],
       [
-       335,
+       336,
        246,
        "LINE",
        false
       ],
       [
-       159,
+       160,
        242,
        "LINE",
        false
       ],
       [
-       159,
+       160,
        0,
        "LINE",
        false
@@ -2114,55 +2114,55 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       289,
+       290,
        356,
        "LINE",
        false
       ],
       [
-       297,
+       298,
        356,
        "OFFCURVE",
        false
       ],
       [
-       410,
+       411,
        345,
        "OFFCURVE",
        false
       ],
       [
-       410,
+       411,
        475,
        "CURVE",
        false
       ],
       [
-       410,
+       411,
        604,
        "OFFCURVE",
        false
       ],
       [
-       334,
+       335,
        604,
        "OFFCURVE",
        false
       ],
       [
-       289,
+       290,
        604,
        "CURVE",
        false
       ],
       [
-       162,
+       163,
        604,
        "LINE",
        false
       ],
       [
-       164,
+       165,
        356,
        "LINE",
        false
@@ -2171,7 +2171,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0052",
-   "width": 642
+   "width": 608
   },
   "S": {
    "components": [],
@@ -2181,193 +2181,193 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       472,
+       453,
        489,
        "OFFCURVE",
        false
       ],
       [
-       486,
+       467,
        706,
        "OFFCURVE",
        false
       ],
       [
-       274,
+       255,
        706,
        "CURVE",
        true
       ],
       [
-       145,
+       126,
        706,
        "OFFCURVE",
        false
       ],
       [
-       73,
+       54,
        621,
        "OFFCURVE",
        false
       ],
       [
-       73,
+       54,
        531,
        "CURVE",
        true
       ],
       [
-       73,
+       54,
        333,
        "OFFCURVE",
        false
       ],
       [
-       354,
+       335,
        296,
        "OFFCURVE",
        false
       ],
       [
-       354,
+       335,
        171,
        "CURVE",
        true
       ],
       [
-       354,
+       335,
        109,
        "OFFCURVE",
        false
       ],
       [
-       307,
+       288,
        95,
        "OFFCURVE",
        false
       ],
       [
-       262,
+       243,
        95,
        "CURVE",
        true
       ],
       [
-       174,
+       155,
        95,
        "OFFCURVE",
        false
       ],
       [
-       172,
+       153,
        184,
        "OFFCURVE",
        false
       ],
       [
-       170,
+       151,
        184,
        "CURVE",
        true
       ],
       [
-       60,
+       41,
        184,
        "LINE",
        true
       ],
       [
-       60,
+       41,
        184,
        "OFFCURVE",
        false
       ],
       [
-       71,
+       52,
        -6,
        "OFFCURVE",
        false
       ],
       [
-       250,
+       231,
        -6,
        "CURVE",
        true
       ],
       [
-       430,
+       411,
        -6,
        "OFFCURVE",
        false
       ],
       [
-       467,
+       448,
        116,
        "OFFCURVE",
        false
       ],
       [
-       467,
+       448,
        177,
        "CURVE",
        true
       ],
       [
-       467,
+       448,
        351,
        "OFFCURVE",
        false
       ],
       [
-       185,
+       166,
        390,
        "OFFCURVE",
        false
       ],
       [
-       185,
+       166,
        526,
        "CURVE",
        true
       ],
       [
-       185,
+       166,
        592,
        "OFFCURVE",
        false
       ],
       [
-       241,
+       222,
        611,
        "OFFCURVE",
        false
       ],
       [
-       277,
+       258,
        611,
        "CURVE",
        true
       ],
       [
-       382,
+       363,
        611,
        "OFFCURVE",
        false
       ],
       [
-       370,
+       351,
        489,
        "OFFCURVE",
        false
       ],
       [
-       370,
+       351,
        489,
        "CURVE",
        false
       ],
       [
-       472,
+       453,
        489,
        "LINE",
        false
@@ -2376,7 +2376,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0053",
-   "width": 532
+   "width": 502
   },
   "T": {
    "components": [],
@@ -2386,49 +2386,49 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       232,
+       214,
        0,
        "LINE",
        false
       ],
       [
-       232,
+       214,
        596,
        "LINE",
        false
       ],
       [
-       60,
+       42,
        596,
        "LINE",
        false
       ],
       [
-       60,
+       42,
        700,
        "LINE",
        false
       ],
       [
-       507,
+       489,
        700,
        "LINE",
        false
       ],
       [
-       507,
+       489,
        596,
        "LINE",
        false
       ],
       [
-       336,
+       318,
        596,
        "LINE",
        false
       ],
       [
-       336,
+       318,
        0,
        "LINE",
        false
@@ -2437,11 +2437,434 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0054",
-   "width": 567
+   "width": 534
   },
   "U": {
    "components": [],
    "name": "U",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       70,
+       699,
+       "LINE",
+       false
+      ],
+      [
+       65,
+       149,
+       "LINE",
+       true
+      ],
+      [
+       65,
+       28,
+       "OFFCURVE",
+       false
+      ],
+      [
+       114,
+       -1,
+       "OFFCURVE",
+       false
+      ],
+      [
+       324,
+       -1,
+       "CURVE",
+       true
+      ],
+      [
+       564,
+       -1,
+       "OFFCURVE",
+       false
+      ],
+      [
+       600,
+       22,
+       "OFFCURVE",
+       false
+      ],
+      [
+       600,
+       181,
+       "CURVE",
+       false
+      ],
+      [
+       598,
+       699,
+       "LINE",
+       false
+      ],
+      [
+       489,
+       699,
+       "LINE",
+       false
+      ],
+      [
+       490,
+       205,
+       "LINE",
+       true
+      ],
+      [
+       490,
+       129,
+       "OFFCURVE",
+       false
+      ],
+      [
+       469,
+       105,
+       "OFFCURVE",
+       false
+      ],
+      [
+       330,
+       105,
+       "CURVE",
+       true
+      ],
+      [
+       195,
+       105,
+       "OFFCURVE",
+       false
+      ],
+      [
+       173,
+       121,
+       "OFFCURVE",
+       false
+      ],
+      [
+       174,
+       205,
+       "CURVE",
+       true
+      ],
+      [
+       180,
+       699,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0055",
+   "width": 663
+  },
+  "V": {
+   "components": [],
+   "name": "V",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       18,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       282,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       373,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       658,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       536,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       331,
+       178,
+       "LINE",
+       false
+      ],
+      [
+       132,
+       700,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0056",
+   "width": 677
+  },
+  "W": {
+   "components": [],
+   "name": "W",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       27,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       249,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       340,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       508,
+       413,
+       "LINE",
+       false
+      ],
+      [
+       392,
+       417,
+       "LINE",
+       false
+      ],
+      [
+       308,
+       178,
+       "LINE",
+       false
+      ],
+      [
+       139,
+       700,
+       "LINE",
+       false
+      ]
+     ]
+    },
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       392,
+       417,
+       "LINE",
+       false
+      ],
+      [
+       549,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       640,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       875,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       762,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       587,
+       178,
+       "LINE",
+       false
+      ],
+      [
+       506,
+       418,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0057",
+   "width": 904
+  },
+  "X": {
+   "components": [],
+   "name": "X",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       411,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       40,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       156,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       532,
+       699,
+       "LINE",
+       false
+      ]
+     ]
+    },
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       156,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       40,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       411,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       532,
+       1,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0058",
+   "width": 575
+  },
+  "Y": {
+   "components": [],
+   "name": "Y",
+   "paths": [
+    {
+     "closed": 1,
+     "nodes": [
+      [
+       146,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       22,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       281,
+       294,
+       "LINE",
+       false
+      ],
+      [
+       280,
+       294,
+       "LINE",
+       false
+      ],
+      [
+       280,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       392,
+       0,
+       "LINE",
+       false
+      ],
+      [
+       392,
+       294,
+       "LINE",
+       false
+      ],
+      [
+       392,
+       294,
+       "LINE",
+       false
+      ],
+      [
+       628,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       504,
+       700,
+       "LINE",
+       false
+      ],
+      [
+       333,
+       411,
+       "LINE",
+       false
+      ]
+     ]
+    }
+   ],
+   "unicode": "0059",
+   "width": 653
+  },
+  "Z": {
+   "components": [],
+   "name": "Z",
    "paths": [
     {
      "closed": 1,
@@ -2453,466 +2876,43 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       60,
-       149,
-       "LINE",
-       true
-      ],
-      [
-       60,
-       28,
-       "OFFCURVE",
-       false
-      ],
-      [
-       109,
-       -1,
-       "OFFCURVE",
-       false
-      ],
-      [
-       319,
-       -1,
-       "CURVE",
-       true
-      ],
-      [
-       559,
-       -1,
-       "OFFCURVE",
-       false
-      ],
-      [
-       595,
-       22,
-       "OFFCURVE",
-       false
-      ],
-      [
-       595,
-       181,
-       "CURVE",
-       false
-      ],
-      [
-       593,
-       699,
+       65,
+       596,
        "LINE",
        false
       ],
       [
-       484,
-       699,
+       360,
+       596,
        "LINE",
        false
       ],
       [
-       485,
-       205,
-       "LINE",
-       true
-      ],
-      [
-       485,
-       129,
-       "OFFCURVE",
-       false
-      ],
-      [
-       464,
-       105,
-       "OFFCURVE",
-       false
-      ],
-      [
-       325,
-       105,
-       "CURVE",
-       true
-      ],
-      [
-       190,
-       105,
-       "OFFCURVE",
-       false
-      ],
-      [
-       168,
-       121,
-       "OFFCURVE",
-       false
-      ],
-      [
-       169,
-       205,
-       "CURVE",
-       true
-      ],
-      [
-       175,
-       699,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0055",
-   "width": 655
-  },
-  "V": {
-   "components": [],
-   "name": "V",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       60,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       324,
+       45,
        0,
        "LINE",
        false
       ],
       [
-       415,
+       479,
        0,
        "LINE",
        false
       ],
       [
-       700,
-       700,
+       479,
+       103,
        "LINE",
        false
       ],
       [
-       578,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       373,
-       178,
-       "LINE",
-       false
-      ],
-      [
-       174,
-       700,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0056",
-   "width": 760
-  },
-  "W": {
-   "components": [],
-   "name": "W",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       60,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       282,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       373,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       541,
-       413,
-       "LINE",
-       false
-      ],
-      [
-       425,
-       417,
-       "LINE",
-       false
-      ],
-      [
-       341,
-       178,
-       "LINE",
-       false
-      ],
-      [
-       172,
-       700,
-       "LINE",
-       false
-      ]
-     ]
-    },
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       425,
-       417,
-       "LINE",
-       false
-      ],
-      [
-       582,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       673,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       908,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       795,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       620,
-       178,
+       219,
+       103,
        "LINE",
        false
       ],
       [
        539,
-       418,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0057",
-   "width": 968
-  },
-  "X": {
-   "components": [],
-   "name": "X",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       431,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       60,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       176,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       552,
-       699,
-       "LINE",
-       false
-      ]
-     ]
-    },
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       176,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       60,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       431,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       552,
-       1,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0058",
-   "width": 612
-  },
-  "Y": {
-   "components": [],
-   "name": "Y",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       184,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       60,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       319,
-       294,
-       "LINE",
-       false
-      ],
-      [
-       318,
-       294,
-       "LINE",
-       false
-      ],
-      [
-       318,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       430,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       430,
-       294,
-       "LINE",
-       false
-      ],
-      [
-       430,
-       294,
-       "LINE",
-       false
-      ],
-      [
-       666,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       542,
-       700,
-       "LINE",
-       false
-      ],
-      [
-       371,
-       411,
-       "LINE",
-       false
-      ]
-     ]
-    }
-   ],
-   "unicode": "0059",
-   "width": 726
-  },
-  "Z": {
-   "components": [],
-   "name": "Z",
-   "paths": [
-    {
-     "closed": 1,
-     "nodes": [
-      [
-       80,
-       699,
-       "LINE",
-       false
-      ],
-      [
-       80,
-       596,
-       "LINE",
-       false
-      ],
-      [
-       375,
-       596,
-       "LINE",
-       false
-      ],
-      [
-       60,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       494,
-       0,
-       "LINE",
-       false
-      ],
-      [
-       494,
-       103,
-       "LINE",
-       false
-      ],
-      [
-       234,
-       103,
-       "LINE",
-       false
-      ],
-      [
-       554,
        699,
        "LINE",
        false
@@ -2921,7 +2921,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "005A",
-   "width": 614
+   "width": 574
   },
   "colon": {
    "components": [],
@@ -3093,25 +3093,25 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       60,
+       25,
        0,
        "LINE",
        false
       ],
       [
-       162,
+       127,
        0,
        "LINE",
        false
       ],
       [
-       225,
+       190,
        157,
        "LINE",
        false
       ],
       [
-       114,
+       79,
        157,
        "LINE",
        false
@@ -3120,7 +3120,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "002C",
-   "width": 285
+   "width": 229
   },
   "eight": {
    "components": [],
@@ -3130,145 +3130,145 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       161,
+       152,
        710,
        "OFFCURVE",
        false
       ],
       [
-       84,
+       75,
        619,
        "OFFCURVE",
        false
       ],
       [
-       84,
+       75,
        516,
        "CURVE",
        true
       ],
       [
-       84,
+       75,
        424,
        "OFFCURVE",
        false
       ],
       [
-       141,
+       132,
        377,
        "OFFCURVE",
        false
       ],
       [
-       141,
+       132,
        377,
        "CURVE",
        true
       ],
       [
-       141,
+       132,
        377,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       51,
        339,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       51,
        208,
        "CURVE",
        true
       ],
       [
-       62,
+       53,
        118,
        "OFFCURVE",
        false
       ],
       [
-       122,
+       113,
        -8,
        "OFFCURVE",
        false
       ],
       [
-       280,
+       271,
        -8,
        "CURVE",
        true
       ],
       [
-       443,
+       434,
        -8,
        "OFFCURVE",
        false
       ],
       [
-       511,
+       502,
        93,
        "OFFCURVE",
        false
       ],
       [
-       511,
+       502,
        213,
        "CURVE",
        true
       ],
       [
-       511,
+       502,
        333,
        "OFFCURVE",
        false
       ],
       [
-       434,
+       425,
        379,
        "OFFCURVE",
        false
       ],
       [
-       434,
+       425,
        379,
        "CURVE",
        true
       ],
       [
-       434,
+       425,
        379,
        "OFFCURVE",
        false
       ],
       [
-       487,
+       478,
        416,
        "OFFCURVE",
        false
       ],
       [
-       487,
+       478,
        518,
        "CURVE",
        true
       ],
       [
-       487,
+       478,
        655,
        "OFFCURVE",
        false
       ],
       [
-       374,
+       365,
        710,
        "OFFCURVE",
        false
       ],
       [
-       297,
+       288,
        710,
        "CURVE",
        true
@@ -3279,73 +3279,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       340,
+       331,
        323,
        "OFFCURVE",
        false
       ],
       [
-       410,
+       401,
        300,
        "OFFCURVE",
        false
       ],
       [
-       410,
+       401,
        208,
        "CURVE",
        true
       ],
       [
-       410,
+       401,
        116,
        "OFFCURVE",
        false
       ],
       [
-       333,
+       324,
        97,
        "OFFCURVE",
        false
       ],
       [
-       289,
+       280,
        97,
        "CURVE",
        true
       ],
       [
-       244,
+       235,
        97,
        "OFFCURVE",
        false
       ],
       [
-       165,
+       156,
        118,
        "OFFCURVE",
        false
       ],
       [
-       165,
+       156,
        211,
        "CURVE",
        true
       ],
       [
-       165,
+       156,
        304,
        "OFFCURVE",
        false
       ],
       [
-       242,
+       233,
        323,
        "OFFCURVE",
        false
       ],
       [
-       289,
+       280,
        323,
        "CURVE",
        true
@@ -3356,73 +3356,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       353,
+       344,
        608,
        "OFFCURVE",
        false
       ],
       [
-       390,
+       381,
        570,
        "OFFCURVE",
        false
       ],
       [
-       390,
+       381,
        518,
        "CURVE",
        true
       ],
       [
-       390,
+       381,
        465,
        "OFFCURVE",
        false
       ],
       [
-       359,
+       350,
        420,
        "OFFCURVE",
        false
       ],
       [
-       289,
+       280,
        420,
        "CURVE",
        true
       ],
       [
-       218,
+       209,
        420,
        "OFFCURVE",
        false
       ],
       [
-       186,
+       177,
        469,
        "OFFCURVE",
        false
       ],
       [
-       186,
+       177,
        514,
        "CURVE",
        true
       ],
       [
-       186,
+       177,
        558,
        "OFFCURVE",
        false
       ],
       [
-       222,
+       213,
        608,
        "OFFCURVE",
        false
       ],
       [
-       289,
+       280,
        608,
        "CURVE",
        true
@@ -3431,7 +3431,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0038",
-   "width": 571
+   "width": 553
   },
   "emdash": {
    "components": [],
@@ -3666,169 +3666,169 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       501,
+       486,
        588,
        "LINE",
        false
       ],
       [
-       501,
+       486,
        700,
        "LINE",
        false
       ],
       [
-       205,
+       190,
        700,
        "LINE",
        false
       ],
       [
-       60,
+       45,
        300,
        "LINE",
        false
       ],
       [
-       97,
+       82,
        305,
        "OFFCURVE",
        false
       ],
       [
-       168,
+       153,
        315,
        "OFFCURVE",
        false
       ],
       [
-       219,
+       204,
        315,
        "CURVE",
        false
       ],
       [
-       316,
+       301,
        315,
        "OFFCURVE",
        false
       ],
       [
-       393,
+       378,
        288,
        "OFFCURVE",
        false
       ],
       [
-       393,
+       378,
        202,
        "CURVE",
        false
       ],
       [
-       393,
+       378,
        117,
        "OFFCURVE",
        false
       ],
       [
-       295,
+       280,
        88,
        "OFFCURVE",
        false
       ],
       [
-       231,
+       216,
        88,
        "CURVE",
        false
       ],
       [
-       184,
+       169,
        88,
        "OFFCURVE",
        false
       ],
       [
-       133,
+       118,
        96,
        "OFFCURVE",
        false
       ],
       [
-       110,
+       95,
        99,
        "CURVE",
        false
       ],
       [
-       82,
+       67,
        19,
        "LINE",
        false
       ],
       [
-       116,
+       101,
        8,
        "OFFCURVE",
        false
       ],
       [
-       173,
+       158,
        -6,
        "OFFCURVE",
        false
       ],
       [
-       225,
+       210,
        -6,
        "CURVE",
        false
       ],
       [
-       280,
+       265,
        -6,
        "OFFCURVE",
        false
       ],
       [
-       501,
+       486,
        6,
        "OFFCURVE",
        false
       ],
       [
-       501,
+       486,
        214,
        "CURVE",
        false
       ],
       [
-       501,
+       486,
        427,
        "OFFCURVE",
        false
       ],
       [
-       245,
+       230,
        404,
        "OFFCURVE",
        false
       ],
       [
-       245,
+       230,
        404,
        "CURVE",
        false
       ],
       [
-       222,
+       207,
        400,
        "LINE",
        false
       ],
       [
-       282,
+       267,
        588,
        "LINE",
        false
@@ -3837,7 +3837,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0035",
-   "width": 561
+   "width": 549
   },
   "four": {
    "components": [],
@@ -3847,67 +3847,67 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       354,
+       340,
        699,
        "LINE",
        false
       ],
       [
-       60,
+       46,
        263,
        "LINE",
        false
       ],
       [
-       60,
+       46,
        163,
        "LINE",
        false
       ],
       [
-       366,
+       352,
        163,
        "LINE",
        false
       ],
       [
-       366,
+       352,
        0,
        "LINE",
        false
       ],
       [
-       463,
+       449,
        0,
        "LINE",
        false
       ],
       [
-       463,
+       449,
        163,
        "LINE",
        false
       ],
       [
-       542,
+       528,
        163,
        "LINE",
        false
       ],
       [
-       542,
+       528,
        263,
        "LINE",
        false
       ],
       [
-       463,
+       449,
        263,
        "LINE",
        false
       ],
       [
-       463,
+       449,
        699,
        "LINE",
        false
@@ -3918,19 +3918,19 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       366,
+       352,
        263,
        "LINE",
        false
       ],
       [
-       178,
+       164,
        263,
        "LINE",
        false
       ],
       [
-       366,
+       352,
        545,
        "LINE",
        false
@@ -3939,7 +3939,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0034",
-   "width": 602
+   "width": 580
   },
   "horizontalbar": {
    "components": [],
@@ -4023,73 +4023,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       473,
+       459,
        358,
        "OFFCURVE",
        false
       ],
       [
-       407,
+       393,
        305,
        "OFFCURVE",
        false
       ],
       [
-       316,
+       302,
        305,
        "CURVE",
        true
       ],
       [
-       219,
+       205,
        305,
        "OFFCURVE",
        false
       ],
       [
-       159,
+       145,
        368,
        "OFFCURVE",
        false
       ],
       [
-       159,
+       145,
        456,
        "CURVE",
        true
       ],
       [
-       159,
+       145,
        541,
        "OFFCURVE",
        false
       ],
       [
-       227,
+       213,
        610,
        "OFFCURVE",
        false
       ],
       [
-       316,
+       302,
        610,
        "CURVE",
        true
       ],
       [
-       409,
+       395,
        610,
        "OFFCURVE",
        false
       ],
       [
-       473,
+       459,
        543,
        "OFFCURVE",
        false
       ],
       [
-       473,
+       459,
        458,
        "CURVE",
        true
@@ -4100,103 +4100,103 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       339,
+       325,
        0,
        "LINE",
        false
       ],
       [
-       534,
+       520,
        318,
        "LINE",
        false
       ],
       [
-       534,
+       520,
        318,
        "OFFCURVE",
        false
       ],
       [
-       573,
+       559,
        375,
        "OFFCURVE",
        false
       ],
       [
-       573,
+       559,
        447,
        "CURVE",
        true
       ],
       [
-       573,
+       559,
        541,
        "OFFCURVE",
        false
       ],
       [
-       524,
+       510,
        706,
        "OFFCURVE",
        false
       ],
       [
-       325,
+       311,
        710,
        "CURVE",
        true
       ],
       [
-       125,
+       111,
        712,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       46,
        553,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       46,
        444,
        "CURVE",
        true
       ],
       [
-       60,
+       46,
        285,
        "OFFCURVE",
        false
       ],
       [
-       185,
+       171,
        214,
        "OFFCURVE",
        false
       ],
       [
-       276,
+       262,
        212,
        "CURVE",
        true
       ],
       [
-       358,
+       344,
        212,
        "LINE",
        false
       ],
       [
-       228,
+       214,
        0,
        "LINE",
        false
       ],
       [
-       234,
+       220,
        0,
        "LINE",
        false
@@ -4205,7 +4205,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0039",
-   "width": 633
+   "width": 605
   },
   "one": {
    "components": [],
@@ -4215,37 +4215,37 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       189,
+       175,
        0,
        "LINE",
        false
       ],
       [
-       189,
+       175,
        596,
        "LINE",
        false
       ],
       [
-       60,
+       46,
        596,
        "LINE",
        false
       ],
       [
-       60,
+       46,
        700,
        "LINE",
        false
       ],
       [
-       293,
+       279,
        700,
        "LINE",
        false
       ],
       [
-       293,
+       279,
        0,
        "LINE",
        false
@@ -4254,7 +4254,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0031",
-   "width": 353
+   "width": 354
   },
   "period": {
    "components": [],
@@ -4264,73 +4264,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       203,
+       168,
        34,
        "OFFCURVE",
        false
       ],
       [
-       168,
+       133,
        0,
        "OFFCURVE",
        false
       ],
       [
-       134,
+       99,
        0,
        "CURVE",
        true
       ],
       [
-       94,
+       59,
        0,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       25,
        34,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       25,
        69,
        "CURVE",
        true
       ],
       [
-       60,
+       25,
        108,
        "OFFCURVE",
        false
       ],
       [
-       94,
+       59,
        143,
        "OFFCURVE",
        false
       ],
       [
-       134,
+       99,
        143,
        "CURVE",
        true
       ],
       [
-       168,
+       133,
        143,
        "OFFCURVE",
        false
       ],
       [
-       203,
+       168,
        108,
        "OFFCURVE",
        false
       ],
       [
-       203,
+       168,
        69,
        "CURVE",
        true
@@ -4339,7 +4339,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "002E",
-   "width": 263
+   "width": 200
   },
   "question": {
    "components": [],
@@ -4571,25 +4571,25 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       60,
+       45,
        545,
        "LINE",
        false
       ],
       [
-       162,
+       147,
        545,
        "LINE",
        false
       ],
       [
-       225,
+       210,
        702,
        "LINE",
        false
       ],
       [
-       114,
+       99,
        702,
        "LINE",
        false
@@ -4598,7 +4598,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0027",
-   "width": 285
+   "width": 240
   },
   "semicolon": {
    "components": [],
@@ -4722,43 +4722,43 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       60,
+       43,
        596,
        "LINE",
        false
       ],
       [
-       424,
+       407,
        596,
        "LINE",
        false
       ],
       [
-       182,
+       165,
        0,
        "LINE",
        false
       ],
       [
-       185,
+       168,
        0,
        "LINE",
        false
       ],
       [
-       294,
+       277,
        0,
        "LINE",
        false
       ],
       [
-       578,
+       561,
        700,
        "LINE",
        false
       ],
       [
-       60,
+       43,
        700,
        "LINE",
        false
@@ -4767,7 +4767,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0037",
-   "width": 638
+   "width": 583
   },
   "six": {
    "components": [],
@@ -4777,73 +4777,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       395.794,
+       387.794,
        402,
        "OFFCURVE",
        false
       ],
       [
-       474,
+       466,
        361.943,
        "OFFCURVE",
        false
       ],
       [
-       474,
+       466,
        256,
        "CURVE",
        false
       ],
       [
-       474,
+       466,
        143.756,
        "OFFCURVE",
        false
       ],
       [
-       401.553,
+       393.553,
        98,
        "OFFCURVE",
        false
       ],
       [
-       316,
+       308,
        98,
        "CURVE",
        false
       ],
       [
-       235.564,
+       227.564,
        98,
        "OFFCURVE",
        false
       ],
       [
-       164,
+       156,
        147.618,
        "OFFCURVE",
        false
       ],
       [
-       164,
+       156,
        256,
        "CURVE",
        false
       ],
       [
-       164,
+       156,
        354.157,
        "OFFCURVE",
        false
       ],
       [
-       244.375,
+       236.375,
        402,
        "OFFCURVE",
        false
       ],
       [
-       328,
+       320,
        402,
        "CURVE",
        false
@@ -4854,109 +4854,109 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       281,
+       273,
        703,
        "LINE",
        false
       ],
       [
-       124,
+       116,
        447,
        "LINE",
        true
       ],
       [
-       89,
+       81,
        378,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       52,
        320,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       52,
        256,
        "CURVE",
        true
       ],
       [
-       60,
+       52,
        76,
        "OFFCURVE",
        false
       ],
       [
-       171,
+       163,
        0,
        "OFFCURVE",
        false
       ],
       [
-       310,
+       302,
        0,
        "CURVE",
        true
       ],
       [
-       444,
+       436,
        0,
        "OFFCURVE",
        false
       ],
       [
-       577,
+       569,
        76,
        "OFFCURVE",
        false
       ],
       [
-       577,
+       569,
        256,
        "CURVE",
        true
       ],
       [
-       577,
+       569,
        436,
        "OFFCURVE",
        false
       ],
       [
-       438,
+       430,
        500,
        "OFFCURVE",
        false
       ],
       [
-       333,
+       325,
        500,
        "CURVE",
        true
       ],
       [
-       293,
+       285,
        500,
        "OFFCURVE",
        false
       ],
       [
-       267,
+       259,
        492,
        "OFFCURVE",
        false
       ],
       [
-       267,
+       259,
        492,
        "CURVE",
        false
       ],
       [
-       385,
+       377,
        703,
        "LINE",
        false
@@ -4965,7 +4965,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0036",
-   "width": 637
+   "width": 614
   },
   "space": {
    "components": [],
@@ -4982,247 +4982,247 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       422,
+       407,
        390,
        "OFFCURVE",
        false
       ],
       [
-       470,
+       455,
        427,
        "OFFCURVE",
        false
       ],
       [
-       468,
+       453,
        523,
        "CURVE",
        true
       ],
       [
-       468,
+       453,
        606,
        "OFFCURVE",
        false
       ],
       [
-       404,
+       389,
        705,
        "OFFCURVE",
        false
       ],
       [
-       283,
+       268,
        705,
        "CURVE",
        true
       ],
       [
-       156,
+       141,
        705,
        "OFFCURVE",
        false
       ],
       [
-       78,
+       63,
        623,
        "OFFCURVE",
        false
       ],
       [
-       78,
+       63,
        496,
        "CURVE",
        false
       ],
       [
-       176,
+       161,
        496,
        "LINE",
        false
       ],
       [
-       176,
+       161,
        552,
        "OFFCURVE",
        false
       ],
       [
-       199,
+       184,
        614,
        "OFFCURVE",
        false
       ],
       [
-       278,
+       263,
        614,
        "CURVE",
        true
       ],
       [
-       355,
+       340,
        614,
        "OFFCURVE",
        false
       ],
       [
-       376,
+       361,
        550,
        "OFFCURVE",
        false
       ],
       [
-       376,
+       361,
        516,
        "CURVE",
        true
       ],
       [
-       376,
+       361,
        461,
        "OFFCURVE",
        false
       ],
       [
-       323,
+       308,
        405,
        "OFFCURVE",
        false
       ],
       [
-       260,
+       245,
        405,
        "CURVE",
        true
       ],
       [
-       218,
+       203,
        405,
        "LINE",
        false
       ],
       [
-       218,
+       203,
        305,
        "LINE",
        false
       ],
       [
-       268,
+       253,
        305,
        "LINE",
        true
       ],
       [
-       327,
+       312,
        305,
        "OFFCURVE",
        false
       ],
       [
-       388,
+       373,
        278,
        "OFFCURVE",
        false
       ],
       [
-       388,
+       373,
        200,
        "CURVE",
        true
       ],
       [
-       388,
+       373,
        111,
        "OFFCURVE",
        false
       ],
       [
-       317,
+       302,
        93,
        "OFFCURVE",
        false
       ],
       [
-       276,
+       261,
        93,
        "CURVE",
        true
       ],
       [
-       214,
+       199,
        93,
        "OFFCURVE",
        false
       ],
       [
-       176,
+       161,
        127,
        "OFFCURVE",
        false
       ],
       [
-       162,
+       147,
        194,
        "CURVE",
        false
       ],
       [
-       60,
+       45,
        196,
        "LINE",
        false
       ],
       [
-       66,
+       51,
        125,
        "OFFCURVE",
        false
       ],
       [
-       121,
+       106,
        -5,
        "OFFCURVE",
        false
       ],
       [
-       274,
+       259,
        -5,
        "CURVE",
        true
       ],
       [
-       424,
+       409,
        -5,
        "OFFCURVE",
        false
       ],
       [
-       485,
+       470,
        95,
        "OFFCURVE",
        false
       ],
       [
-       485,
+       470,
        206,
        "CURVE",
        true
       ],
       [
-       485,
+       470,
        308,
        "OFFCURVE",
        false
       ],
       [
-       422,
+       407,
        353,
        "OFFCURVE",
        false
       ],
       [
-       396,
+       381,
        366,
        "CURVE",
        false
@@ -5231,7 +5231,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0033",
-   "width": 545
+   "width": 525
   },
   "two": {
    "components": [],
@@ -5241,163 +5241,163 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       454,
+       445,
        103,
        "LINE",
        false
       ],
       [
-       245,
+       236,
        104,
        "LINE",
        false
       ],
       [
-       245,
+       236,
        104,
        "OFFCURVE",
        false
       ],
       [
-       385,
+       376,
        349,
        "OFFCURVE",
        false
       ],
       [
-       401,
+       392,
        384,
        "CURVE",
        false
       ],
       [
-       401,
+       392,
        385,
        "LINE",
        false
       ],
       [
-       421,
+       412,
        418,
        "OFFCURVE",
        false
       ],
       [
-       445,
+       436,
        462,
        "OFFCURVE",
        false
       ],
       [
-       445,
+       436,
        522,
        "CURVE",
        false
       ],
       [
-       445,
+       436,
        584,
        "OFFCURVE",
        false
       ],
       [
-       406,
+       397,
        707,
        "OFFCURVE",
        false
       ],
       [
-       269,
+       260,
        707,
        "CURVE",
        false
       ],
       [
-       123,
+       114,
        707,
        "OFFCURVE",
        false
       ],
       [
-       67,
+       58,
        601,
        "OFFCURVE",
        false
       ],
       [
-       64,
+       55,
        513,
        "CURVE",
        false
       ],
       [
-       162,
+       153,
        513,
        "LINE",
        false
       ],
       [
-       165,
+       156,
        537,
        "OFFCURVE",
        false
       ],
       [
-       180,
+       171,
        608,
        "OFFCURVE",
        false
       ],
       [
-       254,
+       245,
        608,
        "CURVE",
        false
       ],
       [
-       346,
+       337,
        608,
        "OFFCURVE",
        false
       ],
       [
-       352,
+       343,
        531,
        "OFFCURVE",
        false
       ],
       [
-       352,
+       343,
        522,
        "CURVE",
        false
       ],
       [
-       352,
+       343,
        490,
        "OFFCURVE",
        false
       ],
       [
-       337,
+       328,
        459,
        "OFFCURVE",
        false
       ],
       [
-       304,
+       295,
        412,
        "CURVE",
        false
       ],
       [
-       60,
+       51,
        0,
        "LINE",
        false
       ],
       [
-       454,
+       445,
        0,
        "LINE",
        false
@@ -5406,7 +5406,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0032",
-   "width": 514
+   "width": 500
   },
   "zero": {
    "components": [],
@@ -5416,73 +5416,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       253,
+       250,
        709,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       57,
        681,
        "OFFCURVE",
        false
       ],
       [
-       60,
+       57,
        354,
        "CURVE",
        true
       ],
       [
-       60,
+       57,
        17,
        "OFFCURVE",
        false
       ],
       [
-       229,
+       226,
        -7,
        "OFFCURVE",
        false
       ],
       [
-       311,
+       308,
        -7,
        "CURVE",
        true
       ],
       [
-       388,
+       385,
        -7,
        "OFFCURVE",
        false
       ],
       [
-       566,
+       563,
        22,
        "OFFCURVE",
        false
       ],
       [
-       566,
+       563,
        354,
        "CURVE",
        true
       ],
       [
-       566,
+       563,
        686,
        "OFFCURVE",
        false
       ],
       [
-       383,
+       380,
        709,
        "OFFCURVE",
        false
       ],
       [
-       320,
+       317,
        709,
        "CURVE",
        true
@@ -5493,73 +5493,73 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       391.899,
+       388.899,
        611,
        "OFFCURVE",
        false
       ],
       [
-       461,
+       458,
        541.899,
        "OFFCURVE",
        false
       ],
       [
-       461,
+       458,
        354,
        "CURVE",
        false
       ],
       [
-       461,
+       458,
        167.684,
        "OFFCURVE",
        false
       ],
       [
-       404.519,
+       401.519,
        91,
        "OFFCURVE",
        false
       ],
       [
-       315,
+       312,
        91,
        "CURVE",
        false
       ],
       [
-       221.306,
+       218.306,
        91,
        "OFFCURVE",
        false
       ],
       [
-       166,
+       163,
        172.836,
        "OFFCURVE",
        false
       ],
       [
-       166,
+       163,
        344,
        "CURVE",
        false
       ],
       [
-       166,
+       163,
        514.731,
        "OFFCURVE",
        false
       ],
       [
-       215.776,
+       212.776,
        611,
        "OFFCURVE",
        false
       ],
       [
-       315,
+       312,
        611,
        "CURVE",
        false
@@ -5568,7 +5568,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0030",
-   "width": 626
+   "width": 610
   }
  },
  "groups": {
