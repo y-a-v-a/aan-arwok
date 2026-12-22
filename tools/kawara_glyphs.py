@@ -20,7 +20,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tools"))
 
-from kawara_kerning import GLYPH_TO_CHAR, GLYPHS_FILE
+from kawara_kerning import GLYPH_TO_CHAR, GLYPHS_FILE, read_groups
 
 NODE_RE = re.compile(r'"(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?) (LINE|CURVE|OFFCURVE)( SMOOTH)?"')
 NODE_TYPES = {"LINE", "CURVE", "OFFCURVE"}
@@ -64,7 +64,8 @@ def _parse_block(name, block):
     wm = re.search(r"^width = (\d+);$", block, re.M)
     if wm:
         glyph["width"] = int(wm.group(1))
-    um = re.search(r"^unicode = ([0-9A-F]{4});$", block, re.M)
+    # a capital also carries its lowercase codepoint: unicode = "0041,0061";
+    um = re.search(r'^unicode = "?([0-9A-F]{4,6})(?:,[0-9A-F,]+)?"?;$', block, re.M)
     if um:
         glyph["unicode"] = um.group(1)
 
@@ -185,6 +186,7 @@ def payload():
         "metrics": {"ascender": 800, "capHeight": 700,
                     "xHeight": 500, "descender": -200},
         "glyphToChar": GLYPH_TO_CHAR,
+        "groups": read_groups(),
         "order": order,
         "glyphs": glyphs,
     }
