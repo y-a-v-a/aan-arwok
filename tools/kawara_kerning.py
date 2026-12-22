@@ -264,8 +264,10 @@ def gaps(out_path):
     n_missing = sum(len(v) for v in missing.values())
     pairs = {(_base(l), _base(r)) for l, rs in kerning.items() for r in rs}
     space_pairs = sorted(p for p in pairs if "space" in p)
-    in_pairs = {g for p in pairs for g in p}
-    never_kerned = [g for g in CANON if g not in in_pairs]
+    lefts, rights = set(kerning), {r for rs in kerning.values() for r in rs}
+    never_kerned = [g for g in CANON
+                    if not any(l in lefts for l, _ in pair_keys(g, g, groups))
+                    and not any(r in rights for _, r in pair_keys(g, g, groups))]
 
     def show(g):
         return GLYPH_TO_CHAR.get(g, g)
