@@ -6,234 +6,222 @@ A pair listed below is spaced by the glyphs' margins alone: often correct, but
 worth a look. Paste a row into the kerning workbench (`make kern`) to check it.
 
 - universe: 48 glyphs squared = **2304** ordered pairs
-- kerned (non-zero): **1406**
-- explicitly set to 0: **131**
-- no kerning pair at all: **767**
+- kerned (non-zero): **1734**
+- explicitly set to 0: **171**
+- no kerning pair at all: **399**
 
 ## Explicitly set to 0
 
 These were given a value of exactly 0, so they were considered and settled.
 
-`AU` `A4` `A6` `BF` `B8` `CD` `CF` `CH` `CO` `DB` `DF` `DH` `DI` `DL` `DM` `DN` `DQ` `DR` `DU` `D3` `D8` `D,` `D.` `EX` `E1` `FF` `FU` `GB` `GI` `HC` `HE` `HQ` `IH` `II` `IK` `IQ` `IS` `I3` `JA` `J6` `KI` `KJ` `KM` `KR` `KU` `LE` `LS` `L2` `L8` `MC` `MI` `ML` `MN` `MQ` `MZ` `NV` `N1` `PV` `QA` `QC` `QF` `QH` `QL` `RU` `R3` `R5` `SF` `SO` `SP` `S5` `TI` `TM` `TU` `TZ` `UB` `UG` `UZ` `VP` `VR` `VS` `V2` `WK` `WP` `WS` `W2` `XD` `XI` `YF` `YM` `Y3` `ZF` `ZI` `ZJ` `ZM` `Z'` `0H` `0S` `08` `1G` `1K` `13` `1,` `1.` `1'` `2G` `2K` `2M` `2U` `2'` `3F` `3M` `3P` `35` `5B` `5E` `5I` `6E` `6F` `6I` `6K` `6L` `65` `6,` `6.` `8B` `8D` `8J` `8L` `8M` `,S` `,8`
+`AU` `A4` `A6` `BF` `B8` `B!` `CD` `CF` `CH` `CO` `DB` `DF` `DH` `DI` `DL` `DM` `DN` `DQ` `DR` `DU` `D3` `D8` `D,` `D.` `D!` `EX` `E1` `FF` `FU` `GB` `GI` `G!` `HC` `HE` `HQ` `IH` `II` `IK` `IQ` `IS` `I3` `I!` `JA` `J6` `KI` `KJ` `KM` `KR` `KU` `K!` `LE` `LS` `L2` `L8` `L:` `MC` `MI` `ML` `MN` `MQ` `MZ` `M!` `NV` `N1` `PV` `P?` `QA` `QC` `QF` `QH` `QL` `RU` `R3` `R5` `R!` `SF` `SO` `SP` `S5` `TI` `TM` `TU` `TZ` `T!` `UB` `UG` `UZ` `VP` `VR` `VS` `V2` `V!` `WK` `WP` `WS` `W2` `W!` `XD` `XI` `X!` `YF` `YM` `Y3` `ZF` `ZI` `ZJ` `ZM` `Z'` `Z!` `0H` `0S` `08` `1G` `1K` `13` `1,` `1.` `1'` `2G` `2K` `2M` `2U` `2'` `3F` `3M` `3P` `35` `5B` `5E` `5I` `5!` `6E` `6F` `6I` `6K` `6L` `65` `6,` `6.` `6!` `8B` `8D` `8J` `8L` `8M` `8!` `,S` `,8` `:B` `:P` `:R` `:9` `;B` `;P` `;R` `;S` `;3` `;6` `;8` `!C` `!L` `!P` `!V` `!X` `!Y` `?B` `?P` `?R` `?W` `?Y` `?2`
 
 ## No kerning pair defined
 
 Grouped by left-hand glyph.
 
-### A  (9)
+### A  (4)
 
 ```
-A- A: A; A! A? A‒ A– A— A―
+A- A‒ A– A—
 ```
 
-### B  (9)
+### B  (4)
 
 ```
-B- B: B; B! B? B‒ B– B— B―
+B- B‒ B– B—
 ```
 
-### C  (9)
+### C  (4)
 
 ```
-C- C: C; C! C? C‒ C– C— C―
+C- C‒ C– C—
 ```
 
-### D  (9)
+### D  (4)
 
 ```
-D- D: D; D! D? D‒ D– D— D―
+D- D‒ D– D—
 ```
 
-### E  (9)
+### E  (4)
 
 ```
-E- E: E; E! E? E‒ E– E— E―
+E- E‒ E– E—
 ```
 
-### F  (9)
+### F  (4)
 
 ```
-F- F: F; F! F? F‒ F– F— F―
+F- F‒ F– F—
 ```
 
-### G  (9)
+### G  (4)
 
 ```
-G- G: G; G! G? G‒ G– G— G―
+G- G‒ G– G—
 ```
 
-### H  (9)
+### H  (4)
 
 ```
-H- H: H; H! H? H‒ H– H— H―
+H- H‒ H– H—
 ```
 
-### I  (9)
+### I  (4)
 
 ```
-I- I: I; I! I? I‒ I– I— I―
+I- I‒ I– I—
 ```
 
-### J  (9)
+### J  (4)
 
 ```
-J- J: J; J! J? J‒ J– J— J―
+J- J‒ J– J—
 ```
 
-### K  (9)
+### K  (4)
 
 ```
-K- K: K; K! K? K‒ K– K— K―
+K- K‒ K– K—
 ```
 
-### L  (9)
+### L  (4)
 
 ```
-L- L: L; L! L? L‒ L– L— L―
+L- L‒ L– L—
 ```
 
-### M  (9)
+### M  (4)
 
 ```
-M- M: M; M! M? M‒ M– M— M―
+M- M‒ M– M—
 ```
 
-### N  (9)
+### N  (4)
 
 ```
-N- N: N; N! N? N‒ N– N— N―
+N- N‒ N– N—
 ```
 
-### O  (9)
+### O  (4)
 
 ```
-O- O: O; O! O? O‒ O– O— O―
+O- O‒ O– O—
 ```
 
-### P  (9)
+### P  (4)
 
 ```
-P- P: P; P! P? P‒ P– P— P―
+P- P‒ P– P—
 ```
 
-### Q  (9)
+### Q  (4)
 
 ```
-Q- Q: Q; Q! Q? Q‒ Q– Q— Q―
+Q- Q‒ Q– Q—
 ```
 
-### R  (9)
+### R  (4)
 
 ```
-R- R: R; R! R? R‒ R– R— R―
+R- R‒ R– R—
 ```
 
-### S  (9)
+### S  (4)
 
 ```
-S- S: S; S! S? S‒ S– S— S―
+S- S‒ S– S—
 ```
 
-### T  (9)
+### T  (4)
 
 ```
-T- T: T; T! T? T‒ T– T— T―
+T- T‒ T– T—
 ```
 
-### U  (9)
+### U  (4)
 
 ```
-U- U: U; U! U? U‒ U– U— U―
+U- U‒ U– U—
 ```
 
-### V  (5)
+### W  (4)
 
 ```
-V: V; V! V? V―
+W- W‒ W– W—
 ```
 
-### W  (9)
+### Y  (4)
 
 ```
-W- W: W; W! W? W‒ W– W— W―
+Y- Y‒ Y– Y—
 ```
 
-### X  (5)
+### Z  (4)
 
 ```
-X: X; X! X? X―
+Z- Z‒ Z– Z—
 ```
 
-### Y  (9)
+### 0  (4)
 
 ```
-Y- Y: Y; Y! Y? Y‒ Y– Y— Y―
+0- 0‒ 0– 0—
 ```
 
-### Z  (9)
+### 1  (4)
 
 ```
-Z- Z: Z; Z! Z? Z‒ Z– Z— Z―
+1- 1‒ 1– 1—
 ```
 
-### 0  (9)
+### 2  (4)
 
 ```
-0- 0: 0; 0! 0? 0‒ 0– 0— 0―
+2- 2‒ 2– 2—
 ```
 
-### 1  (9)
+### 3  (4)
 
 ```
-1- 1: 1; 1! 1? 1‒ 1– 1— 1―
+3- 3‒ 3– 3—
 ```
 
-### 2  (9)
+### 4  (4)
 
 ```
-2- 2: 2; 2! 2? 2‒ 2– 2— 2―
+4- 4‒ 4– 4—
 ```
 
-### 3  (9)
+### 5  (4)
 
 ```
-3- 3: 3; 3! 3? 3‒ 3– 3— 3―
+5- 5‒ 5– 5—
 ```
 
-### 4  (9)
+### 6  (4)
 
 ```
-4- 4: 4; 4! 4? 4‒ 4– 4— 4―
+6- 6‒ 6– 6—
 ```
 
-### 5  (9)
+### 7  (4)
 
 ```
-5- 5: 5; 5! 5? 5‒ 5– 5— 5―
+7- 7‒ 7– 7—
 ```
 
-### 6  (9)
+### 8  (4)
 
 ```
-6- 6: 6; 6! 6? 6‒ 6– 6— 6―
+8- 8‒ 8– 8—
 ```
 
-### 7  (9)
+### 9  (4)
 
 ```
-7- 7: 7; 7! 7? 7‒ 7– 7— 7―
-```
-
-### 8  (9)
-
-```
-8- 8: 8; 8! 8? 8‒ 8– 8— 8―
-```
-
-### 9  (9)
-
-```
-9- 9: 9; 9! 9? 9‒ 9– 9— 9―
+9- 9‒ 9– 9—
 ```
 
 ### ,  (9)
@@ -248,10 +236,10 @@ Z- Z: Z; Z! Z? Z‒ Z– Z— Z―
 .- .: .; .! .? .‒ .– .— .―
 ```
 
-### '  (9)
+### '  (7)
 
 ```
-'- ': '; '! '? '‒ '– '— '―
+'- ': '; '‒ '– '— '―
 ```
 
 ### -  (46)
@@ -260,28 +248,28 @@ Z- Z: Z; Z! Z? Z‒ Z– Z— Z―
 -A -B -C -D -E -F -G -H -J -K -L -N -O -P -Q -R -S -T -U -V -W -X -Y -Z -0 -1 -2 -3 -4 -5 -6 -7 -8 -9 -, -. -' -- -: -; -! -? -‒ -– -— -―
 ```
 
-### :  (48)
+### :  (12)
 
 ```
-:A :B :C :D :E :F :G :H :I :J :K :L :M :N :O :P :Q :R :S :T :U :V :W :X :Y :Z :0 :1 :2 :3 :4 :5 :6 :7 :8 :9 :, :. :' :- :: :; :! :? :‒ :– :— :―
+:, :. :' :- :: :; :! :? :‒ :– :— :―
 ```
 
-### ;  (48)
+### ;  (12)
 
 ```
-;A ;B ;C ;D ;E ;F ;G ;H ;I ;J ;K ;L ;M ;N ;O ;P ;Q ;R ;S ;T ;U ;V ;W ;X ;Y ;Z ;0 ;1 ;2 ;3 ;4 ;5 ;6 ;7 ;8 ;9 ;, ;. ;' ;- ;: ;; ;! ;? ;‒ ;– ;— ;―
+;, ;. ;' ;- ;: ;; ;! ;? ;‒ ;– ;— ;―
 ```
 
-### !  (48)
+### !  (9)
 
 ```
-!A !B !C !D !E !F !G !H !I !J !K !L !M !N !O !P !Q !R !S !T !U !V !W !X !Y !Z !0 !1 !2 !3 !4 !5 !6 !7 !8 !9 !, !. !' !- !: !; !! !? !‒ !– !— !―
+!, !. !- !: !; !‒ !– !— !―
 ```
 
-### ?  (48)
+### ?  (9)
 
 ```
-?A ?B ?C ?D ?E ?F ?G ?H ?I ?J ?K ?L ?M ?N ?O ?P ?Q ?R ?S ?T ?U ?V ?W ?X ?Y ?Z ?0 ?1 ?2 ?3 ?4 ?5 ?6 ?7 ?8 ?9 ?, ?. ?' ?- ?: ?; ?! ?? ?‒ ?– ?— ?―
+?, ?. ?- ?: ?; ?‒ ?– ?— ?―
 ```
 
 ### ‒  (46)
@@ -302,17 +290,12 @@ Z- Z: Z; Z! Z? Z‒ Z– Z— Z―
 —A —B —C —D —E —F —G —H —J —K —L —N —O —P —Q —R —S —T —U —V —W —X —Y —Z —0 —1 —2 —3 —4 —5 —6 —7 —8 —9 —, —. —' —- —: —; —! —? —‒ —– —— —―
 ```
 
-### ―  (48)
+### ―  (12)
 
 ```
-―A ―B ―C ―D ―E ―F ―G ―H ―I ―J ―K ―L ―M ―N ―O ―P ―Q ―R ―S ―T ―U ―V ―W ―X ―Y ―Z ―0 ―1 ―2 ―3 ―4 ―5 ―6 ―7 ―8 ―9 ―, ―. ―' ―- ―: ―; ―! ―? ―‒ ―– ―— ――
+―, ―. ―' ―- ―: ―; ―! ―? ―‒ ―– ―— ――
 ```
 
 ## Notes
 
-- `colon` appears in no kerning pair at all — it is unkerned against every glyph.
-- `semicolon` appears in no kerning pair at all — it is unkerned against every glyph.
-- `exclam` appears in no kerning pair at all — it is unkerned against every glyph.
-- `question` appears in no kerning pair at all — it is unkerned against every glyph.
-- `horizontalbar` appears in no kerning pair at all — it is unkerned against every glyph.
 - `space` is excluded from the grid above; it currently has 78 kerning pairs (␣ = space): `A␣`, `B␣`, `C␣`, `D␣`, `E␣`, `F␣`, `G␣`, `H␣`, `I␣`, `J␣`, `K␣`, `L␣`, `M␣`, `N␣`, `O␣`, `P␣`, `Q␣`, `R␣`, `S␣`, `T␣`, `U␣`, `V␣`, `W␣`, `X␣`, `Y␣`, `Z␣`, `,␣`, `8␣`, `5␣`, `4␣`, `9␣`, `1␣`, `.␣`, `'␣`, `7␣`, `6␣`, `␣A`, `␣B`, `␣C`, `␣D`, `␣E`, `␣F`, `␣G`, `␣H`, `␣I`, `␣J`, `␣K`, `␣L`, `␣M`, `␣N`, `␣O`, `␣P`, `␣Q`, `␣R`, `␣S`, `␣T`, `␣U`, `␣V`, `␣W`, `␣X`, `␣Y`, `␣Z`, `␣,`, `␣8`, `␣5`, `␣4`, `␣9`, `␣1`, `␣.`, `␣'`, `␣7`, `␣6`, `␣3`, `␣2`, `␣0`, `3␣`, `2␣`, `0␣`.
