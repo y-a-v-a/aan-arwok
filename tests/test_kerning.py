@@ -225,6 +225,16 @@ class Gaps(unittest.TestCase):
         self.assertIn("`hyphen` appears in no kerning pair", text)
         self.assertIn("`question` appears in no kerning pair", text)
 
+    def test_group_members_count_as_kerned(self):
+        tmp = TempDir()
+        self.addCleanup(tmp.cleanup)
+        out = tmp.path / "gaps.md"
+        with mock.patch.object(kk, "read_kerning",
+                               return_value=(MASTER, {"@MMK_L_hyphen": {"@MMK_R_V": -80}})), \
+                contextlib.redirect_stdout(io.StringIO()):
+            kk.gaps(out)
+        self.assertNotIn("`emdash` appears in no kerning pair", out.read_text())
+
 
 if __name__ == "__main__":
     unittest.main()
