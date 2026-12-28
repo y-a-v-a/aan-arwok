@@ -1191,13 +1191,13 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       182,
+       179,
        0,
        "LINE",
        false
       ],
       [
-       182,
+       179,
        700,
        "LINE",
        false
@@ -1212,7 +1212,7 @@ window.KAWARA_GLYPHS = {
     }
    ],
    "unicode": "0049",
-   "width": 257
+   "width": 254
   },
   "J": {
    "components": [],

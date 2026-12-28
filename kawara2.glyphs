@@ -377,7 +377,7 @@ unicode = "0048,0068";
 },
 {
 glyphname = I;
-lastChange = "2026-12-22 16:48:30 +0000";
+lastChange = "2026-12-28 07:58:31 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -387,13 +387,13 @@ paths = (
 closed = 1;
 nodes = (
 "75 0 LINE",
-"182 0 LINE",
-"182 700 LINE",
+"179 0 LINE",
+"179 700 LINE",
 "75 700 LINE"
 );
 }
 );
-width = 257;
+width = 254;
 }
 );
 leftKerningGroup = I;
