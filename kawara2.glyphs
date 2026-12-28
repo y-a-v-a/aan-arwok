@@ -339,7 +339,7 @@ unicode = "0047,0067";
 },
 {
 glyphname = H;
-lastChange = "2026-12-28 07:58:32 +0000";
+lastChange = "2026-12-28 07:58:33 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -350,10 +350,10 @@ closed = 1;
 nodes = (
 "65 0 LINE",
 "169 0 LINE",
-"169 298 LINE",
-"409 298 LINE",
-"409 408 LINE",
-"169 408 LINE",
+"169 301 LINE",
+"409 301 LINE",
+"409 405 LINE",
+"169 405 LINE",
 "169 700 LINE",
 "65 700 LINE"
 );

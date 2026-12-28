@@ -1108,25 +1108,25 @@ window.KAWARA_GLYPHS = {
       ],
       [
        169,
-       298,
+       301,
        "LINE",
        false
       ],
       [
        409,
-       298,
+       301,
        "LINE",
        false
       ],
       [
        409,
-       408,
+       405,
        "LINE",
        false
       ],
       [
        169,
-       408,
+       405,
        "LINE",
        false
       ],
