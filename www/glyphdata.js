@@ -1101,37 +1101,37 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       175,
+       169,
        0,
        "LINE",
        false
       ],
       [
-       175,
+       169,
        298,
        "LINE",
        false
       ],
       [
-       403,
+       409,
        298,
        "LINE",
        false
       ],
       [
-       403,
+       409,
        408,
        "LINE",
        false
       ],
       [
-       175,
+       169,
        408,
        "LINE",
        false
       ],
       [
-       175,
+       169,
        700,
        "LINE",
        false
@@ -1148,7 +1148,7 @@ window.KAWARA_GLYPHS = {
      "closed": 1,
      "nodes": [
       [
-       403,
+       409,
        0,
        "LINE",
        false
@@ -1166,7 +1166,7 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       403,
+       409,
        700,
        "LINE",
        false

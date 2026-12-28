@@ -339,7 +339,7 @@ unicode = "0047,0067";
 },
 {
 glyphname = H;
-lastChange = "2026-12-22 16:48:30 +0000";
+lastChange = "2026-12-28 07:58:32 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -349,22 +349,22 @@ paths = (
 closed = 1;
 nodes = (
 "65 0 LINE",
-"175 0 LINE",
-"175 298 LINE",
-"403 298 LINE",
-"403 408 LINE",
-"175 408 LINE",
-"175 700 LINE",
+"169 0 LINE",
+"169 298 LINE",
+"409 298 LINE",
+"409 408 LINE",
+"169 408 LINE",
+"169 700 LINE",
 "65 700 LINE"
 );
 },
 {
 closed = 1;
 nodes = (
-"403 0 LINE",
+"409 0 LINE",
 "513 0 LINE",
 "513 700 LINE",
-"403 700 LINE"
+"409 700 LINE"
 );
 }
 );
