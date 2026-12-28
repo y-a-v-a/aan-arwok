@@ -2958,38 +2958,26 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       281,
-       294,
+       284,
+       289,
        "LINE",
        false
       ],
       [
-       280,
-       294,
-       "LINE",
-       false
-      ],
-      [
-       280,
+       284,
        0,
        "LINE",
        false
       ],
       [
-       392,
+       388,
        0,
        "LINE",
        false
       ],
       [
-       392,
-       294,
-       "LINE",
-       false
-      ],
-      [
-       392,
-       294,
+       388,
+       287,
        "LINE",
        false
       ],

@@ -991,7 +991,7 @@ unicode = "0058,0078";
 },
 {
 glyphname = Y;
-lastChange = "2026-12-22 16:48:30 +0000";
+lastChange = "2026-12-28 07:58:34 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -1002,12 +1002,10 @@ closed = 1;
 nodes = (
 "146 700 LINE",
 "22 700 LINE",
-"281 294 LINE",
-"280 294 LINE",
-"280 0 LINE",
-"392 0 LINE",
-"392 294 LINE",
-"392 294 LINE",
+"284 289 LINE",
+"284 0 LINE",
+"388 0 LINE",
+"388 287 LINE",
 "628 700 LINE",
 "504 700 LINE",
 "333 411 LINE"
