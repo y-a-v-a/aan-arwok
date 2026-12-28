@@ -1337,14 +1337,14 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       175,
+       163,
        0,
        "LINE",
        false
       ],
       [
-       175,
-       166,
+       163,
+       150,
        "LINE",
        false
       ],
@@ -1385,13 +1385,13 @@ window.KAWARA_GLYPHS = {
        false
       ],
       [
-       175,
-       336,
+       163,
+       320,
        "LINE",
        false
       ],
       [
-       175,
+       163,
        700,
        "LINE",
        false

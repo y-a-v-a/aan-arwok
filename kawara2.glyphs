@@ -439,7 +439,7 @@ unicode = "004A,006A";
 },
 {
 glyphname = K;
-lastChange = "2026-12-22 16:48:30 +0000";
+lastChange = "2026-12-26 23:14:15 +0000";
 layers = (
 {
 layerId = "4646E42D-B7EF-4922-8014-FEFC5A6E791A";
@@ -449,16 +449,16 @@ paths = (
 closed = 1;
 nodes = (
 "59 0 LINE",
-"175 0 LINE",
-"175 166 LINE",
+"163 0 LINE",
+"163 150 LINE",
 "278 300 LINE",
 "484 0 LINE",
 "620 0 LINE",
 "354 393 LINE",
 "583 700 LINE",
 "451 700 LINE",
-"175 336 LINE",
-"175 700 LINE",
+"163 320 LINE",
+"163 700 LINE",
 "59 700 LINE"
 );
 }
